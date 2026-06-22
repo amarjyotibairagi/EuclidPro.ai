@@ -1,0 +1,50 @@
+{
+  "slideId": "slide_nc_reporting",
+  "moduleId": "topic_nonconformity_capa",
+  "topicId": "topic_nonconformity_capa",
+  "slideSequence": 2,
+  "slideType": "learning",
+  "templateId": "T2",
+  "suggestedTemplateId": "T2",
+  "title": "Anatomy of a Professional Non-Conformity Report",
+  "slideTitle": "Anatomy of a Professional Non-Conformity Report",
+  "learningPoint": "A legally and technically defensible NC report must clearly state the requirement violated, the objective evidence observed, and the specific location or process involved.",
+  "learningImportance": "high",
+  "contentIntent": "Detail the three core components of a robust NC report: the requirement (ISO 22000/Qatar regulation), the objective evidence, and the statement of non-conformity.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_report",
+      "keywords": [
+        "document",
+        "report",
+        "write"
+      ],
+      "category": "conceptual",
+      "style": "line"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "NC Report Writing",
+      "importance": "high",
+      "coverageReason": "Inspectors must write legally defensible and clear NC reports."
+    }
+  ],
+  "scenarioGroup": "Information",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

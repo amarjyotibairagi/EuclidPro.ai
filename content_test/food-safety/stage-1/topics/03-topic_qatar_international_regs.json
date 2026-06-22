@@ -1,0 +1,11 @@
+{
+  "topicId": "topic_qatar_international_regs",
+  "title": "Navigating Qatar and International Regulations",
+  "purpose": "To align inspection practices with specific local jurisdictional requirements and broader international standards.",
+  "learningOutcome": "Learners will be able to enforce Qatar Ministry of Public Health and local municipality food safety regulations while cross-referencing Codex Alimentarius and ISO standards.",
+  "estimatedMinutes": 15,
+  "priority": "high",
+  "mandatoryCoverageRefs": [
+    "cov_qatar_regs"
+  ]
+}

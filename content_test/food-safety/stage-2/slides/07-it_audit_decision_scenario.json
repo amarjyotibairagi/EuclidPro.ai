@@ -1,0 +1,39 @@
+{
+  "slideId": "it_audit_decision_scenario",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 7,
+  "slideType": "interaction",
+  "templateId": "IT4",
+  "suggestedTemplateId": "IT4",
+  "title": "Interactive Scenario: The Unvalidated Critical Limit",
+  "slideTitle": "Interactive Scenario: The Unvalidated Critical Limit",
+  "learningPoint": "When encountering an unvalidated critical limit during an audit, the inspector must issue a non-conformity and require a formal validation study.",
+  "learningImportance": "critical",
+  "contentIntent": "Present a situational judgment scenario where a high-volume catering facility has changed its cooking method for a signature dish but has no validation data for the new critical limits. Ask the learner to choose the correct regulatory/auditing action.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_haccp_adv"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "Advanced Hazard Analysis and HACCP Validation",
+      "importance": "critical",
+      "coverageReason": "Later assessment should verify: When encountering an unvalidated critical limit during an audit, the inspector must issue a non-conformity and require a formal validation study."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Test the learner's ability to apply auditing principles and regulatory authority when validation evidence is missing.",
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

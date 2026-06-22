@@ -1,0 +1,52 @@
+{
+  "slideId": "iso22000_intro",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 1,
+  "slideType": "learning",
+  "templateId": "T1",
+  "suggestedTemplateId": "T1",
+  "title": "ISO 22000 2018 FSMS Framework in Hospitality",
+  "slideTitle": "ISO 22000 2018 FSMS Framework in Hospitality",
+  "learningPoint": "Understanding the high-level structure of ISO 22000:2018 and how it establishes a systemic food safety culture in hospitality operations.",
+  "learningImportance": "high",
+  "contentIntent": "Explain the Annex SL structure, context of the organization, and leadership commitment requirements specific to hospitality groups.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_iso22000"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_MEDIA",
+      "required": true,
+      "keywords": [
+        "ISO 22000",
+        "PDCA cycle",
+        "food safety management"
+      ],
+      "description": "A professional diagram showing the Plan-Do-Check-Act cycle integrated with ISO 22000 clauses",
+      "style": "vector diagram",
+      "orientation": "landscape"
+    }
+  ],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "ISO 22000 FSMS Requirements",
+      "importance": "high",
+      "coverageReason": "Inspectors must understand the structural framework of ISO 22000 to audit organizational context."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

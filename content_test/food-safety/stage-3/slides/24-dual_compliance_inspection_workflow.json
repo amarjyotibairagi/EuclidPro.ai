@@ -1,0 +1,91 @@
+{
+  "slideId": "dual_compliance_inspection_workflow",
+  "moduleId": "topic_qatar_international_regs",
+  "topicId": "topic_qatar_international_regs",
+  "slideSequence": 5,
+  "slideType": "learning",
+  "templateId": "T4",
+  "suggestedTemplateId": "T4",
+  "title": "Dual-Compliance Inspection Workflow",
+  "slideTitle": "Dual-Compliance Inspection Workflow",
+  "learningPoint": "A systematic 5-step process ensures inspectors verify both local legal compliance and international system integrity.",
+  "learningImportance": "high",
+  "contentIntent": "Outline the step-by-step inspection workflow for verifying dual compliance in a hospitality environment.",
+  "content": {
+    "steps": [
+      {
+        "stepId": "pre_inspection_review",
+        "stepLabel": "01",
+        "stepTitle": "Pre-Inspection Document Review",
+        "stepBody": "Evaluate active Qatar municipality permits alongside ISO 22000:2018 certifications. Establish the audit scope by mapping local regulatory mandates against international FSMS boundaries."
+      },
+      {
+        "stepId": "onsite_verification",
+        "stepLabel": "02",
+        "stepTitle": "On-Site Prescriptive Verification",
+        "stepBody": "Conduct physical checks of critical limits, focusing on strict Qatar-specific cold chain temperatures and shelf-life standards within high-throughput hospitality kitchens."
+      },
+      {
+        "stepId": "haccp_fsms_audit",
+        "stepLabel": "03",
+        "stepTitle": "HACCP & FSMS System Audit",
+        "stepBody": "Audit hazard analyses, CCP monitoring logs, and process flowcharts. Verify that operational PRPs align with ISO 22000 requirements to ensure systemic hazard control."
+      },
+      {
+        "stepId": "reconciliation_gaps",
+        "stepLabel": "04",
+        "stepTitle": "Reconciliation of Non-Conformities",
+        "stepBody": "Differentiate between isolated local infractions and systemic FSMS failures. Map physical non-compliances back to root-cause gaps in the overarching management system."
+      },
+      {
+        "stepId": "capa_reporting",
+        "stepLabel": "05",
+        "stepTitle": "CAPA Alignment & Reporting",
+        "stepBody": "Issue a dual-structured report. Align Corrective and Preventive Actions to satisfy both immediate Qatar legal enforcement actions and long-term ISO continual improvement cycles."
+      }
+    ]
+  },
+  "mandatoryCoverage": [
+    "cov_qatar_regs"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_process",
+      "keywords": [
+        "workflow",
+        "steps",
+        "inspection"
+      ],
+      "category": "process",
+      "style": "outline",
+      "resolvedIconName": "workflow"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Inspection Workflow",
+      "importance": "high",
+      "coverageReason": "Inspectors must execute a structured audit that covers both local and international requirements."
+    }
+  ],
+  "scenarioGroup": "Process",
+  "interactionGoal": null,
+  "processStepHints": [
+    "Step 1: Pre-inspection review of local municipality permits and ISO certificates",
+    "Step 2: On-site verification of prescriptive Qatar temperature and shelf-life limits",
+    "Step 3: Audit of HACCP/ISO 22000 system documentation and flowcharts",
+    "Step 4: Reconciliation of local non-conformities vs. systemic FSMS gaps",
+    "Step 5: Reporting and CAPA alignment with both local law and ISO standards"
+  ],
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Navigating Qatar and International Regulations",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

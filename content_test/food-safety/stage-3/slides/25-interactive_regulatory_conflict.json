@@ -1,0 +1,78 @@
+{
+  "slideId": "interactive_regulatory_conflict",
+  "moduleId": "topic_qatar_international_regs",
+  "topicId": "topic_qatar_international_regs",
+  "slideSequence": 6,
+  "slideType": "interaction",
+  "templateId": "IT4",
+  "suggestedTemplateId": "IT4",
+  "title": "Scenario: Resolving Regulatory Conflicts",
+  "slideTitle": "Scenario: Resolving Regulatory Conflicts",
+  "learningPoint": "Apply the principle of local regulatory supremacy when a conflict arises between local Qatar municipality rules and international standards.",
+  "learningImportance": "high",
+  "contentIntent": "Present a scenario where a hospitality establishment's ISO-validated shelf life exceeds Qatar's strict municipal shelf-life limits, requiring the inspector to make the correct enforcement decision.",
+  "content": {
+    "context": "During an inspection of a luxury hotel kitchen in Doha, you discover vacuum-packed beef with a validated shelf life of 14 days under their ISO 22000 food safety management system. However, Qatar municipal regulations strictly mandate a maximum shelf life of 7 days for this specific product category. The hotel management argues their scientific validation justifies the longer period.",
+    "prompt": "As a food inspector, how must you resolve this conflict between the hotel's validated ISO 22000 system and local Qatar municipal regulations?",
+    "choices": [
+      {
+        "choiceId": "choice_local_supremacy",
+        "choiceText": "Enforce the 7-day municipal limit, as local prescriptive regulations supersede flexible international standards.",
+        "outcomeText": "Correct. Under Qatar's dual regulatory framework, local municipal regulations are non-negotiable and supersede flexible, risk-based international standards.",
+        "isOptimal": true
+      },
+      {
+        "choiceId": "choice_iso_flexibility",
+        "choiceText": "Approve the 14-day shelf life because it is scientifically validated under their certified ISO 22000 system.",
+        "outcomeText": "Incorrect. While ISO 22000 relies on risk-based validation, local Qatar municipal codes are legally binding and cannot be bypassed by international standards.",
+        "isOptimal": false
+      },
+      {
+        "choiceId": "choice_compromise_limit",
+        "choiceText": "Compromise on a 10-day shelf life as a middle ground between local laws and the hotel's validated scientific data.",
+        "outcomeText": "Incorrect. Inspectors do not have the authority to negotiate arbitrary limits that violate the strict, legally mandated Qatar municipal regulations.",
+        "isOptimal": false
+      }
+    ],
+    "feedback": {
+      "success": "Correct choice!",
+      "fail": "Please try again."
+    }
+  },
+  "mandatoryCoverage": [
+    "cov_qatar_regs"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_decision",
+      "keywords": [
+        "decision",
+        "conflict",
+        "judgment"
+      ],
+      "category": "action",
+      "style": "outline",
+      "resolvedIconName": "decision"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Regulatory Conflict Resolution",
+      "importance": "critical",
+      "coverageReason": "Critical decision-making skill for inspectors facing conflicting standards on-site."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Verify that the learner correctly prioritizes local Qatar municipal laws over international standards when a conflict occurs.",
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Navigating Qatar and International Regulations",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

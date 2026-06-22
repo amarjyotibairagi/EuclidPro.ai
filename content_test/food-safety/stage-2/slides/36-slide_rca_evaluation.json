@@ -1,0 +1,76 @@
+{
+  "slideId": "slide_rca_evaluation",
+  "moduleId": "topic_nonconformity_capa",
+  "topicId": "topic_nonconformity_capa",
+  "slideSequence": 3,
+  "slideType": "learning",
+  "templateId": "T3",
+  "suggestedTemplateId": "T3",
+  "title": "Superficial versus Systemic Root Cause Analysis",
+  "slideTitle": "Superficial versus Systemic Root Cause Analysis",
+  "learningPoint": "Inspectors must reject superficial root causes like human error and demand systemic analyses that address training, equipment, or management system failures.",
+  "learningImportance": "critical",
+  "contentIntent": "Compare superficial root causes (e.g., operator forgot) with systemic root causes (e.g., lack of automated alerts or inadequate training program) to guide inspectors in auditing RCA.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_haccp_adv",
+    "cov_iso22000"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_LEFT_MEDIA",
+      "required": false,
+      "keywords": [
+        "human error",
+        "mistake",
+        "blame"
+      ],
+      "description": "A stressed kitchen worker pointing at a broken thermometer, representing a superficial blame-based approach.",
+      "style": "professional photography",
+      "orientation": "square"
+    },
+    {
+      "binding": "PH_RIGHT_MEDIA",
+      "required": false,
+      "keywords": [
+        "systemic",
+        "process flow",
+        "calibration"
+      ],
+      "description": "A structured flowchart showing automated calibration schedules and preventive maintenance logs, representing a systemic approach.",
+      "style": "professional photography",
+      "orientation": "square"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "icon_compare",
+      "keywords": [
+        "compare",
+        "versus",
+        "analysis"
+      ],
+      "category": "conceptual",
+      "style": "duotone"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Root Cause Analysis Evaluation",
+      "importance": "critical",
+      "coverageReason": "Crucial for ensuring facilities do not just apply band-aid fixes to critical food safety failures."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

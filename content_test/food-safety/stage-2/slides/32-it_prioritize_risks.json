@@ -1,0 +1,51 @@
+{
+  "slideId": "it_prioritize_risks",
+  "moduleId": "topic_risk_based_inspection",
+  "topicId": "topic_risk_based_inspection",
+  "slideSequence": 8,
+  "slideType": "interaction",
+  "templateId": "IT3",
+  "suggestedTemplateId": "IT3",
+  "title": "Interactive Check: Prioritizing Inspection Focus",
+  "slideTitle": "Interactive Check: Prioritizing Inspection Focus",
+  "learningPoint": "Inspectors must prioritize their limited on-site time by targeting the highest-risk operational steps first.",
+  "learningImportance": "high",
+  "contentIntent": "Challenge the learner to sequence a list of hospitality kitchen operations (e.g., sous-vide prep, dry storage, buffet holding) from highest to lowest food safety risk.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_inspection_audit",
+    "cov_hospitality_hazards"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_sort",
+      "keywords": [
+        "sort",
+        "order",
+        "priority"
+      ],
+      "category": "action",
+      "style": "outline"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Risk Prioritization",
+      "importance": "high",
+      "coverageReason": "Validates the inspector's ability to prioritize high-risk processes during an on-site audit."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Evaluate the learner's risk prioritization logic when auditing a multi-functional hospitality kitchen.",
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

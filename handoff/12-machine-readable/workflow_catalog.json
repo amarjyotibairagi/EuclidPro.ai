@@ -1,0 +1,88 @@
+{
+  "$schema": "https://euclidpro.dev/schemas/workflow_catalog.v1.json",
+  "product": "Euclid Pro",
+  "version": "1.0.0",
+  "workflows": [
+    {
+      "id": "WF-01", "name": "Tenant Onboarding & Config Provisioning",
+      "trigger": "Platform Admin creates tenant",
+      "actors": ["PLATFORM_ADMIN", "TENANT_ADMIN"],
+      "steps": ["create_tenant", "provision_compliance_framework", "create_first_tenant_admin", "setup_master_data", "tenant_active"],
+      "gates": ["compliance_framework_review"],
+      "services": ["TenancyService", "ComplianceEngineService", "IdentityService", "MasterDataService"],
+      "traces": ["P1", "J1"]
+    },
+    {
+      "id": "WF-02", "name": "User Onboarding (CSV Import)",
+      "trigger": "Tenant Admin uploads CSV",
+      "actors": ["TENANT_ADMIN"],
+      "steps": ["upload_csv", "map_columns", "preview_validate", "process_create_pending", "user_sets_credential_active"],
+      "services": ["IdentityService", "StorageService"],
+      "traces": ["P2", "J2"]
+    },
+    {
+      "id": "WF-03", "name": "Module Authoring → Publish",
+      "trigger": "Author creates/edits module",
+      "actors": ["AUTHOR", "TENANT_ADMIN"],
+      "steps": ["create_draft", "edit_slides_elements", "set_marks", "generate_translations", "generate_narration", "preview", "publish_verify_password", "create_immutable_version", "notify_learners"],
+      "gates": ["readiness_check", "password_verification"],
+      "credit_operations": ["TRANSLATION_PER_LANGUAGE", "NARRATION_PER_LANGUAGE"],
+      "services": ["AuthoringService", "ContentRepositoryService", "TranslationProvider", "SpeechProvider", "CreditService"],
+      "traces": ["P3", "J3"]
+    },
+    {
+      "id": "WF-04", "name": "AI Content Fabrication",
+      "trigger": "Author clicks AI Create",
+      "actors": ["AUTHOR", "TENANT_ADMIN"],
+      "steps": ["intake_form", "document_parse", "compliance_context_load", "curriculum_generate", "g1_review", "content_generate_parallel", "g2_review", "asset_sourcing", "compile_draft", "optional_qc_review", "edit_in_studio", "publish"],
+      "gates": ["g1_approve_curriculum", "g2_approve_slides", "g3_publish"],
+      "credit_operations": ["FABRICATION_CURRICULUM", "FABRICATION_SLIDES_PER_SUBMODULE", "FABRICATION_QC_REVIEW"],
+      "services": ["FabricationService", "FabricationProvider", "ImageSourceProvider", "ComplianceEngineService", "AuthoringService", "CreditService"],
+      "traces": ["../08-application-architecture/Content_Fabrication_Pipeline.md"]
+    },
+    {
+      "id": "WF-05", "name": "Assignment",
+      "trigger": "Tenant Admin/Assessor assigns modules",
+      "actors": ["TENANT_ADMIN", "ASSESSOR_MANAGER"],
+      "steps": ["filter_workforce", "select_modules", "set_due_date", "bulk_create_skip_duplicates", "notify_learners"],
+      "services": ["AssignmentService", "NotificationService"],
+      "traces": ["P4", "J4"]
+    },
+    {
+      "id": "WF-06", "name": "Training & Assessment Lifecycle",
+      "trigger": "Learner opens assignment",
+      "actors": ["LEARNER"],
+      "steps": ["choose_language", "open_training", "advance_slides_gated", "complete_training", "unlock_test", "take_assessment", "score_pass_or_fail"],
+      "branches": {
+        "pass": ["record_passed", "evaluate_cert_issuance", "update_compliance_state"],
+        "fail": ["reset_training", "check_failure_threshold", "optionally_alert_admin"]
+      },
+      "services": ["DeliveryService", "CertificateService", "ComplianceEngineService", "NotificationService"],
+      "traces": ["P5", "J5"]
+    },
+    {
+      "id": "WF-07", "name": "Certificate Issuance, Expiry & Recertification",
+      "trigger": "Assessment passed or scheduled sweep",
+      "actors": ["SYSTEM"],
+      "steps": ["evaluate_cert_rules", "issue_certificate", "set_validity", "schedule_reminders", "pre_expiry_notify", "expire_on_date", "flag_non_compliant", "auto_reassign"],
+      "services": ["CertificateService", "ComplianceEngineService", "AssignmentService", "NotificationService"],
+      "traces": ["P6", "J6"]
+    },
+    {
+      "id": "WF-08", "name": "Internal Closed Loop (Lapse → Re-Assignment)",
+      "trigger": "Certificate expired or failure threshold crossed",
+      "actors": ["SYSTEM"],
+      "steps": ["detect_lapse_or_threshold", "evaluate_required_modules", "auto_create_assignment", "notify_learner", "matrix_reflects_gap", "learner_completes", "gap_cleared"],
+      "services": ["ComplianceEngineService", "AssignmentService", "NotificationService", "DeliveryService"],
+      "traces": ["P7", "J7"]
+    },
+    {
+      "id": "WF-09", "name": "Access Control (Every Request)",
+      "trigger": "Any HTTP request",
+      "actors": ["SYSTEM"],
+      "steps": ["authenticate", "resolve_tenant", "check_role_capability", "apply_tenant_scope", "audit_if_security_relevant"],
+      "services": ["IdentityService", "TenantContextProvider", "AccessControl", "AuditService"],
+      "traces": ["P9"]
+    }
+  ]
+}

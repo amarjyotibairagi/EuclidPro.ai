@@ -1,0 +1,70 @@
+{
+  "slideId": "hospitality_hazards_mapping",
+  "moduleId": "topic_risk_based_inspection",
+  "topicId": "topic_risk_based_inspection",
+  "slideSequence": 2,
+  "slideType": "learning",
+  "templateId": "T2",
+  "suggestedTemplateId": "T2",
+  "title": "High-Volume Hospitality Hazards",
+  "slideTitle": "High-Volume Hospitality Hazards",
+  "learningPoint": "Hospitality operations present unique risks, including complex supply chains, rapid turnover, and multi-step preparation processes.",
+  "learningImportance": "critical",
+  "contentIntent": "Detail the critical hazard categories unique to high-volume hospitality, such as cross-contamination in banquet kitchens, sous-vide/low-temperature cooking, and buffet holding times.",
+  "content": {
+    "intro": "Evaluating high-volume hospitality operations requires inspectors to audit complex, multi-step processes where standard HACCP controls face extreme operational pressure.",
+    "items": [
+      {
+        "itemId": "banquet_cross_contamination",
+        "itemTitle": "Banquet Cross-Contamination",
+        "itemBody": "Audit the separation of raw and ready-to-eat foods during rapid plating. Verify physical barriers and dedicated prep zones under ISO 22000."
+      },
+      {
+        "itemId": "sous_vide_low_temp",
+        "itemTitle": "Sous-Vide & Low-Temp Cooking",
+        "itemBody": "Evaluate precise temperature-time logs and rapid chilling protocols. Validate specialized HACCP plans to prevent anaerobic pathogen growth."
+      },
+      {
+        "itemId": "buffet_holding_times",
+        "itemTitle": "Buffet Thermal Control & Display",
+        "itemBody": "Assess continuous monitoring of hot and cold display units. Ensure strict compliance with local limits and international time-temperature rules."
+      }
+    ]
+  },
+  "mandatoryCoverage": [
+    "cov_hospitality_hazards"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_hazard",
+      "keywords": [
+        "danger",
+        "warning",
+        "hazard"
+      ],
+      "category": "safety",
+      "style": "filled",
+      "resolvedIconName": "danger"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Hospitality Hazards",
+      "importance": "critical",
+      "coverageReason": "Inspectors must identify specific high-risk processes in hotel and catering environments."
+    }
+  ],
+  "scenarioGroup": "Information",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

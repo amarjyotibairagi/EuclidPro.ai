@@ -1,0 +1,50 @@
+{
+  "slideId": "qatar_moph_compliance_pillars",
+  "moduleId": "topic_qatar_international_regs",
+  "topicId": "topic_qatar_international_regs",
+  "slideSequence": 4,
+  "slideType": "learning",
+  "templateId": "T2",
+  "suggestedTemplateId": "T2",
+  "title": "Key Compliance Pillars of Qatar MoPH Regulations",
+  "slideTitle": "Key Compliance Pillars of Qatar MoPH Regulations",
+  "learningPoint": "Qatar Ministry of Public Health enforces strict controls on imported foods, traceability, and rapid alert notifications that inspectors must verify.",
+  "learningImportance": "high",
+  "contentIntent": "Detail the core regulatory pillars of the Qatar MoPH, focusing on import clearance, local traceability requirements, and mandatory reporting of foodborne incidents in hospitality.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_qatar_regs"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_pillars",
+      "keywords": [
+        "pillars",
+        "structure",
+        "regulations"
+      ],
+      "category": "compliance",
+      "style": "filled"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Qatar MoPH Compliance Pillars",
+      "importance": "high",
+      "coverageReason": "Inspectors must know the specific legal pillars enforced by the Qatar Ministry of Public Health."
+    }
+  ],
+  "scenarioGroup": "Information",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Navigating Qatar and International Regulations",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

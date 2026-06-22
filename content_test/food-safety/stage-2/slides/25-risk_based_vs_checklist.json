@@ -1,0 +1,75 @@
+{
+  "slideId": "risk_based_vs_checklist",
+  "moduleId": "topic_risk_based_inspection",
+  "topicId": "topic_risk_based_inspection",
+  "slideSequence": 1,
+  "slideType": "learning",
+  "templateId": "T3",
+  "suggestedTemplateId": "T3",
+  "title": "Transitioning to Risk-Based Auditing",
+  "slideTitle": "Transitioning to Risk-Based Auditing",
+  "learningPoint": "Risk-based auditing focuses on systemic control effectiveness and high-risk processes rather than static compliance checklists.",
+  "learningImportance": "critical",
+  "contentIntent": "Compare traditional checklist-based inspections with advanced risk-based auditing methodologies, highlighting the shift from compliance tracking to system resilience evaluation.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_LEFT_MEDIA",
+      "required": false,
+      "keywords": [
+        "checklist",
+        "compliance",
+        "clipboard"
+      ],
+      "description": "A traditional compliance checklist with simple pass/fail tick boxes.",
+      "style": "graphic",
+      "orientation": "portrait"
+    },
+    {
+      "binding": "PH_RIGHT_MEDIA",
+      "required": false,
+      "keywords": [
+        "risk matrix",
+        "systemic audit",
+        "flowchart"
+      ],
+      "description": "A dynamic risk assessment matrix showing severity and likelihood of food safety hazards.",
+      "style": "graphic",
+      "orientation": "portrait"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "icon_comparison",
+      "keywords": [
+        "compare",
+        "balance",
+        "scale"
+      ],
+      "category": "conceptual",
+      "style": "outline"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Risk-Based Auditing Principles",
+      "importance": "critical",
+      "coverageReason": "Inspectors must distinguish between compliance checklists and systemic risk-based audits."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

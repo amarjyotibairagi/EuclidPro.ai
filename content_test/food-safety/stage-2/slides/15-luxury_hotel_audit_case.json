@@ -1,0 +1,40 @@
+{
+  "slideId": "luxury_hotel_audit_case",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 7,
+  "slideType": "learning",
+  "templateId": "T6",
+  "suggestedTemplateId": "T6",
+  "title": "Case Study Auditing a Luxury Hotel Kitchen",
+  "slideTitle": "Case Study Auditing a Luxury Hotel Kitchen",
+  "learningPoint": "Analyzing systemic FSMS failures versus isolated operational non-conformities in a high-volume hospitality environment.",
+  "learningImportance": "high",
+  "contentIntent": "Present a scenario of a luxury hotel in Doha experiencing recurring cold-chain failures, demonstrating how an inspector traces this back to systemic ISO 22000 leadership and resource allocation failures.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_inspection_audit",
+    "cov_iso22000"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "Advanced Auditing Techniques",
+      "importance": "high",
+      "coverageReason": "Evaluates the inspector's ability to link physical evidence to systemic management system failures."
+    }
+  ],
+  "scenarioGroup": "Application",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

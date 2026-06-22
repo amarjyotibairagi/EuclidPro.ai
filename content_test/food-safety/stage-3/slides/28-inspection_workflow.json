@@ -1,0 +1,91 @@
+{
+  "slideId": "inspection_workflow",
+  "moduleId": "topic_risk_based_inspection",
+  "topicId": "topic_risk_based_inspection",
+  "slideSequence": 3,
+  "slideType": "learning",
+  "templateId": "T4",
+  "suggestedTemplateId": "T4",
+  "title": "The Risk-Based Inspection Process",
+  "slideTitle": "The Risk-Based Inspection Process",
+  "learningPoint": "A structured, risk-based inspection follows a systematic sequence from pre-audit planning to root-cause verification.",
+  "learningImportance": "critical",
+  "contentIntent": "Outline the 5-step process for conducting a risk-based audit in a hospitality establishment.",
+  "content": {
+    "steps": [
+      {
+        "stepId": "pre_audit_planning",
+        "stepLabel": "01",
+        "stepTitle": "Pre-Audit Risk Profiling",
+        "stepBody": "Review historical compliance data, Qatar municipality records, and ISO 22000 scope. Build a high-risk operational profile focusing on critical control points before entering the facility."
+      },
+      {
+        "stepId": "opening_meeting",
+        "stepLabel": "02",
+        "stepTitle": "Opening Meeting & Scope Alignment",
+        "stepBody": "Meet with hospitality management to define audit boundaries. Confirm HACCP plan ownership, review flow diagram validation, and set communication protocols for real-time non-conformity reporting."
+      },
+      {
+        "stepId": "physical_inspection",
+        "stepLabel": "03",
+        "stepTitle": "On-Site Process Flow Tracking",
+        "stepBody": "Inspect the facility following the actual food preparation flow. Verify CCP parameters like thermal processing and cold chain integrity. Observe staff behaviors against global hygiene standards."
+      },
+      {
+        "stepId": "document_review",
+        "stepLabel": "04",
+        "stepTitle": "Evidence Triangulation",
+        "stepBody": "Cross-reference physical observations with digital monitoring logs, training records, and corrective action histories. Triangulate data to verify the food safety management system is active."
+      },
+      {
+        "stepId": "closing_meeting",
+        "stepLabel": "05",
+        "stepTitle": "Closing & Non-Conformity Reporting",
+        "stepBody": "Present objective evidence to leadership. Categorize findings under ISO 22000 criteria, separate minor from major non-conformities, and agree on corrective action timelines per Qatar regulations."
+      }
+    ]
+  },
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_process",
+      "keywords": [
+        "workflow",
+        "steps",
+        "sequence"
+      ],
+      "category": "process",
+      "style": "line",
+      "resolvedIconName": "workflow"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Inspection Workflow",
+      "importance": "high",
+      "coverageReason": "Ensures inspectors follow a standardized, logical auditing sequence."
+    }
+  ],
+  "scenarioGroup": "Process",
+  "interactionGoal": null,
+  "processStepHints": [
+    "Pre-audit planning and operational risk profiling",
+    "Opening meeting and scope definition",
+    "On-site physical inspection and process flow tracking",
+    "Document review and evidence triangulation",
+    "Closing meeting and non-conformity reporting"
+  ],
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

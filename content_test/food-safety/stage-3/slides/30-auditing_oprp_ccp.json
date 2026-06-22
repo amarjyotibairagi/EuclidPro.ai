@@ -1,0 +1,113 @@
+{
+  "slideId": "auditing_oprp_ccp",
+  "moduleId": "topic_risk_based_inspection",
+  "topicId": "topic_risk_based_inspection",
+  "slideSequence": 6,
+  "slideType": "learning",
+  "templateId": "T5",
+  "suggestedTemplateId": "T5",
+  "title": "Auditing OPRPs and CCPs on the Line",
+  "slideTitle": "Auditing OPRPs and CCPs on the Line",
+  "learningPoint": "Inspectors must verify that Operational Prerequisite Programs (OPRPs) and Critical Control Points (CCPs) are actively managed, monitored, and recorded in real time.",
+  "learningImportance": "critical",
+  "contentIntent": "Provide a visual guide on what to inspect at a live cooking/holding station to verify OPRP and CCP compliance.",
+  "content": {
+    "sidebarTitle": "Auditing OPRPs and CCPs on the Line",
+    "sidebarBody": "When auditing a live hot-holding and cooking station under ISO 22000 and HACCP frameworks, inspectors must verify that Operational Prerequisite Programs (OPRPs) and Critical Control Points (CCPs) are actively managed. Do not rely solely on historical logs; instead, cross-reference real-time physical parameters against active monitoring records to ensure systemic compliance.",
+    "hotspots": [
+      {
+        "hotspotId": "ccp_temp",
+        "coordsX": 45,
+        "coordsY": 30,
+        "hotspotText": "Verify CCP limits: Check that core cooking temperatures reach 75°C using a calibrated, sanitized probe."
+      },
+      {
+        "hotspotId": "oprp_hygiene",
+        "coordsX": 20,
+        "coordsY": 65,
+        "hotspotText": "Audit OPRP controls: Ensure hand hygiene stations are stocked and staff follow strict cross-contamination"
+      },
+      {
+        "hotspotId": "monitoring_logs",
+        "coordsX": 75,
+        "coordsY": 50,
+        "hotspotText": "Review real-time logs: Confirm that monitoring frequency matches the HACCP plan and entries are made"
+      }
+    ]
+  },
+  "mandatoryCoverage": [
+    "cov_hospitality_hazards"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_MEDIA",
+      "required": true,
+      "keywords": [
+        "Auditing OPRPs and CCPs on the",
+        "Inspectors must verify that Operational",
+        "ccps",
+        "oprps",
+        "verify",
+        "auditing",
+        "logs",
+        "monitoring",
+        "oprp",
+        "actively",
+        "hospitality",
+        "operational staff"
+      ],
+      "description": "Runtime visual for generated slide content: Auditing OPRPs and CCPs on the Line: Inspectors must verify that Operational Prerequisite Programs (OPRPs) and Critical Control Points (CCPs) are actively managed, monitored, and recorded in real time.",
+      "style": "realistic",
+      "orientation": "landscape",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "buffet line",
+          "temperature monitoring",
+          "CCP",
+          "OPRP",
+          "hospitality kitchen"
+        ],
+        "description": "An annotated photo of a hotel buffet line highlighting critical monitoring points, thermometer placement, and log sheets.",
+        "style": "realistic",
+        "orientation": "landscape"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/7821674/pexels-photo-7821674.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "7821674",
+      "photographer": "RDNE Stock project",
+      "sourceUrl": "https://www.pexels.com/@rdne"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "icon_visual",
+      "keywords": [
+        "eye",
+        "look",
+        "inspect"
+      ],
+      "category": "action",
+      "style": "solid",
+      "resolvedIconName": "eye"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "OPRP and CCP Auditing",
+      "importance": "critical",
+      "coverageReason": "Inspectors must know how to physically verify control measures for critical hazards."
+    }
+  ],
+  "scenarioGroup": "Visual",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

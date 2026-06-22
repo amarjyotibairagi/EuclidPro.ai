@@ -1,0 +1,60 @@
+{
+  "slideId": "hospitality_specific_hazards",
+  "moduleId": "topic_risk_based_inspection",
+  "topicId": "topic_risk_based_inspection",
+  "slideSequence": 2,
+  "slideType": "learning",
+  "templateId": "T2",
+  "suggestedTemplateId": "T2",
+  "title": "Hospitality-Specific Food Safety Hazards",
+  "slideTitle": "Hospitality-Specific Food Safety Hazards",
+  "learningPoint": "High-volume hospitality environments present unique hazards, including complex supply chains, cross-contamination in multi-use kitchens, and rapid temperature fluctuations during banquet service.",
+  "learningImportance": "high",
+  "contentIntent": "Detail the specific biological, chemical, and physical hazards inherent to large-scale catering and hospitality operations, emphasizing systemic vulnerabilities.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_hospitality_hazards"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_hazard",
+      "keywords": [
+        "danger",
+        "warning",
+        "hazard"
+      ],
+      "category": "safety",
+      "style": "filled"
+    },
+    {
+      "binding": "icon_kitchen",
+      "keywords": [
+        "kitchen",
+        "catering",
+        "chef"
+      ],
+      "category": "industry",
+      "style": "outline"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Hospitality Hazards",
+      "importance": "high",
+      "coverageReason": "Inspectors must identify high-risk operational areas unique to hospitality and banqueting."
+    }
+  ],
+  "scenarioGroup": "Information",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

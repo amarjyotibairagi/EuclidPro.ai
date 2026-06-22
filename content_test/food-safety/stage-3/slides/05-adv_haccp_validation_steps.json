@@ -1,0 +1,91 @@
+{
+  "slideId": "adv_haccp_validation_steps",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 5,
+  "slideType": "learning",
+  "templateId": "T4",
+  "suggestedTemplateId": "T4",
+  "title": "The Scientific Validation Process",
+  "slideTitle": "The Scientific Validation Process",
+  "learningPoint": "Validating critical limits requires a systematic, evidence-based approach combining scientific literature, regulatory standards, and mathematical modeling.",
+  "learningImportance": "critical",
+  "contentIntent": "Outline the 5-step process for validating a critical limit in a high-volume catering environment.",
+  "content": {
+    "steps": [
+      {
+        "stepId": "step_01_hazard_definition",
+        "stepLabel": "01",
+        "stepTitle": "Define Hazard & Target Log Reduction",
+        "stepBody": "Identify specific microbiological pathogens, such as Salmonella or Listeria, and establish the required log reduction targets based on international HACCP standards and Qatar regulatory mandates."
+      },
+      {
+        "stepId": "step_02_literature_review",
+        "stepLabel": "02",
+        "stepTitle": "Review Scientific & Regulatory Literature",
+        "stepBody": "Analyze peer-reviewed research, ISO 22000 guidelines, and Codex Alimentarius codes to establish baseline thermal death times (D-values and z-values) for the identified high-risk pathogens."
+      },
+      {
+        "stepId": "step_03_modeling_studies",
+        "stepLabel": "03",
+        "stepTitle": "Execute Modeling & Challenge Studies",
+        "stepBody": "Conduct predictive microbiological modeling or in-situ challenge testing within the hospitality kitchen to verify that proposed critical limits consistently achieve the target pathogen lethality."
+      },
+      {
+        "stepId": "step_04_variance_analysis",
+        "stepLabel": "04",
+        "stepTitle": "Assess Equipment & Operational Variance",
+        "stepBody": "Evaluate high-volume catering equipment performance, analyzing cold spots, heat distribution variances, and recovery times to ensure critical limits are maintainable under peak operational loads."
+      },
+      {
+        "stepId": "step_05_documentation_signoff",
+        "stepLabel": "05",
+        "stepTitle": "Document Evidence & Secure Sign-Off",
+        "stepBody": "Compile the validation dossier containing scientific data, trial results, and equipment calibration records. Obtain formal sign-off from the food safety team leader to meet ISO 22000 audit criteria."
+      }
+    ]
+  },
+  "mandatoryCoverage": [
+    "cov_haccp_adv"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_process",
+      "keywords": [
+        "steps",
+        "process",
+        "workflow"
+      ],
+      "category": "process",
+      "style": "line",
+      "resolvedIconName": "steps"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Validation Process Steps",
+      "importance": "critical",
+      "coverageReason": "Assess understanding of the scientific validation sequence."
+    }
+  ],
+  "scenarioGroup": "Process",
+  "interactionGoal": null,
+  "processStepHints": [
+    "Identify the specific hazard and target log reduction",
+    "Review scientific literature and regulatory standards",
+    "Conduct challenge studies or mathematical modeling",
+    "Analyze operational capability and equipment variance",
+    "Document validation evidence and obtain sign-off"
+  ],
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

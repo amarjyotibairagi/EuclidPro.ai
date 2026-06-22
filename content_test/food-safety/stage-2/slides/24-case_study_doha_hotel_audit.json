@@ -1,0 +1,50 @@
+{
+  "slideId": "case_study_doha_hotel_audit",
+  "moduleId": "topic_qatar_international_regs",
+  "topicId": "topic_qatar_international_regs",
+  "slideSequence": 6,
+  "slideType": "learning",
+  "templateId": "T6",
+  "suggestedTemplateId": "T6",
+  "title": "Case Study: Auditing a Doha Luxury Hotel Kitchen",
+  "slideTitle": "Case Study: Auditing a Doha Luxury Hotel Kitchen",
+  "learningPoint": "Successful dual-compliance auditing requires analyzing actual operational evidence to bridge the gap between local municipality rules and corporate ISO 22000 systems.",
+  "learningImportance": "high",
+  "contentIntent": "Analyze a real-world scenario of a high-end hotel kitchen in Doha facing a dual audit, highlighting how the inspector identified a critical non-conformity in cold-chain storage and resolved it using CAPA.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_qatar_regs"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_case_study",
+      "keywords": [
+        "case study",
+        "hotel",
+        "kitchen"
+      ],
+      "category": "industry",
+      "style": "solid"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Dual-Compliance Case Analysis",
+      "importance": "high",
+      "coverageReason": "Evaluates practical application of auditing skills in a realistic Qatar hospitality setting."
+    }
+  ],
+  "scenarioGroup": "Application",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Navigating Qatar and International Regulations",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

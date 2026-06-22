@@ -1,0 +1,68 @@
+{
+  "slideId": "nc_evaluation_interaction",
+  "moduleId": "topic_nonconformity_capa",
+  "topicId": "topic_nonconformity_capa",
+  "slideSequence": 3,
+  "slideType": "interaction",
+  "templateId": "IT1",
+  "suggestedTemplateId": "IT1",
+  "title": "Evaluating Non-Conformity Statements",
+  "slideTitle": "Evaluating Non-Conformity Statements",
+  "learningPoint": "Inspectors must identify vague or subjective NC statements and replace them with precise, evidence-based documentation.",
+  "learningImportance": "high",
+  "contentIntent": "Present a scenario where the learner must select the most robust and legally defensible non-conformity statement from a list of options.",
+  "content": {
+    "question": "Which of the following represents a legally and technically defensible non-conformity statement for an ISO 22000 audit?",
+    "selectionMode": "single",
+    "options": [
+      {
+        "optionId": "opt_01",
+        "optionText": "The kitchen staff was not following proper hygiene protocols, and the cold storage area felt too warm.",
+        "isCorrect": false
+      },
+      {
+        "optionId": "opt_02",
+        "optionText": "Under ISO 22000:2018, the facility failed to maintain process control in the main walk-in chiller.",
+        "isCorrect": false
+      },
+      {
+        "optionId": "opt_03",
+        "optionText": "Contrary to ISO 22000:2018 Clause 8.5.1.2, walk-in chiller #3 was operating at 9C, exceeding the 4C limit.",
+        "isCorrect": true
+      },
+      {
+        "optionId": "opt_04",
+        "optionText": "The resort's HACCP plan is poorly managed, leading to potential biological hazards in food preparation.",
+        "isCorrect": false
+      }
+    ],
+    "feedback": {
+      "success": "Correct. A robust non-conformity report must cite the specific requirement (ISO 22000 Clause), provide objective evidence (walk-in chiller #3 at 9C), and state the exact gap (exceeding the 4C limit).",
+      "fail": "Incorrect. A defensible non-conformity statement must avoid subjective language like 'felt too warm' or 'poorly managed' and must include specific, verifiable objective evidence and the exact requirement violated."
+    }
+  },
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "NC Statement Evaluation",
+      "importance": "high",
+      "coverageReason": "Ensures inspectors can audit and write precise reports."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Select the NC statement that contains clear objective evidence and references the correct standard.",
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

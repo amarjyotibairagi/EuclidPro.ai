@@ -1,0 +1,51 @@
+{
+  "slideId": "slide_nc_classification_it",
+  "moduleId": "topic_nonconformity_capa",
+  "topicId": "topic_nonconformity_capa",
+  "slideSequence": 7,
+  "slideType": "interaction",
+  "templateId": "IT1",
+  "suggestedTemplateId": "IT1",
+  "title": "Interactive Check: Classifying Non-Conformities",
+  "slideTitle": "Interactive Check: Classifying Non-Conformities",
+  "learningPoint": "Accurately classify audit findings into minor, major, or critical categories based on risk to public health and FSMS integrity.",
+  "learningImportance": "high",
+  "contentIntent": "Present a series of audit findings (e.g., missing calibration records vs. bypassed CCP) and require the learner to classify them correctly.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_inspection_audit",
+    "cov_iso22000"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_quiz",
+      "keywords": [
+        "quiz",
+        "check",
+        "classify"
+      ],
+      "category": "action",
+      "style": "outline"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "NC Classification",
+      "importance": "high",
+      "coverageReason": "Ensures consistent and accurate risk-based reporting during inspections."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Assess the learner's ability to apply risk-based classification to real-world hospitality audit findings.",
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

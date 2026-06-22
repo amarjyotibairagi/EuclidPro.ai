@@ -1,0 +1,94 @@
+{
+  "slideId": "evidence_triangulation",
+  "moduleId": "topic_risk_based_inspection",
+  "topicId": "topic_risk_based_inspection",
+  "slideSequence": 4,
+  "slideType": "learning",
+  "templateId": "T1",
+  "suggestedTemplateId": "T1",
+  "title": "Evidence Triangulation in Auditing",
+  "slideTitle": "Evidence Triangulation in Auditing",
+  "learningPoint": "Reliable audit findings require triangulating physical observations, staff interviews, and documented records.",
+  "learningImportance": "high",
+  "contentIntent": "Explain the concept of evidence triangulation to prevent inspectors from relying solely on paper records or single observations.",
+  "content": {
+    "body": "Relying solely on paper records can mask systemic failures in hospitality kitchens. To ensure ISO 22000 compliance, inspectors must triangulate evidence by cross-referencing HACCP logs with physical observations and staff interviews. This validates that daily practice matches written procedures.",
+    "category": "Advanced Auditing Methodologies & Evidence Triangulation",
+    "caption": "Cross-referencing records, observations, and interviews ensures audit integrity."
+  },
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_MEDIA",
+      "required": true,
+      "keywords": [
+        "Evidence Triangulation in Auditing",
+        "Reliable audit findings require triangulating",
+        "evidence",
+        "observations",
+        "records",
+        "interviews",
+        "triangulation",
+        "audit",
+        "auditing",
+        "cross-referencing",
+        "hospitality",
+        "operational staff"
+      ],
+      "description": "Runtime visual for generated slide content: Evidence Triangulation in Auditing: Reliable audit findings require triangulating physical observations, staff interviews, and documented records.: Relying solely on paper records can mask systemic failures in hospitality kitchens.",
+      "style": "conceptual",
+      "orientation": "landscape",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "triangulation",
+          "audit evidence",
+          "interview",
+          "observation",
+          "records"
+        ],
+        "description": "A conceptual diagram showing the three pillars of audit evidence: Observation, Interview, and Records.",
+        "style": "conceptual",
+        "orientation": "landscape"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/7821689/pexels-photo-7821689.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "7821689",
+      "photographer": "RDNE Stock project",
+      "sourceUrl": "https://www.pexels.com/@rdne"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "icon_evidence",
+      "keywords": [
+        "evidence",
+        "search",
+        "verify"
+      ],
+      "category": "action",
+      "style": "outline",
+      "resolvedIconName": "evidence"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Evidence Gathering",
+      "importance": "high",
+      "coverageReason": "Inspectors must know how to validate records against physical reality and staff interviews."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

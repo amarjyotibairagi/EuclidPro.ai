@@ -1,0 +1,78 @@
+{
+  "slideId": "slide_interact_capa_judgment",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 9,
+  "slideType": "interaction",
+  "templateId": "IT4",
+  "suggestedTemplateId": "IT4",
+  "title": "Interactive: Assessing CAPA Adequacy",
+  "slideTitle": "Interactive: Assessing CAPA Adequacy",
+  "learningPoint": "Evaluate and select the most robust CAPA response for a critical FSMS non-conformity.",
+  "learningImportance": "critical",
+  "contentIntent": "Present a scenario where a hospitality operator provides a CAPA response to a major non-conformity. The learner must judge the adequacy of the response and select the correct action.",
+  "content": {
+    "context": "During an audit of a luxury hotel in Doha, you identify a major non-conformity: a cold-holding buffet unit failed to maintain the required temperature, resulting in a critical limit deviation. The operator's initial response was to discard the affected food and hold a brief retraining session for the immediate kitchen staff. However, your follow-up inspection reveals the issue has recurred.",
+    "prompt": "As an advanced food safety inspector, how should you evaluate the operator's corrective and preventive action (CAPA) plan to ensure systemic ISO 22000 compliance?",
+    "choices": [
+      {
+        "choiceId": "choice_superficial",
+        "choiceText": "Accept the retraining records and logs of discarded food as sufficient immediate correction, closing the non-conformity.",
+        "outcomeText": "This is rejected. Under ISO 22000, treating only the immediate symptom without a root cause analysis allows systemic failures to recur, leaving the hotel's food safety management system compromised.",
+        "isOptimal": false
+      },
+      {
+        "choiceId": "choice_optimal_capa",
+        "choiceText": "Reject the CAPA. Demand a formal root cause analysis investigating equipment maintenance and systemic engineering accountability.",
+        "outcomeText": "This is optimal. A robust CAPA must look beyond localized staff retraining to identify why preventive maintenance failed to detect compressor wear, establishing long-term calibration and engineering schedules.",
+        "isOptimal": true
+      },
+      {
+        "choiceId": "choice_reclassify_oprp",
+        "choiceText": "Instruct the operator to reclassify the cold-holding buffet unit from a Critical Control Point to an Operational PRP.",
+        "outcomeText": "This is incorrect. Reclassifying the control measure does not address the underlying mechanical failure or the lack of a systemic root cause analysis required for major non-conformities.",
+        "isOptimal": false
+      }
+    ],
+    "feedback": {
+      "success": "Excellent judgment. You correctly identified that superficial CAPAs must be rejected. Under ISO 22000, a robust root cause analysis must address systemic engineering and preventive maintenance failures to prevent recurrence.",
+      "fail": "Incorrect. Accepting localized retraining or simply reclassifying the control does not resolve the systemic issue. A proper ISO 22000 audit requires a root cause analysis targeting preventive maintenance and engineering accountability."
+    }
+  },
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_judgment",
+      "keywords": [
+        "decision",
+        "judgment"
+      ],
+      "category": "action",
+      "style": "solid",
+      "resolvedIconName": "decision"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "CAPA Adequacy Assessment",
+      "importance": "critical",
+      "coverageReason": "Verifies the inspector's ability to make sound professional judgments on corrective action plans."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Test situational judgment when reviewing corrective action plans submitted by hospitality operators.",
+  "processStepHints": [],
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

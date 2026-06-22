@@ -1,0 +1,91 @@
+{
+  "slideId": "slide_iso_intro",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 1,
+  "slideType": "learning",
+  "templateId": "T1",
+  "suggestedTemplateId": "T1",
+  "title": "ISO 22000:2018 FSMS Framework",
+  "slideTitle": "ISO 22000:2018 FSMS Framework",
+  "learningPoint": "ISO 22000:2018 provides a systemic, risk-based approach to food safety in hospitality, integrating HACCP with interactive communication and system management.",
+  "learningImportance": "high",
+  "contentIntent": "Introduce the high-level structure of ISO 22000:2018, emphasizing how it wraps around traditional HACCP to create a complete management system.",
+  "content": {
+    "body": "ISO 22000:2018 elevates traditional HACCP by embedding its hazard controls into a High-Level Structure (HLS). For advanced hospitality inspections in Qatar and globally, auditors must evaluate how interactive communication, system management, and prerequisite programs (PRPs) dynamically support the core hazard analysis.",
+    "category": "Systemic Auditing & ISO 22000:2018 Framework",
+    "caption": "Evaluating the integration of HACCP principles within a global management system."
+  },
+  "mandatoryCoverage": [
+    "cov_iso22000"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_MEDIA",
+      "required": true,
+      "keywords": [
+        "ISO 22000 2018 FSMS Framework",
+        "ISO 22000 2018 provides a systemic risk-based",
+        "haccp",
+        "management",
+        "system",
+        "communication",
+        "framework",
+        "hazard",
+        "high-level",
+        "hospitality",
+        "operational staff",
+        "qatar international"
+      ],
+      "description": "Runtime visual for generated slide content: ISO 22000:2018 FSMS Framework: ISO 22000:2018 provides a systemic, risk-based approach to food safety in hospitality, integrating HACCP with interactive communication and system management.",
+      "style": "conceptual",
+      "orientation": "landscape",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "ISO 22000",
+          "framework",
+          "food safety management"
+        ],
+        "description": "A conceptual diagram showing the integration of HACCP, PRPs, and management system elements under ISO 22000.",
+        "style": "conceptual",
+        "orientation": "landscape"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/17109813/pexels-photo-17109813.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "17109813",
+      "photographer": "Govin MU",
+      "sourceUrl": "https://www.pexels.com/@govin-mu-2897273"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "icon_framework",
+      "keywords": [
+        "system",
+        "structure"
+      ],
+      "category": "conceptual",
+      "style": "outline",
+      "resolvedIconName": "system"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "ISO 22000 Framework",
+      "importance": "high",
+      "coverageReason": "Inspectors must understand the structural components of an FSMS compared to standalone HACCP."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

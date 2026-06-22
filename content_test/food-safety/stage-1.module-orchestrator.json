@@ -1,0 +1,185 @@
+{
+  "course": {
+    "name": "Food Safety",
+    "generatedModuleName": "Advanced Food Safety Management and Inspection",
+    "domain": "hospitality",
+    "audience": "food inspectors",
+    "jurisdiction": "qatar, international",
+    "complexityLevel": "Advanced",
+    "createdAt": "2026-06-16T06:59:21.673Z",
+    "tenantId": "ten-demo-ent",
+    "createdByUserId": "usr-demo-1",
+    "aiProvider": "vertex-ai",
+    "aiModel": "gemini-3.1-pro-preview"
+  },
+  "inputPayload": {
+    "title": "Food Safety",
+    "targetCompetencyIds": [],
+    "jurisdiction": "qatar, international",
+    "industry": "hospitality",
+    "targetAudience": "food inspectors",
+    "operationalArea": "opertional staff",
+    "complexityLevel": "Advanced",
+    "creatorInstructions": "ISO 22000\nHACCP"
+  },
+  "outputPayload": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "moduleSummary": "An advanced-level training module designed for food inspectors and operational staff in the hospitality sector. This course focuses on the integration and auditing of ISO 22000 and HACCP systems, risk-based inspection methodologies, and compliance with both Qatar municipality regulations and international food safety standards.",
+    "topics": [
+      {
+        "topicId": "topic_advanced_haccp_validation",
+        "title": "Advanced Hazard Analysis and HACCP Validation",
+        "purpose": "To equip inspectors with the skills to evaluate complex hazard analyses and validate critical limits within diverse hospitality operations.",
+        "learningOutcome": "Learners will be able to critically assess HACCP plans, differentiate between validation and verification, and evaluate the scientific justification of Critical Control Points (CCPs) in high-volume catering.",
+        "estimatedMinutes": 15,
+        "priority": "critical",
+        "mandatoryCoverageRefs": [
+          "cov_haccp_adv",
+          "cov_hospitality_hazards"
+        ]
+      },
+      {
+        "topicId": "topic_iso22000_fsms_integration",
+        "title": "ISO 22000:2018 FSMS in Hospitality",
+        "purpose": "To provide a deep understanding of ISO 22000 requirements and how they integrate into hospitality food safety management.",
+        "learningOutcome": "Learners will be able to audit an organization's Food Safety Management System (FSMS), distinguishing effectively between PRPs, OPRPs, and CCPs.",
+        "estimatedMinutes": 20,
+        "priority": "critical",
+        "mandatoryCoverageRefs": [
+          "cov_iso22000",
+          "cov_inspection_audit"
+        ]
+      },
+      {
+        "topicId": "topic_qatar_international_regs",
+        "title": "Navigating Qatar and International Regulations",
+        "purpose": "To align inspection practices with specific local jurisdictional requirements and broader international standards.",
+        "learningOutcome": "Learners will be able to enforce Qatar Ministry of Public Health and local municipality food safety regulations while cross-referencing Codex Alimentarius and ISO standards.",
+        "estimatedMinutes": 15,
+        "priority": "high",
+        "mandatoryCoverageRefs": [
+          "cov_qatar_regs"
+        ]
+      },
+      {
+        "topicId": "topic_risk_based_inspection",
+        "title": "Risk-Based Inspection and Auditing Techniques",
+        "purpose": "To transition inspectors from checklist-based reviews to comprehensive, risk-based auditing methodologies.",
+        "learningOutcome": "Learners will be able to plan and execute risk-based inspections, utilize advanced sampling protocols, and identify systemic failures in hospitality food operations.",
+        "estimatedMinutes": 20,
+        "priority": "critical",
+        "mandatoryCoverageRefs": [
+          "cov_inspection_audit",
+          "cov_hospitality_hazards"
+        ]
+      },
+      {
+        "topicId": "topic_nonconformity_capa",
+        "title": "Non-Conformity Management and Root Cause Analysis",
+        "purpose": "To train inspectors on evaluating corrective actions and managing food safety incidents.",
+        "learningOutcome": "Learners will be able to write robust non-conformity reports, evaluate the efficacy of a facility's Root Cause Analysis (RCA), and assess Corrective and Preventive Actions (CAPA).",
+        "estimatedMinutes": 15,
+        "priority": "high",
+        "mandatoryCoverageRefs": [
+          "cov_iso22000",
+          "cov_haccp_adv",
+          "cov_inspection_audit"
+        ]
+      }
+    ],
+    "moduleBoundary": {
+      "inScope": [
+        "Advanced HACCP plan validation and verification",
+        "ISO 22000:2018 auditing and system integration",
+        "Qatar local food safety regulations and international standards",
+        "Risk-based inspection methodologies for hospitality",
+        "Root cause analysis and CAPA evaluation"
+      ],
+      "outOfScope": [
+        "Basic food hygiene and handling practices (e.g., handwashing)",
+        "Primary agricultural production standards",
+        "General occupational health and safety in hospitality",
+        "Introductory HACCP concepts"
+      ],
+      "assumptions": [
+        "Learners are experienced food inspectors or senior operational staff",
+        "Learners already possess foundational knowledge of HACCP and basic food microbiology",
+        "Learners are familiar with general hospitality and catering operational flows"
+      ]
+    },
+    "mandatoryCoverage": [
+      {
+        "coverageId": "cov_haccp_adv",
+        "title": "Advanced HACCP Principles",
+        "coverageType": "regulation",
+        "description": "In-depth application of HACCP principles, focusing on hazard analysis, validation of critical limits, and verification procedures.",
+        "reason": "Explicitly requested in creator instructions and essential for advanced food inspectors.",
+        "sourceReference": "Creator Instructions: HACCP",
+        "priority": "critical"
+      },
+      {
+        "coverageId": "cov_iso22000",
+        "title": "ISO 22000 FSMS Requirements",
+        "coverageType": "regulation",
+        "description": "Core requirements of ISO 22000, including context of the organization, leadership, planning, and operation (PRPs, OPRPs, CCPs).",
+        "reason": "Explicitly requested in creator instructions to frame the management system approach.",
+        "sourceReference": "Creator Instructions: ISO 22000",
+        "priority": "critical"
+      },
+      {
+        "coverageId": "cov_qatar_regs",
+        "title": "Qatar & International Food Safety Regulations",
+        "coverageType": "context",
+        "description": "Specific compliance requirements for Qatar municipalities and alignment with international standards like Codex Alimentarius.",
+        "reason": "Required to contextualize the training for the specified jurisdiction.",
+        "sourceReference": "Jurisdiction: Qatar, international",
+        "priority": "high"
+      },
+      {
+        "coverageId": "cov_inspection_audit",
+        "title": "Advanced Auditing Techniques",
+        "coverageType": "competency",
+        "description": "Methodologies for conducting risk-based inspections, gathering evidence, and reporting non-conformities.",
+        "reason": "Directly addresses the needs of the target audience (food inspectors).",
+        "sourceReference": "Target Audience: food inspectors",
+        "priority": "critical"
+      },
+      {
+        "coverageId": "cov_hospitality_hazards",
+        "title": "Hospitality-Specific Food Hazards",
+        "coverageType": "context",
+        "description": "Identification and management of complex food safety risks unique to high-volume hospitality and catering environments.",
+        "reason": "Ensures the training is highly relevant to the specified industry sector.",
+        "sourceReference": "Industry Sector: hospitality",
+        "priority": "high"
+      }
+    ],
+    "context": {
+      "industry": "hospitality",
+      "jurisdiction": "qatar, international",
+      "targetAudience": "food inspectors",
+      "operationalArea": "operational staff",
+      "complexityLevel": "Advanced",
+      "trainingObjective": "To elevate the auditing and inspection capabilities of food safety professionals in the hospitality sector using ISO 22000 and HACCP frameworks.",
+      "estimatedDurationMinutes": 85,
+      "competencyContext": [],
+      "referenceSummary": "Based on ISO 22000 and HACCP frameworks, adapted for advanced inspection in the hospitality sector within Qatar and international jurisdictions."
+    },
+    "organizationRequirements": {
+      "rawRequirements": "",
+      "appliedRequirements": [
+        "Integrate ISO 22000 and HACCP frameworks as the core foundation of the training.",
+        "Focus content on advanced inspection, auditing, and systemic evaluation rather than basic compliance.",
+        "Contextualize examples and case studies for the hospitality industry operating within Qatar and internationally."
+      ],
+      "constraints": [
+        "Must not spend time on foundational food hygiene concepts.",
+        "Must address the dual requirement of local (Qatar) and international standards."
+      ],
+      "terminologyGuidance": [
+        "Use formal ISO 22000 terminology (e.g., FSMS, PRP, OPRP, CCP).",
+        "Use professional auditing terminology (e.g., Non-conformity, CAPA, Root Cause Analysis, Objective Evidence)."
+      ]
+    }
+  }
+}

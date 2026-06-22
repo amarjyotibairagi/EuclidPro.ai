@@ -1,0 +1,39 @@
+{
+  "slideId": "rca_capa_evaluation",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 9,
+  "slideType": "learning",
+  "templateId": "T2",
+  "suggestedTemplateId": "T2",
+  "title": "Evaluating Root Cause Analysis and CAPA",
+  "slideTitle": "Evaluating Root Cause Analysis and CAPA",
+  "learningPoint": "Reviewing and validating an operator's Corrective and Preventive Action (CAPA) plan to ensure long-term resolution of non-conformities.",
+  "learningImportance": "high",
+  "contentIntent": "Explain how inspectors evaluate root cause analysis methodologies (like 5 Whys or Fishbone) and verify that proposed CAPAs prevent recurrence rather than just treating symptoms.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "Advanced Auditing Techniques",
+      "importance": "high",
+      "coverageReason": "Inspectors must be able to close out audits by critically reviewing CAPA effectiveness."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

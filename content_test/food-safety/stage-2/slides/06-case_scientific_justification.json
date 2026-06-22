@@ -1,0 +1,40 @@
+{
+  "slideId": "case_scientific_justification",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 6,
+  "slideType": "learning",
+  "templateId": "T6",
+  "suggestedTemplateId": "T6",
+  "title": "Case Study: Evaluating Sous-Vide Critical Limits",
+  "slideTitle": "Case Study: Evaluating Sous-Vide Critical Limits",
+  "learningPoint": "Inspectors must critically evaluate the scientific justification of non-traditional critical limits, such as low-temperature long-time (LTLT) pasteurization in sous-vide cooking.",
+  "learningImportance": "high",
+  "contentIntent": "Present a realistic scenario of a hotel kitchen using a sous-vide method at 58 degrees Celsius for 2 hours. Explain how an inspector evaluates the scientific validation documents (e.g., pathogen reduction curves) to verify safety.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_haccp_adv",
+    "cov_hospitality_hazards"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "Scientific Justification",
+      "importance": "high",
+      "coverageReason": "Inspectors must be able to evaluate non-standard critical limits using scientific reference data."
+    }
+  ],
+  "scenarioGroup": "Application",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

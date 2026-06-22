@@ -1,0 +1,3100 @@
+{
+  "$schema": "https://euclidpro.dev/schemas/database_schema.v1.json",
+  "product": "Euclid Pro",
+  "version": "1.0.0",
+  "generated_phase": 7,
+  "tenancy_strategy": "shared_schema_with_tenant_key",
+  "id_strategy": "cuid",
+  "notes": "Every tenant-owned table has tenant_id NOT NULL. Service layer enforces tenant scope; optional Postgres RLS as defense-in-depth. PII columns use the *_encrypted suffix and are decrypted in service layer. JSON columns are validated against typed schemas. Module refs map to Target_Product_Definition.md.",
+  "enums": {
+    "tenant_status": [
+      "ACTIVE",
+      "SUSPENDED",
+      "ARCHIVED"
+    ],
+    "role_code": [
+      "TENANT_ADMIN",
+      "AUTHOR",
+      "ASSESSOR_MANAGER",
+      "LEARNER",
+      "TEST_ACCOUNT"
+    ],
+    "platform_role": [
+      "PLATFORM_ADMIN",
+      "PLATFORM_SUPPORT"
+    ],
+    "location_type": [
+      "HOME",
+      "ASSIGNED"
+    ],
+    "module_version_status": [
+      "DRAFT",
+      "PUBLISHED",
+      "ARCHIVED"
+    ],
+    "training_status": [
+      "NOT_STARTED",
+      "ONGOING",
+      "COMPLETED"
+    ],
+    "test_status": [
+      "NOT_STARTED",
+      "ONGOING",
+      "PASSED",
+      "FAILED"
+    ],
+    "assignment_source": [
+      "MANUAL",
+      "AUTO_RECURRENCE",
+      "AUTO_LAPSE",
+      "AUTO_FAILURE"
+    ],
+    "certificate_status": [
+      "VALID",
+      "EXPIRING",
+      "EXPIRED",
+      "REVOKED"
+    ],
+    "compliance_status": [
+      "COMPLIANT",
+      "LAPSING",
+      "LAPSED",
+      "UNKNOWN"
+    ],
+    "notification_type": [
+      "CRITICAL",
+      "OPERATIONAL",
+      "INFO"
+    ],
+    "notification_channel": [
+      "IN_APP",
+      "EMAIL",
+      "SMS",
+      "PUSH"
+    ],
+    "player_event_type": [
+      "VIEW",
+      "START",
+      "COMPLETE",
+      "QUIZ_ANSWER",
+      "SEQUENCE_RESULT",
+      "AUDIO_PLAYED",
+      "RESUME"
+    ],
+    "audit_target_type": [
+      "TENANT",
+      "USER",
+      "ROLE",
+      "TEAM",
+      "DESIGNATION",
+      "LOCATION",
+      "MODULE",
+      "MODULE_VERSION",
+      "ASSIGNMENT",
+      "CERTIFICATE",
+      "COMPETENCY_FRAMEWORK",
+      "COMPETENCY_FRAMEWORK_VERSION",
+      "COMPETENCY",
+      "CERTIFICATION_RULE",
+      "COMPETENCY_MAPPING",
+      "NOTIFICATION",
+      "INTEGRATION",
+      "API_KEY"
+    ],
+    "fabrication_status": [
+      "INTAKE_COMPLETE",
+      "CURRICULUM_GENERATING",
+      "CURRICULUM_REVIEW",
+      "CURRICULUM_APPROVED",
+      "CONTENT_GENERATING",
+      "CONTENT_REVIEW",
+      "CONTENT_APPROVED",
+      "ASSET_SOURCING",
+      "COMPILING",
+      "DRAFT_READY",
+      "EDITING",
+      "COMPLETED",
+      "FAILED"
+    ],
+    "fabrication_stage_status": [
+      "GENERATING",
+      "COMPLETED",
+      "APPROVED",
+      "REJECTED",
+      "FAILED"
+    ],
+    "credit_transaction_type": [
+      "DEBIT",
+      "CREDIT",
+      "TOP_UP",
+      "ADJUSTMENT",
+      "REFUND"
+    ],
+    "credit_operation": [
+      "FABRICATION_CURRICULUM",
+      "FABRICATION_SLIDES_PER_SUBMODULE",
+      "FABRICATION_QC_REVIEW",
+      "TRANSLATION_PER_LANGUAGE",
+      "NARRATION_PER_LANGUAGE",
+      "DOCUMENT_CONVERSION"
+    ]
+  },
+  "tables": [
+    {
+      "name": "tenants",
+      "module": "M1",
+      "tenant_scoped": false,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "slug",
+          "type": "text",
+          "nullable": false,
+          "note": "subdomain/identifier"
+        },
+        {
+          "name": "status",
+          "type": "enum:tenant_status",
+          "default": "ACTIVE"
+        },
+        {
+          "name": "default_locale",
+          "type": "text",
+          "default": "'en'"
+        },
+        {
+          "name": "languages_enabled",
+          "type": "text[]",
+          "default": "ARRAY['en']"
+        },
+        {
+          "name": "branding",
+          "type": "jsonb",
+          "nullable": true,
+          "note": "logo refs, palette overrides"
+        },
+        {
+          "name": "region",
+          "type": "text",
+          "default": "'primary'",
+          "note": "future per-tenant residency"
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        },
+        {
+          "name": "updated_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "slug"
+          ],
+          "unique": true
+        }
+      ]
+    },
+    {
+      "name": "tenant_settings",
+      "module": "M1",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "key",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "value",
+          "type": "jsonb",
+          "nullable": false
+        },
+        {
+          "name": "updated_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        {
+          "type": "primary_key",
+          "cols": [
+            "tenant_id",
+            "key"
+          ]
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    },
+    {
+      "name": "platform_users",
+      "module": "M2",
+      "tenant_scoped": false,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "employee_id",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "email_encrypted",
+          "type": "text",
+          "nullable": false,
+          "encrypted": true
+        },
+        {
+          "name": "password_hash",
+          "type": "text",
+          "nullable": true,
+          "note": "NULL \u21d2 pending"
+        },
+        {
+          "name": "platform_role",
+          "type": "enum:platform_role",
+          "default": "PLATFORM_SUPPORT"
+        },
+        {
+          "name": "deactivated_at",
+          "type": "timestamptz",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        },
+        {
+          "name": "updated_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "employee_id"
+          ],
+          "unique": true
+        }
+      ]
+    },
+    {
+      "name": "users",
+      "module": "M2",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "employee_id",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "email_encrypted",
+          "type": "text",
+          "nullable": true,
+          "encrypted": true
+        },
+        {
+          "name": "mobile_encrypted",
+          "type": "text",
+          "nullable": true,
+          "encrypted": true
+        },
+        {
+          "name": "qatar_id_encrypted",
+          "type": "text",
+          "nullable": true,
+          "encrypted": true,
+          "note": "or any tenant-specific national id"
+        },
+        {
+          "name": "company",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "preferred_language",
+          "type": "text",
+          "default": "'en'"
+        },
+        {
+          "name": "team_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "designation_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "home_location_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "assigned_location_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "password_hash",
+          "type": "text",
+          "nullable": true,
+          "note": "NULL \u21d2 pending"
+        },
+        {
+          "name": "deactivated_at",
+          "type": "timestamptz",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        },
+        {
+          "name": "updated_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "tenant_id",
+            "employee_id"
+          ],
+          "unique": true
+        },
+        {
+          "cols": [
+            "tenant_id",
+            "team_id"
+          ]
+        },
+        {
+          "cols": [
+            "tenant_id",
+            "designation_id"
+          ]
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "team_id"
+          ],
+          "ref": "teams(id)",
+          "on_delete": "SET NULL"
+        },
+        {
+          "cols": [
+            "designation_id"
+          ],
+          "ref": "designations(id)",
+          "on_delete": "SET NULL"
+        },
+        {
+          "cols": [
+            "home_location_id"
+          ],
+          "ref": "locations(id)",
+          "on_delete": "SET NULL"
+        },
+        {
+          "cols": [
+            "assigned_location_id"
+          ],
+          "ref": "locations(id)",
+          "on_delete": "SET NULL"
+        }
+      ]
+    },
+    {
+      "name": "roles",
+      "module": "M2",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "code",
+          "type": "enum:role_code",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "tenant_id",
+            "code"
+          ],
+          "unique": true
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    },
+    {
+      "name": "user_roles",
+      "module": "M2",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "user_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "role_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "granted_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        {
+          "type": "primary_key",
+          "cols": [
+            "user_id",
+            "role_id"
+          ]
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "user_id"
+          ],
+          "ref": "users(id)",
+          "on_delete": "CASCADE"
+        },
+        {
+          "cols": [
+            "role_id"
+          ],
+          "ref": "roles(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    },
+    {
+      "name": "impersonation_sessions",
+      "module": "M2",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "actor_platform_user_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "actor_user_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "impersonated_user_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "started_at",
+          "type": "timestamptz",
+          "default": "now()"
+        },
+        {
+          "name": "expires_at",
+          "type": "timestamptz",
+          "nullable": false
+        },
+        {
+          "name": "ended_at",
+          "type": "timestamptz",
+          "nullable": true
+        },
+        {
+          "name": "reason",
+          "type": "text",
+          "nullable": true
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "impersonated_user_id"
+          ],
+          "ref": "users(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    },
+    {
+      "name": "teams",
+      "module": "M3",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "tenant_id",
+            "name"
+          ],
+          "unique": true
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    },
+    {
+      "name": "designations",
+      "module": "M3",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "nullable": true
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "tenant_id",
+            "name"
+          ],
+          "unique": true
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    },
+    {
+      "name": "locations",
+      "module": "M3",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "type",
+          "type": "enum:location_type",
+          "nullable": false
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "tenant_id",
+            "name",
+            "type"
+          ],
+          "unique": true
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    },
+    {
+      "name": "competency_frameworks",
+      "module": "M4",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "active_version_id",
+          "type": "cuid",
+          "nullable": true,
+          "note": "FK to competency_framework_versions; set after first version"
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "unique": true,
+          "note": "one framework per tenant in MVP"
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    },
+    {
+      "name": "competency_framework_versions",
+      "module": "M4",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "framework_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "version_no",
+          "type": "int",
+          "nullable": false
+        },
+        {
+          "name": "provisioned_by_platform_user_id",
+          "type": "cuid",
+          "nullable": true,
+          "note": "set for initial onboarding version"
+        },
+        {
+          "name": "edited_by_user_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "notes",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        {
+          "type": "check",
+          "expr": "(provisioned_by_platform_user_id IS NOT NULL OR edited_by_user_id IS NOT NULL)"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "framework_id",
+            "version_no"
+          ],
+          "unique": true
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "framework_id"
+          ],
+          "ref": "competency_frameworks(id)",
+          "on_delete": "CASCADE"
+        }
+      ]
+    },
+    {
+      "name": "competencies",
+      "module": "M4",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "framework_version_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "code",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "nullable": true
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "framework_version_id",
+            "code"
+          ],
+          "unique": true
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "framework_version_id"
+          ],
+          "ref": "competency_framework_versions(id)",
+          "on_delete": "CASCADE"
+        }
+      ]
+    },
+    {
+      "name": "competency_levels",
+      "module": "M4",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "competency_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "rank",
+          "type": "int",
+          "nullable": false
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "competency_id",
+            "rank"
+          ],
+          "unique": true
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "competency_id"
+          ],
+          "ref": "competencies(id)",
+          "on_delete": "CASCADE"
+        }
+      ]
+    },
+    {
+      "name": "certification_rules",
+      "module": "M4",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "framework_version_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "validity_period_days",
+          "type": "int",
+          "nullable": false
+        },
+        {
+          "name": "recert_cadence_days",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "pre_expiry_reminder_days",
+          "type": "int[]",
+          "default": "ARRAY[30, 7]"
+        },
+        {
+          "name": "issuance_conditions",
+          "type": "jsonb",
+          "nullable": false,
+          "note": "e.g. {test_passed: true} or composite rules"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "framework_version_id",
+            "name"
+          ],
+          "unique": true
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "framework_version_id"
+          ],
+          "ref": "competency_framework_versions(id)",
+          "on_delete": "CASCADE"
+        }
+      ]
+    },
+    {
+      "name": "competency_mappings",
+      "module": "M4",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "framework_version_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "competency_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "required_level_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "module_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "role_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "certification_rule_id",
+          "type": "cuid",
+          "nullable": true
+        }
+      ],
+      "constraints": [
+        {
+          "type": "check",
+          "expr": "(module_id IS NOT NULL OR role_id IS NOT NULL)"
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "framework_version_id"
+          ],
+          "ref": "competency_framework_versions(id)",
+          "on_delete": "CASCADE"
+        },
+        {
+          "cols": [
+            "competency_id"
+          ],
+          "ref": "competencies(id)",
+          "on_delete": "CASCADE"
+        },
+        {
+          "cols": [
+            "required_level_id"
+          ],
+          "ref": "competency_levels(id)",
+          "on_delete": "SET NULL"
+        },
+        {
+          "cols": [
+            "module_id"
+          ],
+          "ref": "modules(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "role_id"
+          ],
+          "ref": "roles(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "certification_rule_id"
+          ],
+          "ref": "certification_rules(id)",
+          "on_delete": "SET NULL"
+        }
+      ]
+    },
+    {
+      "name": "compliance_states",
+      "module": "M4",
+      "tenant_scoped": true,
+      "note": "Materialized per-user/competency snapshot for fast matrix queries; rebuilt by engine.",
+      "columns": [
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "user_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "competency_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "status",
+          "type": "enum:compliance_status",
+          "nullable": false
+        },
+        {
+          "name": "source_certificate_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "last_evaluated_at",
+          "type": "timestamptz",
+          "default": "now()"
+        },
+        {
+          "name": "lapses_at",
+          "type": "timestamptz",
+          "nullable": true
+        }
+      ],
+      "constraints": [
+        {
+          "type": "primary_key",
+          "cols": [
+            "user_id",
+            "competency_id"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "tenant_id",
+            "status",
+            "lapses_at"
+          ]
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "user_id"
+          ],
+          "ref": "users(id)",
+          "on_delete": "CASCADE"
+        },
+        {
+          "cols": [
+            "competency_id"
+          ],
+          "ref": "competencies(id)",
+          "on_delete": "CASCADE"
+        }
+      ]
+    },
+    {
+      "name": "modules",
+      "module": "M7",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "slug",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "thumbnail_url",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "duration_minutes",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "is_active",
+          "type": "bool",
+          "default": "true"
+        },
+        {
+          "name": "current_published_version_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        },
+        {
+          "name": "updated_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "tenant_id",
+            "slug"
+          ],
+          "unique": true
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    },
+    {
+      "name": "module_versions",
+      "module": "M6",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "module_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "version_no",
+          "type": "int",
+          "nullable": false
+        },
+        {
+          "name": "status",
+          "type": "enum:module_version_status",
+          "default": "DRAFT"
+        },
+        {
+          "name": "content",
+          "type": "jsonb",
+          "nullable": false,
+          "note": "Typed schema: training section + assessment section + per-language translations"
+        },
+        {
+          "name": "total_marks",
+          "type": "int",
+          "nullable": false,
+          "default": "0"
+        },
+        {
+          "name": "pass_marks",
+          "type": "int",
+          "nullable": false,
+          "default": "0"
+        },
+        {
+          "name": "created_by_user_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "published_at",
+          "type": "timestamptz",
+          "nullable": true
+        },
+        {
+          "name": "published_by_user_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        },
+        {
+          "name": "updated_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        {
+          "type": "check",
+          "expr": "pass_marks <= total_marks"
+        },
+        {
+          "type": "check",
+          "expr": "(status <> 'PUBLISHED') OR (published_at IS NOT NULL AND published_by_user_id IS NOT NULL)"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "module_id",
+            "version_no"
+          ],
+          "unique": true
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "module_id"
+          ],
+          "ref": "modules(id)",
+          "on_delete": "CASCADE"
+        }
+      ],
+      "trigger": "PREVENT UPDATE/DELETE WHERE status = 'PUBLISHED' EXCEPT status\u2192ARCHIVED"
+    },
+    {
+      "name": "module_assets",
+      "module": "M7",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "module_version_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "kind",
+          "type": "text",
+          "nullable": false,
+          "note": "IMAGE|VIDEO|AUDIO|TRANSLATION_FILE"
+        },
+        {
+          "name": "language",
+          "type": "text",
+          "nullable": true,
+          "note": "for AUDIO/TRANSLATION_FILE"
+        },
+        {
+          "name": "slide_index",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "element_id",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "storage_key",
+          "type": "text",
+          "nullable": false,
+          "note": "deterministic per Database_Architecture.md \u00a75"
+        },
+        {
+          "name": "public_url",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "checksum",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "module_version_id"
+          ]
+        },
+        {
+          "cols": [
+            "storage_key"
+          ],
+          "unique": true
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "module_version_id"
+          ],
+          "ref": "module_versions(id)",
+          "on_delete": "CASCADE"
+        }
+      ]
+    },
+    {
+      "name": "translations",
+      "module": "M6",
+      "tenant_scoped": true,
+      "note": "Optional row-form for translations; content JSON may embed instead. Use one or the other, not both.",
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "module_version_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "language",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "element_path",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "text",
+          "type": "text",
+          "nullable": false
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "module_version_id",
+            "language",
+            "element_path"
+          ],
+          "unique": true
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "module_version_id"
+          ],
+          "ref": "module_versions(id)",
+          "on_delete": "CASCADE"
+        }
+      ]
+    },
+    {
+      "name": "assignments",
+      "module": "M8",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "user_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "module_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "module_version_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "assigned_by_user_id",
+          "type": "cuid",
+          "nullable": true,
+          "note": "NULL for system auto-assigns"
+        },
+        {
+          "name": "source",
+          "type": "enum:assignment_source",
+          "default": "MANUAL"
+        },
+        {
+          "name": "assigned_date",
+          "type": "timestamptz",
+          "default": "now()"
+        },
+        {
+          "name": "due_date",
+          "type": "timestamptz",
+          "nullable": true
+        },
+        {
+          "name": "active",
+          "type": "bool",
+          "default": "true",
+          "note": "false once terminal-passed for partial unique index"
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        },
+        {
+          "name": "updated_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "tenant_id",
+            "user_id",
+            "module_id"
+          ],
+          "unique": true,
+          "where": "active = true",
+          "note": "one active assignment per user+module"
+        },
+        {
+          "cols": [
+            "tenant_id",
+            "module_id"
+          ]
+        },
+        {
+          "cols": [
+            "tenant_id",
+            "due_date"
+          ]
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "user_id"
+          ],
+          "ref": "users(id)",
+          "on_delete": "CASCADE"
+        },
+        {
+          "cols": [
+            "module_id"
+          ],
+          "ref": "modules(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "module_version_id"
+          ],
+          "ref": "module_versions(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    },
+    {
+      "name": "assignment_progress",
+      "module": "M9",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "assignment_id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "training_status",
+          "type": "enum:training_status",
+          "default": "NOT_STARTED"
+        },
+        {
+          "name": "test_status",
+          "type": "enum:test_status",
+          "default": "NOT_STARTED"
+        },
+        {
+          "name": "current_slide",
+          "type": "int",
+          "default": "0"
+        },
+        {
+          "name": "marks_obtained",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "started_at",
+          "type": "timestamptz",
+          "nullable": true
+        },
+        {
+          "name": "completion_date",
+          "type": "timestamptz",
+          "nullable": true,
+          "note": "canonical name; never 'completed_date'"
+        },
+        {
+          "name": "updated_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "assignment_id"
+          ],
+          "ref": "assignments(id)",
+          "on_delete": "CASCADE"
+        },
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    },
+    {
+      "name": "player_events",
+      "module": "M9",
+      "tenant_scoped": true,
+      "note": "Append-only; partition by month on occurred_at.",
+      "columns": [
+        {
+          "name": "id",
+          "type": "bigint",
+          "pk": true,
+          "default": "identity"
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "assignment_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "user_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "module_version_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "event_type",
+          "type": "enum:player_event_type",
+          "nullable": false
+        },
+        {
+          "name": "slide_index",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "element_id",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "payload",
+          "type": "jsonb",
+          "nullable": true
+        },
+        {
+          "name": "occurred_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "assignment_id",
+            "occurred_at"
+          ]
+        },
+        {
+          "cols": [
+            "tenant_id",
+            "module_version_id",
+            "slide_index"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "certificates",
+      "module": "M5",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "user_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "module_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "module_version_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "competency_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "certification_rule_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "framework_version_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "assignment_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "certificate_number",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "status",
+          "type": "enum:certificate_status",
+          "default": "VALID"
+        },
+        {
+          "name": "issued_at",
+          "type": "timestamptz",
+          "default": "now()"
+        },
+        {
+          "name": "valid_until",
+          "type": "timestamptz",
+          "nullable": false
+        },
+        {
+          "name": "revoked_at",
+          "type": "timestamptz",
+          "nullable": true
+        },
+        {
+          "name": "revocation_reason",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "metadata",
+          "type": "jsonb",
+          "nullable": true
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "tenant_id",
+            "user_id",
+            "status",
+            "valid_until"
+          ]
+        },
+        {
+          "cols": [
+            "certificate_number"
+          ],
+          "unique": true
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "user_id"
+          ],
+          "ref": "users(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "certification_rule_id"
+          ],
+          "ref": "certification_rules(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "framework_version_id"
+          ],
+          "ref": "competency_framework_versions(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    },
+    {
+      "name": "certificate_reminders",
+      "module": "M5",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "certificate_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "kind",
+          "type": "text",
+          "nullable": false,
+          "note": "PRE_EXPIRY|EXPIRY|RECERT_DUE"
+        },
+        {
+          "name": "scheduled_for",
+          "type": "timestamptz",
+          "nullable": false
+        },
+        {
+          "name": "sent_at",
+          "type": "timestamptz",
+          "nullable": true
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "scheduled_for"
+          ],
+          "where": "sent_at IS NULL"
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "certificate_id"
+          ],
+          "ref": "certificates(id)",
+          "on_delete": "CASCADE"
+        }
+      ]
+    },
+    {
+      "name": "notifications",
+      "module": "M11",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": true,
+          "note": "NULL for platform-level"
+        },
+        {
+          "name": "recipient_user_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "target_role_code",
+          "type": "enum:role_code",
+          "nullable": true
+        },
+        {
+          "name": "type",
+          "type": "enum:notification_type",
+          "nullable": false
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "message",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "link",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "metadata",
+          "type": "jsonb",
+          "nullable": true
+        },
+        {
+          "name": "is_read",
+          "type": "bool",
+          "default": "false"
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        {
+          "type": "check",
+          "expr": "(recipient_user_id IS NOT NULL OR target_role_code IS NOT NULL)"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "tenant_id",
+            "recipient_user_id",
+            "is_read"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "notification_deliveries",
+      "module": "M11",
+      "tenant_scoped": true,
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "notification_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "channel",
+          "type": "enum:notification_channel",
+          "default": "IN_APP"
+        },
+        {
+          "name": "address",
+          "type": "text",
+          "nullable": true,
+          "note": "email/phone/device token; null for IN_APP"
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "default": "'PENDING'"
+        },
+        {
+          "name": "sent_at",
+          "type": "timestamptz",
+          "nullable": true
+        },
+        {
+          "name": "error",
+          "type": "text",
+          "nullable": true
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "notification_id"
+          ],
+          "ref": "notifications(id)",
+          "on_delete": "CASCADE"
+        }
+      ]
+    },
+    {
+      "name": "audit_logs",
+      "module": "M12",
+      "tenant_scoped": true,
+      "note": "INSERT-only. Partition by month on occurred_at. Retention configurable per tenant (default 7y).",
+      "columns": [
+        {
+          "name": "id",
+          "type": "bigint",
+          "pk": true,
+          "default": "identity"
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": true,
+          "note": "NULL for platform-level actions"
+        },
+        {
+          "name": "actor_user_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "actor_platform_user_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "action",
+          "type": "text",
+          "nullable": false,
+          "note": "verb like 'module.publish'"
+        },
+        {
+          "name": "target_type",
+          "type": "enum:audit_target_type",
+          "nullable": true
+        },
+        {
+          "name": "target_id",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "before",
+          "type": "jsonb",
+          "nullable": true
+        },
+        {
+          "name": "after",
+          "type": "jsonb",
+          "nullable": true
+        },
+        {
+          "name": "metadata",
+          "type": "jsonb",
+          "nullable": true
+        },
+        {
+          "name": "ip_address",
+          "type": "inet",
+          "nullable": true
+        },
+        {
+          "name": "user_agent",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "occurred_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "tenant_id",
+            "occurred_at"
+          ]
+        },
+        {
+          "cols": [
+            "action",
+            "occurred_at"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "outbox_events",
+      "module": "platform",
+      "tenant_scoped": true,
+      "note": "Transactional outbox for event-driven flows (M4\u2192M5, M9\u2192M4/M5/M10, etc.).",
+      "columns": [
+        {
+          "name": "id",
+          "type": "bigint",
+          "pk": true,
+          "default": "identity"
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "event_type",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "payload",
+          "type": "jsonb",
+          "nullable": false
+        },
+        {
+          "name": "available_at",
+          "type": "timestamptz",
+          "default": "now()"
+        },
+        {
+          "name": "processed_at",
+          "type": "timestamptz",
+          "nullable": true
+        },
+        {
+          "name": "attempts",
+          "type": "int",
+          "default": "0"
+        },
+        {
+          "name": "last_error",
+          "type": "text",
+          "nullable": true
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "processed_at",
+            "available_at"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "integration_configs",
+      "module": "M13",
+      "tenant_scoped": true,
+      "status": "later",
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "kind",
+          "type": "text",
+          "nullable": false,
+          "note": "SSO|BI|WEBHOOK|EMAIL|SMS|PUSH"
+        },
+        {
+          "name": "config_encrypted",
+          "type": "text",
+          "nullable": false,
+          "encrypted": true
+        },
+        {
+          "name": "is_active",
+          "type": "bool",
+          "default": "true"
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    },
+    {
+      "name": "api_keys",
+      "module": "M13",
+      "tenant_scoped": true,
+      "status": "later",
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "hash",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "scopes",
+          "type": "text[]",
+          "default": "ARRAY[]::text[]"
+        },
+        {
+          "name": "created_by_user_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "last_used_at",
+          "type": "timestamptz",
+          "nullable": true
+        },
+        {
+          "name": "revoked_at",
+          "type": "timestamptz",
+          "nullable": true
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "hash"
+          ],
+          "unique": true
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    },
+    {
+      "name": "template_catalog",
+      "module": "M6",
+      "tenant_scoped": false,
+      "note": "Platform-level slide templates (15 training + 5 assessment). Seed data, manageable by Platform Admin.",
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "template_id",
+          "type": "text",
+          "nullable": false,
+          "note": "stable identifier e.g. 'legal_definition_hero'"
+        },
+        {
+          "name": "category",
+          "type": "text",
+          "nullable": false,
+          "note": "'training' or 'assessment'"
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "layout_type",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "content_types",
+          "type": "text[]",
+          "nullable": false
+        },
+        {
+          "name": "text_constraints",
+          "type": "jsonb",
+          "nullable": false
+        },
+        {
+          "name": "supports_image",
+          "type": "bool",
+          "default": "true"
+        },
+        {
+          "name": "image_aspect_ratio",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "default_animation_id",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "brand_layer",
+          "type": "jsonb",
+          "nullable": true
+        },
+        {
+          "name": "assessment_type",
+          "type": "text",
+          "nullable": true,
+          "note": "null for training templates"
+        },
+        {
+          "name": "responsive_rules",
+          "type": "jsonb",
+          "nullable": true
+        },
+        {
+          "name": "is_active",
+          "type": "bool",
+          "default": "true"
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "template_id"
+          ],
+          "unique": true
+        }
+      ]
+    },
+    {
+      "name": "animation_library",
+      "module": "M6",
+      "tenant_scoped": false,
+      "note": "Platform-level animation presets (6 initial). AI selects by ID; renderer maps to CSS/animation code.",
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "animation_id",
+          "type": "text",
+          "nullable": false,
+          "note": "stable identifier e.g. 'fade_in'"
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "effect_description",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "duration_seconds",
+          "type": "float",
+          "nullable": false
+        },
+        {
+          "name": "best_for",
+          "type": "text[]",
+          "nullable": true
+        },
+        {
+          "name": "css_class",
+          "type": "text",
+          "nullable": false,
+          "note": "maps to actual animation implementation"
+        },
+        {
+          "name": "is_active",
+          "type": "bool",
+          "default": "true"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "animation_id"
+          ],
+          "unique": true
+        }
+      ]
+    },
+    {
+      "name": "fabrication_requests",
+      "module": "M6",
+      "tenant_scoped": true,
+      "note": "AI content fabrication pipeline state. One per AI Create session.",
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "created_by_user_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "note": "INTAKE_COMPLETE|CURRICULUM_GENERATING|CURRICULUM_REVIEW|CURRICULUM_APPROVED|CONTENT_GENERATING|CONTENT_REVIEW|CONTENT_APPROVED|ASSET_SOURCING|COMPILING|DRAFT_READY|EDITING|COMPLETED|FAILED"
+        },
+        {
+          "name": "input_request",
+          "type": "jsonb",
+          "nullable": false,
+          "note": "FabricationRequest object: title, competencies, jurisdiction, industry, org reqs, compliance context"
+        },
+        {
+          "name": "target_module_id",
+          "type": "cuid",
+          "nullable": true,
+          "note": "set when draft is created in Stage 5"
+        },
+        {
+          "name": "target_module_version_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "template_catalog_version",
+          "type": "text",
+          "nullable": true,
+          "note": "pins the catalog version used"
+        },
+        {
+          "name": "ai_provider",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "ai_model",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "total_ai_tokens_used",
+          "type": "int",
+          "default": "0"
+        },
+        {
+          "name": "estimated_cost_usd",
+          "type": "float",
+          "default": "0"
+        },
+        {
+          "name": "error_message",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        },
+        {
+          "name": "updated_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "tenant_id",
+            "status"
+          ]
+        },
+        {
+          "cols": [
+            "tenant_id",
+            "created_by_user_id"
+          ]
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "created_by_user_id"
+          ],
+          "ref": "users(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    },
+    {
+      "name": "fabrication_stages",
+      "module": "M6",
+      "tenant_scoped": true,
+      "note": "Per-stage output and audit trail for fabrication pipeline. Immutable once written (append new versions on re-roll).",
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "fabrication_request_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "stage",
+          "type": "text",
+          "nullable": false,
+          "note": "INTAKE|CURRICULUM|CONTENT_sm_XX|ASSET_SOURCING|COMPILE|QC_REVIEW"
+        },
+        {
+          "name": "sub_module_id",
+          "type": "text",
+          "nullable": true,
+          "note": "for Stage 3 parallel sub-module outputs"
+        },
+        {
+          "name": "version",
+          "type": "int",
+          "nullable": false,
+          "default": "1",
+          "note": "incremented on re-roll"
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "note": "GENERATING|COMPLETED|APPROVED|REJECTED|FAILED"
+        },
+        {
+          "name": "input_payload",
+          "type": "jsonb",
+          "nullable": true
+        },
+        {
+          "name": "output_payload",
+          "type": "jsonb",
+          "nullable": false,
+          "note": "curriculum outline, slide outlines, QC report, etc."
+        },
+        {
+          "name": "ai_tokens_input",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "ai_tokens_output",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "reviewed_by_user_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "reviewed_at",
+          "type": "timestamptz",
+          "nullable": true
+        },
+        {
+          "name": "review_notes",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "fabrication_request_id",
+            "stage",
+            "version"
+          ]
+        },
+        {
+          "cols": [
+            "tenant_id",
+            "created_at"
+          ]
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        },
+        {
+          "cols": [
+            "fabrication_request_id"
+          ],
+          "ref": "fabrication_requests(id)",
+          "on_delete": "CASCADE"
+        }
+      ]
+    },
+    {
+      "name": "credit_pricing",
+      "module": "M1",
+      "tenant_scoped": false,
+      "note": "Platform-level pricing table. Platform Admin defines credit cost per operation type. Versioned so historical transactions reference the price at time of use.",
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "operation",
+          "type": "text",
+          "nullable": false,
+          "note": "FABRICATION_CURRICULUM|FABRICATION_SLIDES_PER_SUBMODULE|FABRICATION_QC_REVIEW|TRANSLATION_PER_LANGUAGE|NARRATION_PER_LANGUAGE|DOCUMENT_CONVERSION"
+        },
+        {
+          "name": "credits_cost",
+          "type": "float",
+          "nullable": false
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "is_active",
+          "type": "bool",
+          "default": "true"
+        },
+        {
+          "name": "effective_from",
+          "type": "timestamptz",
+          "default": "now()"
+        },
+        {
+          "name": "effective_until",
+          "type": "timestamptz",
+          "nullable": true
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "operation",
+            "effective_from"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "credit_balances",
+      "module": "M1",
+      "tenant_scoped": true,
+      "note": "Current credit balance per tenant. Updated transactionally with credit_transactions.",
+      "columns": [
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "balance",
+          "type": "float",
+          "nullable": false,
+          "default": "0"
+        },
+        {
+          "name": "last_topped_up_at",
+          "type": "timestamptz",
+          "nullable": true
+        },
+        {
+          "name": "updated_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    },
+    {
+      "name": "credit_transactions",
+      "module": "M1",
+      "tenant_scoped": true,
+      "note": "Append-only ledger of credit debits and top-ups per tenant.",
+      "columns": [
+        {
+          "name": "id",
+          "type": "cuid",
+          "pk": true
+        },
+        {
+          "name": "tenant_id",
+          "type": "cuid",
+          "nullable": false
+        },
+        {
+          "name": "type",
+          "type": "text",
+          "nullable": false,
+          "note": "DEBIT|CREDIT|TOP_UP|ADJUSTMENT|REFUND"
+        },
+        {
+          "name": "operation",
+          "type": "text",
+          "nullable": true,
+          "note": "matches credit_pricing.operation for debits"
+        },
+        {
+          "name": "amount",
+          "type": "float",
+          "nullable": false,
+          "note": "positive for credits/top-ups, negative for debits"
+        },
+        {
+          "name": "balance_after",
+          "type": "float",
+          "nullable": false
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "reference_type",
+          "type": "text",
+          "nullable": true,
+          "note": "FABRICATION_REQUEST|MODULE_VERSION|etc."
+        },
+        {
+          "name": "reference_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "pricing_id",
+          "type": "cuid",
+          "nullable": true,
+          "note": "the credit_pricing row used at time of debit"
+        },
+        {
+          "name": "actor_user_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "actor_platform_user_id",
+          "type": "cuid",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "default": "now()"
+        }
+      ],
+      "indexes": [
+        {
+          "cols": [
+            "tenant_id",
+            "created_at"
+          ]
+        },
+        {
+          "cols": [
+            "tenant_id",
+            "operation",
+            "created_at"
+          ]
+        }
+      ],
+      "fks": [
+        {
+          "cols": [
+            "tenant_id"
+          ],
+          "ref": "tenants(id)",
+          "on_delete": "RESTRICT"
+        }
+      ]
+    }
+  ]
+}

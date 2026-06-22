@@ -1,0 +1,39 @@
+{
+  "slideId": "situational_judgment_disputed_finding",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 10,
+  "slideType": "interaction",
+  "templateId": "IT4",
+  "suggestedTemplateId": "IT4",
+  "title": "Interactive Scenario Handling Disputed Audit Findings",
+  "slideTitle": "Interactive Scenario Handling Disputed Audit Findings",
+  "learningPoint": "Navigating professional conflicts and maintaining auditing integrity when an operator disputes a non-conformity.",
+  "learningImportance": "high",
+  "contentIntent": "Present a branching scenario where a hospitality manager in Qatar disputes an OPRP non-conformity, requiring the inspector to choose the most professional, evidence-based, and regulatory-compliant response.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "Advanced Auditing Techniques",
+      "importance": "high",
+      "coverageReason": "Prepares inspectors for real-world operational challenges and disputes."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Develop and test soft skills, professional diplomacy, and adherence to objective evidence during audit disputes.",
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

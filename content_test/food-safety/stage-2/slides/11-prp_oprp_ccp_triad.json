@@ -1,0 +1,39 @@
+{
+  "slideId": "prp_oprp_ccp_triad",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 3,
+  "slideType": "learning",
+  "templateId": "T2",
+  "suggestedTemplateId": "T2",
+  "title": "The Triad of Control PRPs OPRPs and CCPs",
+  "slideTitle": "The Triad of Control PRPs OPRPs and CCPs",
+  "learningPoint": "Defining and distinguishing between Prerequisite Programs (PRPs), Operational Prerequisite Programs (OPRPs), and Critical Control Points (CCPs).",
+  "learningImportance": "critical",
+  "contentIntent": "Provide clear, advanced criteria for classifying control measures into PRPs, OPRPs, and CCPs, focusing on hazard assessment and level of control.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_iso22000"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "ISO 22000 FSMS Requirements",
+      "importance": "critical",
+      "coverageReason": "Crucial for inspectors to verify if hospitality operations have correctly classified their control measures."
+    }
+  ],
+  "scenarioGroup": "Information",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

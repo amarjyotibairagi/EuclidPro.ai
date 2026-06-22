@@ -1,0 +1,70 @@
+{
+  "slideId": "qatar_local_framework",
+  "moduleId": "topic_qatar_international_regs",
+  "topicId": "topic_qatar_international_regs",
+  "slideSequence": 2,
+  "slideType": "learning",
+  "templateId": "T2",
+  "suggestedTemplateId": "T2",
+  "title": "Qatar Food Safety Regulatory Framework",
+  "slideTitle": "Qatar Food Safety Regulatory Framework",
+  "learningPoint": "Qatar's food safety is governed by Law No. 8 of 1990, overseen by the Ministry of Public Health and local municipalities.",
+  "learningImportance": "high",
+  "contentIntent": "Detail the roles of the Ministry of Public Health, the Ministry of Municipality, and key local laws governing food control and inspections in Qatar.",
+  "content": {
+    "intro": "Qatar's food safety ecosystem integrates national legislation with international standards like ISO 22000. Inspectors must navigate specific ministerial roles to enforce compliance.",
+    "items": [
+      {
+        "itemId": "law_8_1990",
+        "itemTitle": "Law No. 8 of 1990",
+        "itemBody": "The foundational legislative act regulating human food control in Qatar. It defines prohibited foods, labeling mandates, and seizure protocols."
+      },
+      {
+        "itemId": "moph_role",
+        "itemTitle": "Ministry of Public Health (MoPH)",
+        "itemBody": "Oversees imported food safety, port-of-entry inspections, and national policy alignment with international HACCP and ISO standards."
+      },
+      {
+        "itemId": "municipality_role",
+        "itemTitle": "Ministry of Municipality",
+        "itemBody": "Executes local inspections, issues health certificates, and monitors daily compliance in hospitality and retail venues across Qatar."
+      }
+    ]
+  },
+  "mandatoryCoverage": [
+    "cov_qatar_regs"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_government",
+      "keywords": [
+        "government",
+        "building",
+        "authority"
+      ],
+      "category": "compliance",
+      "style": "outline",
+      "resolvedIconName": "government"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Qatar Local Regulations",
+      "importance": "high",
+      "coverageReason": "Inspectors must know the specific legal authorities and laws governing food safety in Qatar."
+    }
+  ],
+  "scenarioGroup": "Information",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Navigating Qatar and International Regulations",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

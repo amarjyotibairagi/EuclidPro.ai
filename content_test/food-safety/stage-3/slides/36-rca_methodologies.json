@@ -1,0 +1,122 @@
+{
+  "slideId": "rca_methodologies",
+  "moduleId": "topic_nonconformity_capa",
+  "topicId": "topic_nonconformity_capa",
+  "slideSequence": 4,
+  "slideType": "learning",
+  "templateId": "T3",
+  "suggestedTemplateId": "T3",
+  "title": "Root Cause Analysis: 5 Whys vs. Fishbone Diagram",
+  "slideTitle": "Root Cause Analysis: 5 Whys vs. Fishbone Diagram",
+  "learningPoint": "While the 5 Whys method is ideal for linear, straightforward failures, the Fishbone (Ishikawa) diagram is superior for complex, multi-variable food safety incidents.",
+  "learningImportance": "high",
+  "contentIntent": "Compare the application, strengths, and limitations of the 5 Whys and Fishbone diagram methodologies within a hospitality food safety audit context.",
+  "content": {
+    "left": {
+      "header": "The 5 Whys Methodology",
+      "body": "Ideal for linear, straightforward failures. By repeatedly asking 'why', inspectors trace a direct path to a single operational breakdown, like a HACCP omission. However, this method can oversimplify complex, multi-variable systemic issues."
+    },
+    "right": {
+      "header": "Fishbone (Ishikawa) Diagram",
+      "body": "Essential for complex, systemic food safety incidents under ISO 22000. It categorizes causes across machinery, methods, materials, and personnel. This lets auditors map complex interactions and identify multiple contributing failures at once."
+    }
+  },
+  "mandatoryCoverage": [
+    "cov_haccp_adv",
+    "cov_iso22000"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_LEFT_MEDIA",
+      "required": false,
+      "keywords": [
+        "Root Cause Analysis 5 Whys vs",
+        "While the 5 Whys method is ideal",
+        "complex",
+        "diagram",
+        "fishbone",
+        "whys",
+        "failures",
+        "food",
+        "ideal",
+        "incidents",
+        "hospitality",
+        "operational staff"
+      ],
+      "description": "Runtime visual for generated slide content: Root Cause Analysis: 5 Whys vs. Fishbone Diagram: While the 5 Whys method is ideal for linear, straightforward failures, the Fishbone (Ishikawa) diagram is superior for complex, multi-variable food safety incidents.",
+      "style": "vector illustration",
+      "orientation": "square",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "5 whys",
+          "analysis",
+          "flowchart"
+        ],
+        "description": "A clean, conceptual diagram representing the linear progression of the 5 Whys methodology.",
+        "style": "vector illustration",
+        "orientation": "square"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/33622710/pexels-photo-33622710.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "33622710",
+      "photographer": "Rumata E",
+      "sourceUrl": "https://www.pexels.com/@rumata"
+    },
+    {
+      "binding": "PH_RIGHT_MEDIA",
+      "required": false,
+      "keywords": [
+        "Root Cause Analysis 5 Whys vs",
+        "While the 5 Whys method is ideal",
+        "complex",
+        "diagram",
+        "fishbone",
+        "whys",
+        "failures",
+        "food",
+        "ideal",
+        "incidents",
+        "hospitality",
+        "operational staff"
+      ],
+      "description": "Runtime visual for generated slide content: Root Cause Analysis: 5 Whys vs. Fishbone Diagram: While the 5 Whys method is ideal for linear, straightforward failures, the Fishbone (Ishikawa) diagram is superior for complex, multi-variable food safety incidents.",
+      "style": "vector illustration",
+      "orientation": "square",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "fishbone",
+          "ishikawa",
+          "diagram"
+        ],
+        "description": "A clean, conceptual diagram representing the multi-branch structure of a Fishbone (Ishikawa) diagram.",
+        "style": "vector illustration",
+        "orientation": "square"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/7693194/pexels-photo-7693194.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "7693194",
+      "photographer": "Yan Krukau",
+      "sourceUrl": "https://www.pexels.com/@yankrukov"
+    }
+  ],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "RCA Methodologies",
+      "importance": "high",
+      "coverageReason": "Inspectors need to evaluate if a facility used the appropriate tool for their root cause analysis."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

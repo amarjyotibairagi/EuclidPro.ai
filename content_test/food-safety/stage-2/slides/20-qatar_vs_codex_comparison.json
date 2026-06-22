@@ -1,0 +1,73 @@
+{
+  "slideId": "qatar_vs_codex_comparison",
+  "moduleId": "topic_qatar_international_regs",
+  "topicId": "topic_qatar_international_regs",
+  "slideSequence": 2,
+  "slideType": "learning",
+  "templateId": "T3",
+  "suggestedTemplateId": "T3",
+  "title": "Comparing Qatar Municipality Rules and Codex Standards",
+  "slideTitle": "Comparing Qatar Municipality Rules and Codex Standards",
+  "learningPoint": "While Codex provides the global scientific baseline, Qatar local municipality regulations often impose stricter prescriptive requirements on temperature control and shelf-life.",
+  "learningImportance": "high",
+  "contentIntent": "Contrast the risk-based, flexible nature of Codex Alimentarius with the specific, prescriptive local mandates of Qatar municipalities regarding hospitality operations.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_qatar_regs"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_LEFT_MEDIA",
+      "required": false,
+      "keywords": [
+        "qatar municipality",
+        "local enforcement"
+      ],
+      "description": "Visual representation of Qatar local municipality inspection focus.",
+      "style": "clean vector",
+      "orientation": "square"
+    },
+    {
+      "binding": "PH_RIGHT_MEDIA",
+      "required": false,
+      "keywords": [
+        "codex alimentarius",
+        "global standards"
+      ],
+      "description": "Visual representation of Codex Alimentarius global standards.",
+      "style": "clean vector",
+      "orientation": "square"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "icon_comparison",
+      "keywords": [
+        "compare",
+        "contrast",
+        "difference"
+      ],
+      "category": "conceptual",
+      "style": "line"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Qatar vs Codex Standards",
+      "importance": "high",
+      "coverageReason": "Inspectors must identify where local Qatar regulations supersede international guidelines."
+    }
+  ],
+  "scenarioGroup": "Information",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Navigating Qatar and International Regulations",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

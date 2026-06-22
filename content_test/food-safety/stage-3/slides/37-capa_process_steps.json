@@ -1,0 +1,81 @@
+{
+  "slideId": "capa_process_steps",
+  "moduleId": "topic_nonconformity_capa",
+  "topicId": "topic_nonconformity_capa",
+  "slideSequence": 5,
+  "slideType": "learning",
+  "templateId": "T4",
+  "suggestedTemplateId": "T4",
+  "title": "The Systematic CAPA Evaluation Process",
+  "slideTitle": "The Systematic CAPA Evaluation Process",
+  "learningPoint": "Evaluating a CAPA requires verifying that the facility has moved beyond immediate correction to address the root cause and prevent recurrence.",
+  "learningImportance": "critical",
+  "contentIntent": "Detail the sequential steps an inspector must follow to evaluate a facility's CAPA plan, from immediate containment to verification of long-term effectiveness.",
+  "content": {
+    "steps": [
+      {
+        "stepId": "step_01",
+        "stepLabel": "01",
+        "stepTitle": "Containment & Correction",
+        "stepBody": "Verify that the hospitality facility immediately isolated affected food products and implemented rapid containment. Ensure no non-conforming items entered the supply chain or reached consumers."
+      },
+      {
+        "stepId": "step_02",
+        "stepLabel": "02",
+        "stepTitle": "Root Cause Analysis",
+        "stepBody": "Evaluate the depth of the root cause investigation. Confirm they bypassed superficial errors to identify systemic failures in their ISO 22000 or HACCP management frameworks."
+      },
+      {
+        "stepId": "step_03",
+        "stepLabel": "03",
+        "stepTitle": "Action Plan Alignment",
+        "stepBody": "Assess the proposed CAPA plan for feasibility. The actions must directly target the identified root cause, align with international standards, and prevent future process deviations."
+      },
+      {
+        "stepId": "step_04",
+        "stepLabel": "04",
+        "stepTitle": "Evidence Auditing",
+        "stepBody": "Audit implementation records, training logs, and updated standard operating procedures. Demand objective, documented evidence that the approved corrective actions were fully executed."
+      },
+      {
+        "stepId": "step_05",
+        "stepLabel": "05",
+        "stepTitle": "Effectiveness Verification",
+        "stepBody": "Verify long-term effectiveness over a defined operational period. Confirm through onsite inspection and testing that the hazard remains controlled and the system is stable."
+      }
+    ]
+  },
+  "mandatoryCoverage": [
+    "cov_haccp_adv",
+    "cov_iso22000",
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "CAPA Evaluation Process",
+      "importance": "critical",
+      "coverageReason": "Inspectors must systematically verify that CAPAs actually prevent recurrence of food safety hazards."
+    }
+  ],
+  "scenarioGroup": "Process",
+  "interactionGoal": null,
+  "processStepHints": [
+    "Verify immediate correction and containment of affected food products",
+    "Evaluate the root cause analysis for depth and systemic focus",
+    "Assess the proposed corrective action plan for feasibility and alignment",
+    "Audit the implementation records and objective evidence of actions taken",
+    "Verify the effectiveness of the preventive actions over a defined period"
+  ],
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

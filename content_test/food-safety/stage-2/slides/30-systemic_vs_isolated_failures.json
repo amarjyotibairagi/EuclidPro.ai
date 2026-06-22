@@ -1,0 +1,51 @@
+{
+  "slideId": "systemic_vs_isolated_failures",
+  "moduleId": "topic_risk_based_inspection",
+  "topicId": "topic_risk_based_inspection",
+  "slideSequence": 6,
+  "slideType": "learning",
+  "templateId": "T6",
+  "suggestedTemplateId": "T6",
+  "title": "Case Study: Systemic vs. Isolated Failures",
+  "slideTitle": "Case Study: Systemic vs. Isolated Failures",
+  "learningPoint": "Distinguishing between an isolated human error and a systemic failure of the FSMS is critical for issuing accurate non-conformities and driving corrective action.",
+  "learningImportance": "critical",
+  "contentIntent": "Analyze a real-world hospitality scenario where multiple minor temperature deviations point to a systemic failure in the cooling process rather than isolated staff negligence.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_inspection_audit",
+    "cov_hospitality_hazards"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_case_study",
+      "keywords": [
+        "case study",
+        "analysis",
+        "research"
+      ],
+      "category": "conceptual",
+      "style": "solid"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Systemic Failure Identification",
+      "importance": "critical",
+      "coverageReason": "Inspectors must differentiate between isolated incidents and systemic FSMS breakdowns."
+    }
+  ],
+  "scenarioGroup": "Application",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

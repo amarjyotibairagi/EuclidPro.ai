@@ -1,0 +1,95 @@
+{
+  "$schema": "https://euclidpro.dev/schemas/report_catalog.v1.json",
+  "product": "Euclid Pro",
+  "version": "1.0.0",
+  "reports": [
+    {
+      "id": "RPT-01", "name": "Admin Dashboard",
+      "api_operation": "rep.adminDashboard",
+      "roles": ["TENANT_ADMIN"],
+      "components": [
+        {"type": "kpi_card", "metric": "active_workforce", "source": "users WHERE deactivated_at IS NULL"},
+        {"type": "kpi_card", "metric": "completion_rate", "source": "assignments/assignment_progress"},
+        {"type": "kpi_card", "metric": "pending_assessments", "source": "assignment_progress WHERE test_status IN (NOT_STARTED, ONGOING)"},
+        {"type": "kpi_card", "metric": "active_assignments", "source": "assignments WHERE active=true"},
+        {"type": "pie_chart", "metric": "training_status_distribution", "segments": ["NOT_STARTED", "ONGOING", "COMPLETED"]},
+        {"type": "pie_chart", "metric": "test_status_distribution", "segments": ["NOT_STARTED", "ONGOING", "PASSED", "FAILED"]},
+        {"type": "line_chart", "metric": "monthly_completion_trend"},
+        {"type": "table", "metric": "recent_activity", "source": "audit_logs ORDER BY occurred_at DESC", "note": "REAL data — no mock"}
+      ],
+      "filters": ["company_filter"],
+      "export": ["PDF"]
+    },
+    {
+      "id": "RPT-02", "name": "Training Analytics Report",
+      "api_operation": "rep.summary",
+      "roles": ["TENANT_ADMIN", "ASSESSOR_MANAGER"],
+      "components": [
+        {"type": "summary_cards", "metrics": ["total_workforce", "active_modules", "avg_score", "global_pass_rate"]},
+        {"type": "bar_chart", "metric": "per_team_completion"},
+        {"type": "bar_chart", "metric": "per_depot_completion"},
+        {"type": "bar_chart", "metric": "per_designation_completion"},
+        {"type": "bar_chart", "metric": "per_module_completion"},
+        {"type": "pie_chart", "metric": "training_status"},
+        {"type": "pie_chart", "metric": "test_status"}
+      ],
+      "filters": ["date_range", "depot_id", "team_id", "designation_id"],
+      "drill_down": true,
+      "drill_down_note": "Every chart segment resolves to rep.drillDown — no unimplemented segments (BR-RPT-2)",
+      "export": ["CSV", "PDF"]
+    },
+    {
+      "id": "RPT-03", "name": "Competency / Training Matrix",
+      "api_operation": "compliance.getMatrix",
+      "roles": ["TENANT_ADMIN", "ASSESSOR_MANAGER"],
+      "components": [
+        {"type": "heatmap_grid", "rows": "users", "columns": "competencies", "cell_values": ["COMPLIANT", "LAPSING", "LAPSED", "UNKNOWN"]}
+      ],
+      "filters": ["team_id", "designation_id", "location_id", "competency_id"],
+      "drill_down": true,
+      "drill_down_note": "Click cell → popover with cert details, expiry, re-assign CTA",
+      "export": ["CSV"],
+      "responsive_note": "Tablet: horizontal scroll inside container, sticky row headers. Mobile: card-per-user."
+    },
+    {
+      "id": "RPT-04", "name": "Slide-Level Analytics",
+      "api_operation": "rep.drillDown (segment=slide_analytics)",
+      "roles": ["TENANT_ADMIN", "AUTHOR"],
+      "components": [
+        {"type": "table", "columns": ["module", "version", "slide_index", "element_type", "avg_time_seconds", "completion_rate", "quiz_correct_rate"]}
+      ],
+      "source": "player_events aggregated",
+      "filters": ["module_id", "version_id", "date_range"],
+      "export": ["CSV"]
+    },
+    {
+      "id": "RPT-05", "name": "Certificate Status Report",
+      "api_operation": "cert.list",
+      "roles": ["TENANT_ADMIN", "ASSESSOR_MANAGER"],
+      "components": [
+        {"type": "table", "columns": ["user", "certificate", "competency", "status", "issued_at", "valid_until", "days_remaining"]}
+      ],
+      "filters": ["status", "expiring_within_days", "user_id", "competency_id"],
+      "export": ["CSV"]
+    },
+    {
+      "id": "RPT-06", "name": "Credit Usage Report",
+      "api_operation": "credit.getTransactions",
+      "roles": ["TENANT_ADMIN"],
+      "components": [
+        {"type": "summary_cards", "metrics": ["current_balance", "total_spent_period", "top_operation"]},
+        {"type": "bar_chart", "metric": "credits_by_operation_type"},
+        {"type": "table", "columns": ["date", "operation", "amount", "balance_after", "actor", "reference"]}
+      ],
+      "filters": ["date_range", "operation_type"],
+      "export": ["CSV"]
+    }
+  ],
+  "exports": [
+    {"id": "EXP-01", "name": "Users Export", "api_operation": "rep.exportCSV (kind=users)", "format": "CSV", "note": "Active/pending/all user lists with master data attributes"},
+    {"id": "EXP-02", "name": "Modules Export", "api_operation": "rep.exportCSV (kind=modules)", "format": "CSV", "note": "Module list with version, status, completion counts"},
+    {"id": "EXP-03", "name": "Assignments Export", "api_operation": "rep.exportCSV (kind=assignments)", "format": "CSV", "note": "Assignment records with progress, scores, completion dates"},
+    {"id": "EXP-04", "name": "Audit Log Export", "api_operation": "audit.export", "format": "CSV", "note": "Full audit trail filtered by date/action/actor"},
+    {"id": "EXP-05", "name": "Report PDF", "api_operation": "rep.exportPDF", "format": "PDF", "note": "Server-side generated (worker); not browser-side"}
+  ]
+}

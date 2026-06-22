@@ -1,0 +1,69 @@
+{
+  "slideId": "slide_auditing_evidence",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 6,
+  "slideType": "learning",
+  "templateId": "T2",
+  "suggestedTemplateId": "T2",
+  "title": "Advanced Auditing: Gathering Objective Evidence",
+  "slideTitle": "Advanced Auditing: Gathering Objective Evidence",
+  "learningPoint": "Food safety inspectors must rely on objective evidence—records, interviews, and direct observations—rather than assumptions during an FSMS audit.",
+  "learningImportance": "high",
+  "contentIntent": "Explain the types of objective evidence required to verify FSMS compliance, focusing on triangulation (records, interviews, observation).",
+  "content": {
+    "intro": "To verify ISO 22000 and HACCP compliance, inspectors must triangulate objective evidence. Using three distinct pillars eliminates assumptions and ensures systemic validity.",
+    "items": [
+      {
+        "itemId": "evidence_records",
+        "itemTitle": "Documented Records and Logs",
+        "itemBody": "Analyze critical control point logs, calibration records, and corrective action files to verify continuous, historical HACCP compliance."
+      },
+      {
+        "itemId": "evidence_interviews",
+        "itemTitle": "Structured Personnel Interviews",
+        "itemBody": "Question food handlers and managers to assess food safety culture, competency, and practical understanding of ISO 22000 protocols."
+      },
+      {
+        "itemId": "evidence_observations",
+        "itemTitle": "Direct Physical Observation",
+        "itemBody": "Witness live operations, from hygiene practices to thermal processing, to confirm that actual daily practices match written procedures."
+      }
+    ]
+  },
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_evidence",
+      "keywords": [
+        "evidence",
+        "audit"
+      ],
+      "category": "compliance",
+      "style": "filled",
+      "resolvedIconName": "evidence"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Objective Evidence Gathering",
+      "importance": "high",
+      "coverageReason": "Inspectors must know how to gather and triangulate evidence to support audit findings."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

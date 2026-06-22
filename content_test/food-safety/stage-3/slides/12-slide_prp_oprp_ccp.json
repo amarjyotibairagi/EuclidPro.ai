@@ -1,0 +1,130 @@
+{
+  "slideId": "slide_prp_oprp_ccp",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 3,
+  "slideType": "learning",
+  "templateId": "T3",
+  "suggestedTemplateId": "T3",
+  "title": "Categorizing Controls: PRPs, OPRPs, and CCPs",
+  "slideTitle": "Categorizing Controls: PRPs, OPRPs, and CCPs",
+  "learningPoint": "Distinguishing between Prerequisite Programs (PRPs), Operational PRPs (OPRPs), and Critical Control Points (CCPs) is vital for effective hazard control.",
+  "learningImportance": "critical",
+  "contentIntent": "Compare and contrast PRPs, OPRPs, and CCPs, providing clear criteria and hospitality-specific examples for each category.",
+  "content": {
+    "left": {
+      "header": "Operational PRPs (OPRPs)",
+      "body": "OPRPs control identified food safety hazards using action criteria rather than strict critical limits. They manage cross-contamination, rapid-chilling, and allergen segregation during high-volume banquet preparation."
+    },
+    "right": {
+      "header": "Critical Control Points (CCPs)",
+      "body": "CCPs use measurable critical limits to prevent, eliminate, or reduce hazards to safe levels. Examples include core temperature monitoring during cooking, where any failure demands immediate product rejection and corrective action."
+    }
+  },
+  "mandatoryCoverage": [
+    "cov_iso22000"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_LEFT_MEDIA",
+      "required": false,
+      "keywords": [
+        "Categorizing Controls PRPs OPRPs and CCPs",
+        "Distinguishing between Prerequisite Programs PRPs",
+        "ccps",
+        "oprps",
+        "prps",
+        "control",
+        "critical",
+        "action",
+        "criteria",
+        "examples",
+        "hospitality",
+        "operational staff"
+      ],
+      "description": "Runtime visual for generated slide content: Categorizing Controls: PRPs, OPRPs, and CCPs: Distinguishing between Prerequisite Programs (PRPs), Operational PRPs (OPRPs), and Critical Control Points (CCPs) is vital for effective hazard control.: Operational PRPs (OPRPs)",
+      "style": "photo",
+      "orientation": "any",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "OPRP",
+          "hospitality"
+        ],
+        "description": "Visual representation of an OPRP control like cross-contamination prevention.",
+        "style": "photo",
+        "orientation": "any"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/31613326/pexels-photo-31613326.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "31613326",
+      "photographer": "Cosmetica Academy",
+      "sourceUrl": "https://www.pexels.com/@cosmetica-academy-2149795492"
+    },
+    {
+      "binding": "PH_RIGHT_MEDIA",
+      "required": false,
+      "keywords": [
+        "Categorizing Controls PRPs OPRPs and CCPs",
+        "Distinguishing between Prerequisite Programs PRPs",
+        "ccps",
+        "oprps",
+        "prps",
+        "control",
+        "critical",
+        "action",
+        "criteria",
+        "examples",
+        "hospitality",
+        "operational staff"
+      ],
+      "description": "Runtime visual for generated slide content: Categorizing Controls: PRPs, OPRPs, and CCPs: Distinguishing between Prerequisite Programs (PRPs), Operational PRPs (OPRPs), and Critical Control Points (CCPs) is vital for effective hazard control.: Operational PRPs (OPRPs)",
+      "style": "photo",
+      "orientation": "any",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "CCP",
+          "cooking temperature"
+        ],
+        "description": "Visual representation of a CCP control like cooking temperature monitoring.",
+        "style": "photo",
+        "orientation": "any"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/12234106/pexels-photo-12234106.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "12234106",
+      "photographer": "Daniel Andraski",
+      "sourceUrl": "https://www.pexels.com/@daniel-andraski-197681005"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "icon_compare",
+      "keywords": [
+        "compare",
+        "difference"
+      ],
+      "category": "conceptual",
+      "style": "duotone",
+      "resolvedIconName": "compare"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "PRP vs OPRP vs CCP",
+      "importance": "critical",
+      "coverageReason": "Crucial competency for inspectors to verify correct classification of control measures during audits."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

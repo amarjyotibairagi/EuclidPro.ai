@@ -1,0 +1,69 @@
+{
+  "slideId": "slide_fsms_architecture",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 2,
+  "slideType": "learning",
+  "templateId": "T2",
+  "suggestedTemplateId": "T2",
+  "title": "Core Pillars of ISO 22000:2018",
+  "slideTitle": "Core Pillars of ISO 22000:2018",
+  "learningPoint": "A robust FSMS requires organizational context, leadership commitment, and proactive planning to address food safety risks.",
+  "learningImportance": "medium",
+  "contentIntent": "Detail the key clauses of ISO 22000 (Context, Leadership, Planning, Support) and how they apply specifically to hospitality operations.",
+  "content": {
+    "intro": "An advanced ISO 22000:2018 Food Safety Management System (FSMS) in hospitality requires a structured architectural framework that moves beyond basic hygiene to systemic, risk-based auditing.",
+    "items": [
+      {
+        "itemId": "pillar_context",
+        "itemTitle": "Organizational Context (Clause 4)",
+        "itemBody": "Inspectors evaluate how venues identify internal and external issues, including Qatari regulations and global supply chains."
+      },
+      {
+        "itemId": "pillar_leadership",
+        "itemTitle": "Leadership & Commitment (Clause 5)",
+        "itemBody": "Auditors seek active management dedication, clear food safety policies, and defined accountability rather than passive compliance."
+      },
+      {
+        "itemId": "pillar_planning",
+        "itemTitle": "Proactive Planning (Clause 6)",
+        "itemBody": "This involves systemic risk identification, setting measurable food safety objectives, and planning changes to prevent HACCP failures."
+      },
+      {
+        "itemId": "pillar_support",
+        "itemTitle": "Support & Resources (Clause 7)",
+        "itemBody": "Evaluation of critical infrastructure, staff competency, robust communication channels, and documented information necessary to sustain the FSMS."
+      }
+    ]
+  },
+  "mandatoryCoverage": [
+    "cov_iso22000"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_pillars",
+      "keywords": [
+        "leadership",
+        "planning",
+        "support"
+      ],
+      "category": "conceptual",
+      "style": "line",
+      "resolvedIconName": "leadership"
+    }
+  ],
+  "assessmentCoverage": [],
+  "scenarioGroup": "Information",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

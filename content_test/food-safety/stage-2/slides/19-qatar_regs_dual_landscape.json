@@ -1,0 +1,64 @@
+{
+  "slideId": "qatar_regs_dual_landscape",
+  "moduleId": "topic_qatar_international_regs",
+  "topicId": "topic_qatar_international_regs",
+  "slideSequence": 1,
+  "slideType": "learning",
+  "templateId": "T1",
+  "suggestedTemplateId": "T1",
+  "title": "The Dual Regulatory Landscape in Qatar Hospitality",
+  "slideTitle": "The Dual Regulatory Landscape in Qatar Hospitality",
+  "learningPoint": "Food safety inspectors must navigate both Qatar local municipality laws and international standards to ensure comprehensive compliance.",
+  "learningImportance": "high",
+  "contentIntent": "Explain the co-existence of local Qatar Ministry of Public Health regulations and international frameworks like ISO 22000, highlighting how inspectors must reconcile differences in operational audits.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_qatar_regs"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_MEDIA",
+      "required": true,
+      "keywords": [
+        "regulatory compliance",
+        "qatar municipality",
+        "iso 22000",
+        "food safety audit"
+      ],
+      "description": "A conceptual graphic showing a balance scale weighing Qatar local municipality regulations against international ISO standards.",
+      "style": "professional infographic",
+      "orientation": "landscape"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "icon_compliance",
+      "keywords": [
+        "scale",
+        "law",
+        "compliance"
+      ],
+      "category": "compliance",
+      "style": "outline"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Dual Regulatory Compliance",
+      "importance": "high",
+      "coverageReason": "Inspectors must understand how to balance local Qatar laws with international standards during audits."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Navigating Qatar and International Regulations",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

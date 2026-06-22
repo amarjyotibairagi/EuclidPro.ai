@@ -1,0 +1,57 @@
+{
+  "slideId": "adv_haccp_sous_vide_case",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 7,
+  "slideType": "learning",
+  "templateId": "T6",
+  "suggestedTemplateId": "T6",
+  "title": "Case Study: Validating Sous-Vide in Luxury Hotels",
+  "slideTitle": "Case Study: Validating Sous-Vide in Luxury Hotels",
+  "learningPoint": "Low-temperature, long-time cooking (sous-vide) requires rigorous validation of anaerobic pathogen controls, specifically Clostridium botulinum.",
+  "learningImportance": "critical",
+  "contentIntent": "Analyze a real-world scenario where a hotel kitchen implements sous-vide cooking, detailing how the inspector audits their validation data.",
+  "content": {
+    "quote": "We must prove our water baths maintain a uniform 54°C across all zones for our 72-hour short ribs, ensuring we completely bypass the critical germination window for anaerobic spores.",
+    "citation": "Executive Chef, Doha Luxury Resort & Spa",
+    "context": "During an audit of a luxury hotel in Doha, a food inspector reviews HACCP validation files for a new low-temperature sous-vide menu. The kitchen must demonstrate how they control non-proteolytic Clostridium botulinum without traditional high-heat steps.",
+    "commentary": "Under ISO 22000, inspectors verify the validation protocol includes precise thermocouple calibration, continuous cold-chain monitoring, and rapid post-cook chilling. Relying solely on default equipment displays without independent data logging is a critical failure."
+  },
+  "mandatoryCoverage": [
+    "cov_haccp_adv",
+    "cov_hospitality_hazards"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_case_study",
+      "keywords": [
+        "book",
+        "case",
+        "study"
+      ],
+      "category": "conceptual",
+      "style": "duotone",
+      "resolvedIconName": "book"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Sous-Vide Validation",
+      "importance": "critical",
+      "coverageReason": "Assess ability to audit specialized cooking validation records."
+    }
+  ],
+  "scenarioGroup": "Application",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

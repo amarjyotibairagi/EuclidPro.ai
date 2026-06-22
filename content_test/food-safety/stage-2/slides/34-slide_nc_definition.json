@@ -1,0 +1,65 @@
+{
+  "slideId": "slide_nc_definition",
+  "moduleId": "topic_nonconformity_capa",
+  "topicId": "topic_nonconformity_capa",
+  "slideSequence": 1,
+  "slideType": "learning",
+  "templateId": "T1",
+  "suggestedTemplateId": "T1",
+  "title": "Defining Non-Conformity in Advanced FSMS Audits",
+  "slideTitle": "Defining Non-Conformity in Advanced FSMS Audits",
+  "learningPoint": "A non-conformity is a non-fulfillment of a specified requirement, representing a systemic failure in the FSMS rather than an isolated operational mistake.",
+  "learningImportance": "high",
+  "contentIntent": "Explain the definition of non-conformity under ISO 22000 and advanced HACCP, emphasizing that inspectors must look for systemic breakdowns rather than simple hygiene slips.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_iso22000",
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_MEDIA",
+      "required": true,
+      "keywords": [
+        "audit",
+        "non-conformity",
+        "food safety inspector",
+        "document review"
+      ],
+      "description": "An inspector reviewing a digital tablet in a professional kitchen environment, highlighting a compliance checklist.",
+      "style": "professional photography",
+      "orientation": "landscape"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "icon_nc",
+      "keywords": [
+        "warning",
+        "compliance",
+        "alert"
+      ],
+      "category": "compliance",
+      "style": "outline"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Non-Conformity Definition",
+      "importance": "high",
+      "coverageReason": "Inspectors must distinguish between isolated incidents and systemic non-conformities."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

@@ -1,0 +1,19 @@
+import { ThemeTokenRequirement } from "../types";
+
+export const ThemeTokens: Record<ThemeTokenRequirement, string> = {
+  BACKGROUND_PRIMARY: "BACKGROUND_PRIMARY",
+  BACKGROUND_SECONDARY: "BACKGROUND_SECONDARY",
+  BACKGROUND_CARD: "BACKGROUND_CARD",
+  TEXT_PRIMARY: "TEXT_PRIMARY",
+  TEXT_SECONDARY: "TEXT_SECONDARY",
+  TEXT_ITALIC: "TEXT_ITALIC",
+  ACCENT_PRIMARY: "ACCENT_PRIMARY",
+  BORDER_PRIMARY: "BORDER_PRIMARY",
+  BORDER_CARD: "BORDER_CARD",
+  SHADOW_PRIMARY: "SHADOW_PRIMARY",
+  SUCCESS: "SUCCESS",
+  WARNING: "WARNING",
+  ERROR: "ERROR",
+} as const;
+
+export type ThemeTokenKey = keyof typeof ThemeTokens;

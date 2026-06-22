@@ -1,0 +1,50 @@
+{
+  "slideId": "interaction_regulatory_conflict",
+  "moduleId": "topic_qatar_international_regs",
+  "topicId": "topic_qatar_international_regs",
+  "slideSequence": 5,
+  "slideType": "interaction",
+  "templateId": "IT1",
+  "suggestedTemplateId": "IT1",
+  "title": "Interactive Challenge: Resolving Regulatory Conflicts",
+  "slideTitle": "Interactive Challenge: Resolving Regulatory Conflicts",
+  "learningPoint": "When local Qatar regulations and international standards differ, local law always takes precedence for legal compliance, while ISO standards maintain system integrity.",
+  "learningImportance": "critical",
+  "contentIntent": "Present a scenario where a luxury hotel's ISO 22000 validated hazard control limits conflict with a strict, prescriptive Qatar municipality temperature limit, requiring the inspector to choose the correct enforcement action.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_qatar_regs"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_decision",
+      "keywords": [
+        "decision",
+        "conflict",
+        "choice"
+      ],
+      "category": "action",
+      "style": "duotone"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Regulatory Conflict Resolution",
+      "importance": "critical",
+      "coverageReason": "Critical decision-making capability for inspectors operating in Qatar."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Assess the inspector's ability to prioritize local legal mandates over international guidelines when a conflict arises.",
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Navigating Qatar and International Regulations",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

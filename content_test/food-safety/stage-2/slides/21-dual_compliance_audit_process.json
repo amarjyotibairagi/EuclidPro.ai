@@ -1,0 +1,57 @@
+{
+  "slideId": "dual_compliance_audit_process",
+  "moduleId": "topic_qatar_international_regs",
+  "topicId": "topic_qatar_international_regs",
+  "slideSequence": 3,
+  "slideType": "learning",
+  "templateId": "T4",
+  "suggestedTemplateId": "T4",
+  "title": "Executing a Dual-Compliance Audit Workflow",
+  "slideTitle": "Executing a Dual-Compliance Audit Workflow",
+  "learningPoint": "A systematic 5-step audit workflow ensures both local Qatar legal mandates and ISO 22000 system requirements are verified concurrently.",
+  "learningImportance": "high",
+  "contentIntent": "Outline the step-by-step process for an inspector to plan, execute, and document an audit that satisfies both local Baladiya and international ISO 22000 standards.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_qatar_regs"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_process",
+      "keywords": [
+        "workflow",
+        "steps",
+        "audit"
+      ],
+      "category": "process",
+      "style": "outline"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Dual-Compliance Audit Workflow",
+      "importance": "high",
+      "coverageReason": "Ensures inspectors can systematically execute audits covering both regulatory layers."
+    }
+  ],
+  "scenarioGroup": "Process",
+  "interactionGoal": null,
+  "processStepHints": [
+    "Pre-audit scope definition aligning local laws and ISO clauses",
+    "On-site physical inspection against Qatar municipality codes",
+    "Systemic verification of ISO 22000 FSMS documentation",
+    "Triangulating objective evidence to identify compliance gaps",
+    "Reporting non-conformities categorized by local and international severity"
+  ],
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Navigating Qatar and International Regulations",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

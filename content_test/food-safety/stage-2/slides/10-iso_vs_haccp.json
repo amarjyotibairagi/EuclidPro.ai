@@ -1,0 +1,64 @@
+{
+  "slideId": "iso_vs_haccp",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 2,
+  "slideType": "learning",
+  "templateId": "T3",
+  "suggestedTemplateId": "T3",
+  "title": "Comparing ISO 22000 FSMS and Codex HACCP",
+  "slideTitle": "Comparing ISO 22000 FSMS and Codex HACCP",
+  "learningPoint": "Distinguishing between a standalone HACCP plan and a fully integrated ISO 22000 Food Safety Management System.",
+  "learningImportance": "high",
+  "contentIntent": "Compare the scope, management commitment, communication channels, and continuous improvement cycles of ISO 22000 against traditional Codex HACCP.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_iso22000"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_LEFT_MEDIA",
+      "required": false,
+      "keywords": [
+        "ISO 22000",
+        "FSMS",
+        "management system"
+      ],
+      "description": "Visual representation of ISO 22000 management system elements",
+      "style": "diagram",
+      "orientation": "square"
+    },
+    {
+      "binding": "PH_RIGHT_MEDIA",
+      "required": false,
+      "keywords": [
+        "HACCP",
+        "hazard analysis",
+        "critical control point"
+      ],
+      "description": "Visual representation of traditional Codex HACCP steps",
+      "style": "diagram",
+      "orientation": "square"
+    }
+  ],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "ISO 22000 FSMS Requirements",
+      "importance": "high",
+      "coverageReason": "Inspectors must differentiate between basic HACCP and systemic ISO 22000 requirements."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

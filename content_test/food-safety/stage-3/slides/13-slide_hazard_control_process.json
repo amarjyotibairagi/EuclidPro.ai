@@ -1,0 +1,90 @@
+{
+  "slideId": "slide_hazard_control_process",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 4,
+  "slideType": "learning",
+  "templateId": "T4",
+  "suggestedTemplateId": "T4",
+  "title": "Establishing the Hazard Control Plan",
+  "slideTitle": "Establishing the Hazard Control Plan",
+  "learningPoint": "The systematic process of identifying hazards, determining control measures, and establishing monitoring systems under ISO 22000.",
+  "learningImportance": "high",
+  "contentIntent": "Outline the step-by-step methodology for developing a Hazard Control Plan, from hazard identification to categorization of control measures.",
+  "content": {
+    "steps": [
+      {
+        "stepId": "step_01",
+        "stepLabel": "01",
+        "stepTitle": "Hazard Identification",
+        "stepBody": "Identify biological, chemical, and physical hazards. Establish acceptable levels for each hazard in the final product, referencing ISO 22000 standards and Qatar regulatory limits."
+      },
+      {
+        "stepId": "step_02",
+        "stepLabel": "02",
+        "stepTitle": "Hazard Assessment",
+        "stepBody": "Evaluate each identified hazard based on its severity of adverse health effects and the likelihood of occurrence. This systematic risk assessment determines which hazards require control."
+      },
+      {
+        "stepId": "step_03",
+        "stepLabel": "03",
+        "stepTitle": "Control Categorization",
+        "stepBody": "Select and categorize control measures. Classify them as either Operational Prerequisite Programs (OPRPs) or managed at Critical Control Points (CCPs) based on a logical assessment."
+      },
+      {
+        "stepId": "step_04",
+        "stepLabel": "04",
+        "stepTitle": "Establish Limits",
+        "stepBody": "Define measurable critical limits for CCPs to ensure control. For OPRPs, establish clear action criteria that indicate whether the operational program is being implemented effectively."
+      },
+      {
+        "stepId": "step_05",
+        "stepLabel": "05",
+        "stepTitle": "Monitoring & Correction",
+        "stepBody": "Design monitoring systems for each control measure. Define specific corrective actions to be taken immediately when critical limits are exceeded or action criteria are not met."
+      }
+    ]
+  },
+  "mandatoryCoverage": [
+    "cov_iso22000"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_process",
+      "keywords": [
+        "workflow",
+        "steps"
+      ],
+      "category": "process",
+      "style": "solid",
+      "resolvedIconName": "workflow"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Hazard Control Plan Development",
+      "importance": "high",
+      "coverageReason": "Inspectors must verify that the organization followed a logical, compliant process to establish their plan."
+    }
+  ],
+  "scenarioGroup": "Process",
+  "interactionGoal": null,
+  "processStepHints": [
+    "Conduct hazard identification and determine acceptable levels",
+    "Perform hazard assessment to evaluate severity and likelihood",
+    "Select and categorize appropriate control measures",
+    "Establish critical limits for CCPs and action criteria for OPRPs",
+    "Design monitoring systems and define corrective actions"
+  ],
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

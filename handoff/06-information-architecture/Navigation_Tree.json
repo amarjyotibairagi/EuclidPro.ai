@@ -1,0 +1,118 @@
+{
+  "$schema": "https://euclidpro.dev/schemas/navigation_tree.v1.json",
+  "product": "Euclid Pro",
+  "version": "1.0.0",
+  "generated_phase": 6,
+  "notes": "Tenant is resolved from identity except in the Platform Console tenant switcher. Roles: PLATFORM_ADMIN, TENANT_ADMIN, AUTHOR, ASSESSOR_MANAGER, LEARNER. Module refs map to ../05-product-definition/Target_Product_Definition.md (M1-M13).",
+  "workspaces": [
+    {
+      "id": "platform_console",
+      "label": "Platform Console",
+      "platform": "web",
+      "roles": ["PLATFORM_ADMIN"],
+      "scope": "cross_tenant",
+      "items": [
+        { "id": "pc_tenants", "label": "Tenants", "module": "M1", "screens": ["PC-01", "PC-02"], "children": [
+          { "id": "pc_tenant_create", "label": "Create / Suspend Tenant", "module": "M1" }
+        ]},
+        { "id": "pc_onboarding", "label": "Onboarding & Config", "module": "M4", "screens": ["PC-03", "PC-04"], "children": [
+          { "id": "pc_provision", "label": "Provision Compliance Baseline", "module": "M4" },
+          { "id": "pc_config_history", "label": "Config Version History", "module": "M4" }
+        ]},
+        { "id": "pc_platform_users", "label": "Platform Users", "module": "M2", "screens": ["PC-05"] },
+        { "id": "pc_global_audit", "label": "Global Audit", "module": "M12", "screens": ["PC-06"] },
+        { "id": "pc_support", "label": "Support / Impersonation", "module": "M2", "screens": ["PC-07"] }
+      ]
+    },
+    {
+      "id": "admin_workspace",
+      "label": "Admin Workspace",
+      "platform": "web",
+      "roles": ["TENANT_ADMIN", "AUTHOR", "ASSESSOR_MANAGER"],
+      "scope": "tenant",
+      "items": [
+        { "id": "ad_dashboard", "label": "Dashboard", "module": "M10", "screens": ["AD-01"], "roles": ["TENANT_ADMIN"] },
+        { "id": "ad_users", "label": "Users", "module": "M2", "screens": ["AD-02", "AD-04"], "roles": ["TENANT_ADMIN"], "children": [
+          { "id": "ad_users_import", "label": "CSV Import Wizard", "module": "M2", "screens": ["AD-03"] }
+        ]},
+        { "id": "ad_master_data", "label": "Master Data", "module": "M3", "screens": ["AD-05"], "roles": ["TENANT_ADMIN"], "children": [
+          { "id": "ad_md_teams", "label": "Teams", "module": "M3" },
+          { "id": "ad_md_designations", "label": "Designations", "module": "M3" },
+          { "id": "ad_md_depots", "label": "Depots (HOME)", "module": "M3" },
+          { "id": "ad_md_zones", "label": "Work-Zones (ASSIGNED)", "module": "M3" }
+        ]},
+        { "id": "ad_modules", "label": "Modules", "module": "M7", "screens": ["AD-06"], "roles": ["TENANT_ADMIN", "AUTHOR"] },
+        { "id": "ad_assignments", "label": "Assignments", "module": "M8", "screens": ["AD-07", "AD-08", "AD-09"], "roles": ["TENANT_ADMIN", "ASSESSOR_MANAGER"] },
+        { "id": "ad_compliance", "label": "Compliance", "module": "M4", "roles": ["TENANT_ADMIN"], "children": [
+          { "id": "ad_competencies", "label": "Competencies", "module": "M4", "screens": ["AD-10"] },
+          { "id": "ad_cert_rules", "label": "Certification Rules", "module": "M4", "screens": ["AD-11"] },
+          { "id": "ad_mappings", "label": "Mappings", "module": "M4", "screens": ["AD-12"] },
+          { "id": "ad_matrix", "label": "Competency / Training Matrix", "module": "M4", "screens": ["AD-13"], "roles": ["TENANT_ADMIN", "ASSESSOR_MANAGER"] },
+          { "id": "ad_config_history", "label": "Config Version History", "module": "M4" }
+        ]},
+        { "id": "ad_certificates", "label": "Certificates", "module": "M5", "screens": ["AD-14"], "roles": ["TENANT_ADMIN"] },
+        { "id": "ad_reports", "label": "Reports", "module": "M10", "screens": ["AD-15", "AD-16"], "roles": ["TENANT_ADMIN", "ASSESSOR_MANAGER"] },
+        { "id": "ad_audit", "label": "Audit", "module": "M12", "screens": ["AD-17"], "roles": ["TENANT_ADMIN"] },
+        { "id": "ad_notifications", "label": "Notifications", "module": "M11", "screens": ["AD-18"] },
+        { "id": "ad_settings", "label": "Settings", "module": "M1", "screens": ["AD-19"], "roles": ["TENANT_ADMIN"], "children": [
+          { "id": "ad_set_branding", "label": "Branding", "module": "M1" },
+          { "id": "ad_set_roles", "label": "Roles & Permissions", "module": "M2" },
+          { "id": "ad_set_languages", "label": "Languages", "module": "M1" },
+          { "id": "ad_set_integrations", "label": "Integrations", "module": "M13", "status": "later" }
+        ]}
+      ]
+    },
+    {
+      "id": "authoring_studio",
+      "label": "Authoring Studio",
+      "platform": "web",
+      "roles": ["AUTHOR", "TENANT_ADMIN"],
+      "scope": "tenant",
+      "items": [
+        { "id": "st_repository", "label": "Repository", "module": "M7", "screens": ["AD-06"] },
+        { "id": "st_editor", "label": "Editor", "module": "M6", "screens": ["ST-01"], "children": [
+          { "id": "st_training", "label": "Training Section", "module": "M6" },
+          { "id": "st_assessment", "label": "Assessment Section", "module": "M6" },
+          { "id": "st_localization", "label": "Localization & Narration", "module": "M6", "screens": ["ST-02"] }
+        ]},
+        { "id": "st_preview", "label": "Preview (Simulator)", "module": "M6", "screens": ["ST-03"] },
+        { "id": "st_publish", "label": "Publish", "module": "M6", "screens": ["ST-04"] },
+        { "id": "st_ai_create", "label": "AI Create", "module": "M6", "screens": ["ST-05"], "status": "later" }
+      ]
+    },
+    {
+      "id": "manager_view",
+      "label": "Manager View",
+      "platform": "web_tablet",
+      "roles": ["ASSESSOR_MANAGER"],
+      "scope": "population",
+      "items": [
+        { "id": "mg_dashboard", "label": "Team Dashboard", "module": "M10", "screens": ["MG-01"] },
+        { "id": "mg_assignments", "label": "Assignments", "module": "M8", "screens": ["AD-08"] },
+        { "id": "mg_matrix", "label": "Matrix", "module": "M4", "screens": ["MG-02"] },
+        { "id": "mg_reports", "label": "Reports", "module": "M10", "screens": ["AD-15"] },
+        { "id": "mg_verify", "label": "Verify Competency", "module": "M4", "screens": ["MG-03"], "status": "later" }
+      ]
+    },
+    {
+      "id": "learner_app",
+      "label": "Learner App",
+      "platform": "mobile_first",
+      "roles": ["LEARNER", "TENANT_ADMIN", "AUTHOR", "ASSESSOR_MANAGER"],
+      "scope": "self",
+      "items": [
+        { "id": "ln_gateway", "label": "Language Gateway", "module": "M9", "screens": ["LN-01"] },
+        { "id": "ln_auth", "label": "Login / Register", "module": "M2", "screens": ["LN-02"] },
+        { "id": "ln_dashboard", "label": "Dashboard", "module": "M9", "screens": ["LN-03"], "children": [
+          { "id": "ln_pending", "label": "Pending", "module": "M9" },
+          { "id": "ln_completed", "label": "Completed", "module": "M9" }
+        ]},
+        { "id": "ln_training", "label": "Training Player", "module": "M9", "screens": ["LN-04"] },
+        { "id": "ln_test", "label": "Test Player", "module": "M9", "screens": ["LN-05"], "gated_by": "training_complete" },
+        { "id": "ln_certificates", "label": "My Certificates", "module": "M5", "screens": ["LN-06"] },
+        { "id": "ln_profile", "label": "Profile", "module": "M2", "screens": ["LN-07"] },
+        { "id": "ln_downloads", "label": "Downloads", "module": "M9", "screens": ["LN-08"], "status": "later" }
+      ]
+    }
+  ]
+}

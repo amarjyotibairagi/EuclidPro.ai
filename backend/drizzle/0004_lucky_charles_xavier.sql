@@ -1,0 +1,1 @@
+ALTER TABLE "slide_blueprints" ADD COLUMN "failure_message" text;

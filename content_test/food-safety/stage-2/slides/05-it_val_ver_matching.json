@@ -1,0 +1,39 @@
+{
+  "slideId": "it_val_ver_matching",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 5,
+  "slideType": "interaction",
+  "templateId": "IT2",
+  "suggestedTemplateId": "IT2",
+  "title": "Interactive Check: Classifying Activities",
+  "slideTitle": "Interactive Check: Classifying Activities",
+  "learningPoint": "Correctly distinguishing between validation and verification activities is essential for conducting accurate FSMS audits.",
+  "learningImportance": "high",
+  "contentIntent": "Challenge the learner to match various operational activities (e.g., reviewing scientific literature, calibrating thermometers, reviewing temperature logs, microbiological testing of end-product) to either 'Validation' or 'Verification'.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_haccp_adv"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "Advanced Hazard Analysis and HACCP Validation",
+      "importance": "high",
+      "coverageReason": "Later assessment should verify: Correctly distinguishing between validation and verification activities is essential for conducting accurate FSMS audits."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Ensure learners can instantly categorize food safety activities into validation or verification during an audit.",
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "slideId": "slide_capa_process",
+  "moduleId": "topic_nonconformity_capa",
+  "topicId": "topic_nonconformity_capa",
+  "slideSequence": 4,
+  "slideType": "learning",
+  "templateId": "T4",
+  "suggestedTemplateId": "T4",
+  "title": "The Four-Step CAPA Evaluation Workflow",
+  "slideTitle": "The Four-Step CAPA Evaluation Workflow",
+  "learningPoint": "Evaluating a CAPA plan requires a structured approach: verify immediate correction, analyze the root cause, review the corrective action plan, and establish verification of effectiveness.",
+  "learningImportance": "high",
+  "contentIntent": "Outline the step-by-step process an inspector follows to evaluate a facility's CAPA submission.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_inspection_audit",
+    "cov_iso22000"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_workflow",
+      "keywords": [
+        "process",
+        "steps",
+        "workflow"
+      ],
+      "category": "process",
+      "style": "solid"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "CAPA Evaluation Workflow",
+      "importance": "high",
+      "coverageReason": "Inspectors must systematically review CAPA plans to ensure long-term compliance."
+    }
+  ],
+  "scenarioGroup": "Process",
+  "interactionGoal": null,
+  "processStepHints": [
+    "Verify immediate correction",
+    "Evaluate root cause analysis validity",
+    "Assess proposed corrective and preventive actions",
+    "Review verification of effectiveness plan"
+  ],
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

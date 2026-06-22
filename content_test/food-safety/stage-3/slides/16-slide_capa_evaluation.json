@@ -1,0 +1,55 @@
+{
+  "slideId": "slide_capa_evaluation",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 8,
+  "slideType": "learning",
+  "templateId": "T6",
+  "suggestedTemplateId": "T6",
+  "title": "Case Study: Evaluating CAPA for Temperature Abuse",
+  "slideTitle": "Case Study: Evaluating CAPA for Temperature Abuse",
+  "learningPoint": "Effective Corrective and Preventive Action (CAPA) requires identifying the true root cause rather than just treating the immediate symptom.",
+  "learningImportance": "high",
+  "contentIntent": "Present a case study of a temperature abuse non-conformity in a hotel kitchen, demonstrating how to evaluate the operator's root cause analysis and CAPA plan.",
+  "content": {
+    "quote": "The hotel logged a critical limit deviation at the buffet. They discarded the food and retrained the chef, but the temperature abuse recurred three days later during our follow-up audit.",
+    "citation": "Doha Luxury Hotel ISO 22000 Audit Report",
+    "context": "During a Doha hotel inspection, auditors reviewed a CAPA log for a cold-holding failure. The operator's response focused solely on immediate correction and superficial training, failing to investigate the underlying systemic failure of the refrigeration unit's compressor.",
+    "commentary": "Inspectors must reject superficial CAPAs. Under ISO 22000, a robust root cause analysis must identify why preventive maintenance failed to detect compressor wear. True CAPA requires systemic calibration schedules and engineering accountability, not just localized staff retraining."
+  },
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_case_study",
+      "keywords": [
+        "case",
+        "analysis"
+      ],
+      "category": "action",
+      "style": "duotone",
+      "resolvedIconName": "case"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "CAPA Evaluation",
+      "importance": "high",
+      "coverageReason": "Inspectors must be able to distinguish between weak, superficial CAPAs and robust, systemic CAPAs."
+    }
+  ],
+  "scenarioGroup": "Application",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

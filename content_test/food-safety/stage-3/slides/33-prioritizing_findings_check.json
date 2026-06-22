@@ -1,0 +1,80 @@
+{
+  "slideId": "prioritizing_findings_check",
+  "moduleId": "topic_risk_based_inspection",
+  "topicId": "topic_risk_based_inspection",
+  "slideSequence": 8,
+  "slideType": "interaction",
+  "templateId": "IT3",
+  "suggestedTemplateId": "IT3",
+  "title": "Prioritizing Audit Findings",
+  "slideTitle": "Prioritizing Audit Findings",
+  "learningPoint": "Inspectors must prioritize non-conformities based on public health risk to ensure critical issues are addressed immediately.",
+  "learningImportance": "high",
+  "contentIntent": "Present a list of four hospitality-specific audit findings and require the learner to sort them from highest risk (immediate closure/action) to lowest risk (minor non-conformity).",
+  "content": {
+    "question": "Based on ISO 22000 and HACCP risk principles, prioritize these four hospitality audit findings from highest risk (immediate action) to lowest risk.",
+    "items": [
+      {
+        "itemId": "finding_ccp_failure",
+        "itemText": "Sous-vide cooking logs show critical limit deviations with zero corrective actions recorded.",
+        "correctOrderIndex": 0
+      },
+      {
+        "itemId": "finding_cross_contamination",
+        "itemText": "Raw poultry juices dripping directly onto ready-to-eat banquet plating zones.",
+        "correctOrderIndex": 1
+      },
+      {
+        "itemId": "finding_oprp_monitoring",
+        "itemText": "Buffet hot-holding units lack real-time temperature monitoring records for the current shift.",
+        "correctOrderIndex": 2
+      },
+      {
+        "itemId": "finding_minor_record",
+        "itemText": "Historical training records for three newly hired stewarding staff are missing from the main file.",
+        "correctOrderIndex": 3
+      }
+    ],
+    "feedback": {
+      "success": "Excellent prioritization. You correctly placed uncorrected CCP deviations and active cross-contamination at the top, followed by OPRP monitoring gaps and minor administrative record omissions.",
+      "fail": "Incorrect order. Remember, active CCP failures and direct cross-contamination present immediate public health risks and must be prioritized over OPRP monitoring gaps and minor administrative issues."
+    }
+  },
+  "mandatoryCoverage": [
+    "cov_inspection_audit",
+    "cov_hospitality_hazards"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_sort",
+      "keywords": [
+        "sort",
+        "order",
+        "prioritize"
+      ],
+      "category": "action",
+      "style": "outline",
+      "resolvedIconName": "sort"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Risk Prioritization",
+      "importance": "high",
+      "coverageReason": "Ensures inspectors allocate enforcement and corrective focus to the highest-risk issues first."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Test the learner's risk-prioritization skills when faced with multiple concurrent audit findings.",
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

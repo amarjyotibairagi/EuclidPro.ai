@@ -1,0 +1,51 @@
+{
+  "slideId": "slide_rca_scenario_it",
+  "moduleId": "topic_nonconformity_capa",
+  "topicId": "topic_nonconformity_capa",
+  "slideSequence": 5,
+  "slideType": "interaction",
+  "templateId": "IT4",
+  "suggestedTemplateId": "IT4",
+  "title": "Scenario: Evaluating a CCP Deviation Root Cause",
+  "slideTitle": "Scenario: Evaluating a CCP Deviation Root Cause",
+  "learningPoint": "Identify the true systemic root cause of a critical limit deviation rather than accepting a superficial explanation.",
+  "learningImportance": "critical",
+  "contentIntent": "Present a scenario where a cold storage unit at a Qatar hotel exceeded its critical limit. The facility blames 'staff negligence.' The inspector must select the correct systemic audit query to uncover the real root cause.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_haccp_adv",
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_scenario",
+      "keywords": [
+        "question",
+        "decision",
+        "scenario"
+      ],
+      "category": "action",
+      "style": "outline"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "RCA Scenario Evaluation",
+      "importance": "critical",
+      "coverageReason": "Ensures practical application of auditing skills in a simulated hospitality environment."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Test the inspector's ability to challenge superficial root causes and identify systemic FSMS failures.",
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

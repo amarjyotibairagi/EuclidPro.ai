@@ -1,0 +1,57 @@
+{
+  "slideId": "onsite_auditing_process",
+  "moduleId": "topic_risk_based_inspection",
+  "topicId": "topic_risk_based_inspection",
+  "slideSequence": 4,
+  "slideType": "learning",
+  "templateId": "T4",
+  "suggestedTemplateId": "T4",
+  "title": "On-Site Auditing and Evidence Gathering",
+  "slideTitle": "On-Site Auditing and Evidence Gathering",
+  "learningPoint": "On-site auditing relies on gathering objective evidence through direct observation, staff interviews, and record verification to validate system implementation.",
+  "learningImportance": "critical",
+  "contentIntent": "Outline the sequential steps for conducting on-site audits, focusing on triangulation of evidence (observation, interview, records).",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_audit_steps",
+      "keywords": [
+        "steps",
+        "process",
+        "sequence"
+      ],
+      "category": "process",
+      "style": "outline"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Evidence Gathering",
+      "importance": "critical",
+      "coverageReason": "Inspectors must master the triangulation of evidence to support audit findings."
+    }
+  ],
+  "scenarioGroup": "Process",
+  "interactionGoal": null,
+  "processStepHints": [
+    "Opening meeting and scope confirmation",
+    "Physical walkthrough and direct observation of high-risk steps",
+    "Staff interviews to verify food safety culture and knowledge",
+    "Record review and verification of monitoring logs",
+    "Triangulation of findings to identify systemic gaps"
+  ],
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

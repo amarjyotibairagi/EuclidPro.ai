@@ -1,0 +1,78 @@
+{
+  "slideId": "adv_haccp_audit_scenario",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 8,
+  "slideType": "interaction",
+  "templateId": "IT4",
+  "suggestedTemplateId": "IT4",
+  "title": "Decision Scenario: Auditing a Flawed HACCP Plan",
+  "slideTitle": "Decision Scenario: Auditing a Flawed HACCP Plan",
+  "learningPoint": "Inspectors must identify unvalidated critical limits and demand appropriate corrective actions during audits.",
+  "learningImportance": "critical",
+  "contentIntent": "Present a scenario where a high-volume caterer has set a critical limit for roast beef cooking without scientific justification, requiring the inspector to choose the correct regulatory action.",
+  "content": {
+    "context": "During an ISO 22000 audit of a high-volume banqueting caterer in Doha, you review their HACCP plan for roast beef. The operator has set a critical limit of 65°C core temperature for 2 minutes. However, their validation dossier lacks scientific literature or thermal death-time studies to prove this eliminates pathogens.",
+    "prompt": "As an inspector, what is the correct regulatory action regarding this unvalidated critical limit?",
+    "choices": [
+      {
+        "choiceId": "choice_1",
+        "choiceText": "Demand scientific evidence or challenge studies to validate the limit before operations continue.",
+        "outcomeText": "Correct. Under ISO 22000, validation provides pre-operational scientific evidence. Inspectors must ensure limits are backed by research or thermal death-time studies before implementation.",
+        "isOptimal": true
+      },
+      {
+        "choiceId": "choice_2",
+        "choiceText": "Verify the daily temperature logs to ensure the 65°C limit is consistently met during cooking.",
+        "outcomeText": "Incorrect. Verification only proves the system is followed. Without prior scientific validation, verifying logs does not prove the 65°C limit actually achieves the required pathogen lethality.",
+        "isOptimal": false
+      },
+      {
+        "choiceId": "choice_3",
+        "choiceText": "Accept the limit if the operator recalibrates their monitoring equipment to ISO 22000 standards.",
+        "outcomeText": "Incorrect. While equipment calibration is required for data integrity, it does not replace the need for scientific literature or predictive modeling to validate the critical limit itself.",
+        "isOptimal": false
+      }
+    ],
+    "feedback": {
+      "success": "You correctly identified that validation must precede verification. Inspectors must demand scientific proof that critical limits achieve the target log reduction before the HACCP plan is implemented.",
+      "fail": "You missed the core requirement. Validation proves the system will work using scientific evidence. Verification or calibration cannot replace the need for pre-operational proof of hazard control."
+    }
+  },
+  "mandatoryCoverage": [
+    "cov_haccp_adv"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_decision",
+      "keywords": [
+        "decision",
+        "gavel",
+        "judgment"
+      ],
+      "category": "action",
+      "style": "solid",
+      "resolvedIconName": "decision"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Auditing Decision Making",
+      "importance": "critical",
+      "coverageReason": "Evaluate situational judgment when encountering non-compliance."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Evaluate the learner's decision-making when encountering unvalidated critical limits during an inspection.",
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

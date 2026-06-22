@@ -1,0 +1,12 @@
+{
+  "topicId": "topic_iso22000_fsms_integration",
+  "title": "ISO 22000:2018 FSMS in Hospitality",
+  "purpose": "To provide a deep understanding of ISO 22000 requirements and how they integrate into hospitality food safety management.",
+  "learningOutcome": "Learners will be able to audit an organization's Food Safety Management System (FSMS), distinguishing effectively between PRPs, OPRPs, and CCPs.",
+  "estimatedMinutes": 20,
+  "priority": "critical",
+  "mandatoryCoverageRefs": [
+    "cov_iso22000",
+    "cov_inspection_audit"
+  ]
+}

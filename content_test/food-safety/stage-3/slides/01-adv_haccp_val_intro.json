@@ -1,0 +1,92 @@
+{
+  "slideId": "adv_haccp_val_intro",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 1,
+  "slideType": "learning",
+  "templateId": "T1",
+  "suggestedTemplateId": "T1",
+  "title": "Advanced HACCP Validation in Hospitality",
+  "slideTitle": "Advanced HACCP Validation in Hospitality",
+  "learningPoint": "Validation is the pre-operational scientific proof that HACCP controls are capable of achieving the intended level of hazard control.",
+  "learningImportance": "critical",
+  "contentIntent": "Introduce the concept of validation within advanced food safety management, emphasizing its role in proving that critical limits are scientifically sound before implementation.",
+  "content": {
+    "body": "Under ISO 22000, validation provides pre-operational scientific evidence that your HACCP plan can effectively control hazards. For Qatar's luxury hospitality sector, inspectors must audit whether critical limits are backed by scientific literature or thermal death-time studies before operations begin.",
+    "category": "Advanced HACCP & ISO 22000 Validation",
+    "caption": "Proving control efficacy before system implementation in high-end hospitality."
+  },
+  "mandatoryCoverage": [
+    "cov_haccp_adv"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_MEDIA",
+      "required": true,
+      "keywords": [
+        "Advanced HACCP Validation in Hospitality",
+        "Validation is the pre-operational scientific proof",
+        "validation",
+        "haccp",
+        "advanced",
+        "control",
+        "hospitality",
+        "scientific",
+        "critical",
+        "implementation",
+        "operational staff",
+        "qatar international"
+      ],
+      "description": "Runtime visual for generated slide content: Advanced HACCP Validation in Hospitality: Validation is the pre-operational scientific proof that HACCP controls are capable of achieving the intended level of hazard control.",
+      "style": "realistic photo",
+      "orientation": "landscape",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "food safety laboratory",
+          "scientific validation",
+          "microbiology test"
+        ],
+        "description": "A professional laboratory setting showing scientific testing of food samples to establish safety parameters.",
+        "style": "realistic photo",
+        "orientation": "landscape"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/20186736/pexels-photo-20186736.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "20186736",
+      "photographer": "vijay victor",
+      "sourceUrl": "https://www.pexels.com/@vijay-victor-789205481"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "icon_science",
+      "keywords": [
+        "microscope",
+        "science",
+        "research"
+      ],
+      "category": "conceptual",
+      "style": "outline",
+      "resolvedIconName": "microscope"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "HACCP Validation Definition",
+      "importance": "critical",
+      "coverageReason": "Ensure inspectors can define validation and distinguish it from verification."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "slideId": "control_measure_classification_quiz",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 4,
+  "slideType": "interaction",
+  "templateId": "IT2",
+  "suggestedTemplateId": "IT2",
+  "title": "Interactive Challenge Classifying Control Measures",
+  "slideTitle": "Interactive Challenge Classifying Control Measures",
+  "learningPoint": "Applying ISO 22000 classification logic to real-world hospitality scenarios.",
+  "learningImportance": "critical",
+  "contentIntent": "Present a matching exercise where learners must map specific hospitality control measures (e.g., buffet temperature monitoring, guest room sanitization, raw meat segregation) to PRPs, OPRPs, or CCPs.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_iso22000"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "ISO 22000 FSMS Requirements",
+      "importance": "critical",
+      "coverageReason": "Directly tests the core competency of distinguishing PRPs, OPRPs, and CCPs."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Verify the learner's ability to accurately classify control measures under ISO 22000:2018 criteria.",
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

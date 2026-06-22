@@ -1,0 +1,74 @@
+{
+  "slideId": "slide_interact_categorization",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 5,
+  "slideType": "interaction",
+  "templateId": "IT2",
+  "suggestedTemplateId": "IT2",
+  "title": "Interactive: Classifying Food Safety Controls",
+  "slideTitle": "Interactive: Classifying Food Safety Controls",
+  "learningPoint": "Reinforce the ability to correctly classify operational controls as PRPs, OPRPs, or CCPs in a hospitality setting.",
+  "learningImportance": "critical",
+  "contentIntent": "Provide an interactive matching exercise where learners match specific hospitality scenarios (e.g., handwashing, allergen segregation, cooking temperature) to their correct ISO 22000 classification.",
+  "content": {
+    "question": "Match each hospitality food safety scenario to its correct ISO 22000:2018 control classification based on the FSMS framework.",
+    "pairs": [
+      {
+        "pairId": "pair_ccp",
+        "keyText": "Critical Control Point (CCP)",
+        "valueText": "Monitoring core temperature during cooking with measurable critical limits, where failure requires immediate product rejection."
+      },
+      {
+        "pairId": "pair_oprp",
+        "keyText": "Operational PRP (OPRP)",
+        "valueText": "Managing allergen segregation and rapid-chilling during high-volume banquet preparation using action criteria."
+      },
+      {
+        "pairId": "pair_prp",
+        "keyText": "Prerequisite Program (PRP)",
+        "valueText": "Basic environmental and hygiene conditions, such as infrastructure maintenance and general cleaning protocols."
+      }
+    ],
+    "feedback": {
+      "success": "Correct! You have successfully matched the controls. Critical Control Points (CCPs) rely on strict critical limits, Operational PRPs (OPRPs) use action criteria to manage specific hazards like allergens, and PRPs establish the basic hygiene foundation.",
+      "fail": "Incorrect. Remember that CCPs involve measurable critical limits (like cooking temperatures), OPRPs manage specific hazards using action criteria (like allergen segregation), and PRPs provide the baseline hygiene and infrastructure support."
+    }
+  },
+  "mandatoryCoverage": [
+    "cov_iso22000"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_match",
+      "keywords": [
+        "match",
+        "quiz"
+      ],
+      "category": "action",
+      "style": "outline",
+      "resolvedIconName": "match"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Control Classification",
+      "importance": "critical",
+      "coverageReason": "Ensures the learner can apply classification rules to real-world hospitality scenarios."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Test and reinforce the learner's ability to distinguish between PRPs, OPRPs, and CCPs.",
+  "processStepHints": [],
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

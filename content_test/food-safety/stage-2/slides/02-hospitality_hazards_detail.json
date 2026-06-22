@@ -1,0 +1,50 @@
+{
+  "slideId": "hospitality_hazards_detail",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 2,
+  "slideType": "learning",
+  "templateId": "T2",
+  "suggestedTemplateId": "T2",
+  "title": "Complex Hazards in High-Volume Catering",
+  "slideTitle": "Complex Hazards in High-Volume Catering",
+  "learningPoint": "High-volume hospitality operations introduce unique biological, chemical, and physical hazards due to complex preparation methods like sous-vide, cook-chill, and extended buffet holding.",
+  "learningImportance": "high",
+  "contentIntent": "Detail specific hazards associated with advanced culinary techniques (e.g., anaerobic pathogens in sous-vide, spore-formers in cook-chill, cross-contamination in buffet lines) that inspectors must scrutinize.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_hospitality_hazards"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "biological_hazard_icon",
+      "keywords": [
+        "bacteria",
+        "pathogen",
+        "hazard"
+      ],
+      "category": "safety",
+      "style": "outline"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Hospitality Hazards",
+      "importance": "high",
+      "coverageReason": "Inspectors must identify risks unique to advanced culinary techniques."
+    }
+  ],
+  "scenarioGroup": "Information",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

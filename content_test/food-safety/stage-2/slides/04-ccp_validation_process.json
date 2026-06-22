@@ -1,0 +1,46 @@
+{
+  "slideId": "ccp_validation_process",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 4,
+  "slideType": "learning",
+  "templateId": "T4",
+  "suggestedTemplateId": "T4",
+  "title": "Steps for Validating Critical Limits",
+  "slideTitle": "Steps for Validating Critical Limits",
+  "learningPoint": "Validating critical limits requires a systematic, 5-step process of gathering scientific evidence, conducting trials, and documenting proof before implementation.",
+  "learningImportance": "critical",
+  "contentIntent": "Outline the sequential steps an operator must take (and an inspector must audit) to validate a critical limit, ensuring scientific and regulatory compliance.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_haccp_adv"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "Validation Process",
+      "importance": "high",
+      "coverageReason": "Inspectors must know the correct sequence of validation to assess if an operator's critical limits are scientifically sound."
+    }
+  ],
+  "scenarioGroup": "Process",
+  "interactionGoal": null,
+  "processStepHints": [
+    "Identify the hazard and the proposed control measure",
+    "Gather scientific literature, regulatory guidelines, or validation studies",
+    "Define the mathematical or physical parameters of the critical limit",
+    "Conduct in-facility testing or microbiological challenge tests if needed",
+    "Document the validation evidence and obtain technical sign-off"
+  ],
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

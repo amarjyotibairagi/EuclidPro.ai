@@ -1,0 +1,70 @@
+{
+  "slideId": "international_standards_alignment",
+  "moduleId": "topic_qatar_international_regs",
+  "topicId": "topic_qatar_international_regs",
+  "slideSequence": 3,
+  "slideType": "learning",
+  "templateId": "T2",
+  "suggestedTemplateId": "T2",
+  "title": "International Standards: Codex and ISO 22000",
+  "slideTitle": "International Standards: Codex and ISO 22000",
+  "learningPoint": "Codex Alimentarius provides the scientific foundation for food safety, while ISO 22000 structures the management system.",
+  "learningImportance": "high",
+  "contentIntent": "Outline how Codex principles and ISO 22000:2018 requirements serve as the international benchmark for hospitality food safety management systems.",
+  "content": {
+    "intro": "Evaluating hospitality food safety requires understanding how Codex scientific principles integrate with the ISO 22000:2018 management framework to drive systemic compliance.",
+    "items": [
+      {
+        "itemId": "codex_foundation",
+        "itemTitle": "Codex Alimentarius Foundation",
+        "itemBody": "Provides the scientific hazard analysis and HACCP principles essential for establishing critical control points in high-volume hospitality kitchens."
+      },
+      {
+        "itemId": "iso_structure",
+        "itemTitle": "ISO 22000:2018 Management Structure",
+        "itemBody": "Establishes the Plan-Do-Check-Act cycle, aligning interactive communication and systemic prerequisite programs across international hotel operations."
+      },
+      {
+        "itemId": "auditing_compliance",
+        "itemTitle": "Systemic Auditing & Qatar Compliance",
+        "itemBody": "Enables inspectors to evaluate system performance, verifying that local municipal mandates align with global food safety management benchmarks."
+      }
+    ]
+  },
+  "mandatoryCoverage": [
+    "cov_qatar_regs"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_standards",
+      "keywords": [
+        "standards",
+        "globe",
+        "certificate"
+      ],
+      "category": "compliance",
+      "style": "outline",
+      "resolvedIconName": "standards"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "International Food Safety Standards",
+      "importance": "medium",
+      "coverageReason": "Inspectors must recognize the role of Codex and ISO in structuring FSMS."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Navigating Qatar and International Regulations",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

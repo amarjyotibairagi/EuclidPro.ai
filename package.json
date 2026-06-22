@@ -1,0 +1,29 @@
+{
+  "name": "euclidpro",
+  "version": "1.0.0",
+  "description": "EuclidPro model-selection benchmark harness",
+  "type": "module",
+  "scripts": {
+    "verify": "tsx Test/verify.ts",
+    "bench": "tsx Test/bench.ts",
+    "bench:smoke": "tsx Test/bench.ts --limit 3 --stage all --model both",
+    "judge": "tsx Test/judge.ts",
+    "judge:export": "tsx Test/judgeExport.ts",
+    "bench:determinism": "tsx Test/extra.ts determinism",
+    "bench:stress": "tsx Test/extra.ts schema-stress",
+    "bench:truncation": "tsx Test/extra.ts truncation"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^2.8.0",
+    "@types/node": "^25.9.3",
+    "dotenv": "^17.4.2",
+    "p-limit": "^7.3.0",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3",
+    "zod": "^4.4.3",
+    "zod-to-json-schema": "^3.25.2"
+  }
+}

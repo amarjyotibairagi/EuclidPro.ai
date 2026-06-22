@@ -1,0 +1,93 @@
+{
+  "slideId": "qatar_regs_dual_landscape",
+  "moduleId": "topic_qatar_international_regs",
+  "topicId": "topic_qatar_international_regs",
+  "slideSequence": 1,
+  "slideType": "learning",
+  "templateId": "T1",
+  "suggestedTemplateId": "T1",
+  "title": "The Dual Regulatory Landscape in Qatar Hospitality",
+  "slideTitle": "The Dual Regulatory Landscape in Qatar Hospitality",
+  "learningPoint": "Food safety inspections in Qatar's hospitality sector must simultaneously satisfy local municipal laws and international standards like Codex Alimentarius.",
+  "learningImportance": "high",
+  "contentIntent": "Explain the co-existence of local Qatar regulations and international frameworks, establishing why inspectors must navigate both to ensure comprehensive compliance.",
+  "content": {
+    "body": "Inspectors in Qatar's luxury hospitality sector must evaluate compliance across a dual framework. Operations must simultaneously satisfy local Ministry of Municipality regulations and international standards like ISO 22000 and HACCP. This dual alignment ensures local legal compliance while maintaining global hospitality benchmarks.",
+    "category": "Regulatory Frameworks",
+    "caption": "Navigating municipal laws and international standards in Qatar."
+  },
+  "mandatoryCoverage": [
+    "cov_qatar_regs"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_MEDIA",
+      "required": true,
+      "keywords": [
+        "The Dual Regulatory Landscape in Qatar",
+        "Food safety inspections in Qatar s hospitality",
+        "qatar",
+        "hospitality",
+        "international",
+        "local",
+        "compliance",
+        "dual",
+        "standards",
+        "frameworks",
+        "operational staff",
+        "qatar international"
+      ],
+      "description": "Runtime visual for generated slide content: The Dual Regulatory Landscape in Qatar Hospitality: Food safety inspections in Qatar's hospitality sector must simultaneously satisfy local municipal laws and international standards like Codex Alimentarius.",
+      "style": "photorealistic",
+      "orientation": "landscape",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "regulatory compliance",
+          "Qatar skyline",
+          "food safety inspection",
+          "international standards"
+        ],
+        "description": "A professional visual representing the intersection of Qatar local authority and global food safety standards.",
+        "style": "photorealistic",
+        "orientation": "landscape"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/19990677/pexels-photo-19990677.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "19990677",
+      "photographer": "Jeffry Surianto",
+      "sourceUrl": "https://www.pexels.com/@andromeda99"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "icon_regulatory",
+      "keywords": [
+        "law",
+        "compliance",
+        "globe"
+      ],
+      "category": "compliance",
+      "style": "outline",
+      "resolvedIconName": "law"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Dual Regulatory Landscape",
+      "importance": "high",
+      "coverageReason": "Inspectors must understand how local and international standards intersect in Qatar."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Navigating Qatar and International Regulations",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

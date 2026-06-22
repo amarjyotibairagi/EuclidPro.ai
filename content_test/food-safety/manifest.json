@@ -1,0 +1,16 @@
+{
+  "identifiedAt": "2026-06-17T07:08:46.047Z",
+  "courseName": "Food Safety",
+  "generatedModuleName": "Advanced Food Safety Management and Inspection",
+  "summary": "Food Safety course generated from database records on 2026-06-16 around 10:00 GMT+3.",
+  "source": {
+    "moduleBlueprintId": "bp-1781593161673-cn3uh",
+    "slideBlueprintId": "sb-1781593189963-qfj7d",
+    "slideRuntimeId": "sr-1781593319131-mj6dq"
+  },
+  "counts": {
+    "moduleTopics": 5,
+    "slideBlueprints": 40,
+    "runtimeSlides": 40
+  }
+}

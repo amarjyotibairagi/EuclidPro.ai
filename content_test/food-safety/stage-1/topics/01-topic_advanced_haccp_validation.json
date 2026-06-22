@@ -1,0 +1,12 @@
+{
+  "topicId": "topic_advanced_haccp_validation",
+  "title": "Advanced Hazard Analysis and HACCP Validation",
+  "purpose": "To equip inspectors with the skills to evaluate complex hazard analyses and validate critical limits within diverse hospitality operations.",
+  "learningOutcome": "Learners will be able to critically assess HACCP plans, differentiate between validation and verification, and evaluate the scientific justification of Critical Control Points (CCPs) in high-volume catering.",
+  "estimatedMinutes": 15,
+  "priority": "critical",
+  "mandatoryCoverageRefs": [
+    "cov_haccp_adv",
+    "cov_hospitality_hazards"
+  ]
+}

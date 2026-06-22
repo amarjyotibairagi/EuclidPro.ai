@@ -1,0 +1,39 @@
+{
+  "slideId": "audit_evidence_evaluation_quiz",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 8,
+  "slideType": "interaction",
+  "templateId": "IT1",
+  "suggestedTemplateId": "IT1",
+  "title": "Interactive Challenge Evaluating Audit Evidence",
+  "slideTitle": "Interactive Challenge Evaluating Audit Evidence",
+  "learningPoint": "Classifying audit findings into Major Non-Conformities, Minor Non-Conformities, or Opportunities for Improvement (OFI).",
+  "learningImportance": "critical",
+  "contentIntent": "Present multiple-choice scenarios of audit findings (e.g., missing calibration records for a CCP vs. complete absence of OPRP monitoring) and require the learner to classify the severity.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "Advanced Auditing Techniques",
+      "importance": "critical",
+      "coverageReason": "Critical competency for inspectors to ensure consistent and fair enforcement of standards."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Assess the learner's ability to objectively grade non-conformities based on risk and systemic impact.",
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

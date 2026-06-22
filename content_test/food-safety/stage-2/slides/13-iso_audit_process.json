@@ -1,0 +1,46 @@
+{
+  "slideId": "iso_audit_process",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 5,
+  "slideType": "learning",
+  "templateId": "T4",
+  "suggestedTemplateId": "T4",
+  "title": "The ISO 22000 Auditing Process for Inspectors",
+  "slideTitle": "The ISO 22000 Auditing Process for Inspectors",
+  "learningPoint": "Executing a systematic, risk-based FSMS audit from preparation to reporting.",
+  "learningImportance": "critical",
+  "contentIntent": "Outline the 5-step auditing workflow for food safety inspectors evaluating hospitality establishments.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "Advanced Auditing Techniques",
+      "importance": "critical",
+      "coverageReason": "Inspectors must master the sequential steps of conducting a professional FSMS audit."
+    }
+  ],
+  "scenarioGroup": "Process",
+  "interactionGoal": null,
+  "processStepHints": [
+    "Audit preparation and document review",
+    "Opening meeting and scope definition",
+    "On-site evidence gathering and interviews",
+    "Evaluating findings and determining non-conformities",
+    "Closing meeting and audit reporting"
+  ],
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

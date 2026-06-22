@@ -1,0 +1,50 @@
+{
+  "slideId": "haccp_validation_checklist",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 8,
+  "slideType": "learning",
+  "templateId": "T2",
+  "suggestedTemplateId": "T2",
+  "title": "Inspector Checklist for HACCP Validation",
+  "slideTitle": "Inspector Checklist for HACCP Validation",
+  "learningPoint": "A robust validation audit focuses on checking the scientific source, the alignment with operational reality, and the re-validation triggers.",
+  "learningImportance": "high",
+  "contentIntent": "Provide a structured checklist for inspectors to use when auditing the validation portion of a HACCP plan, covering source credibility, process alignment, and change management.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_haccp_adv"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "checklist_icon",
+      "keywords": [
+        "checklist",
+        "audit",
+        "compliance"
+      ],
+      "category": "compliance",
+      "style": "outline"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Validation Auditing",
+      "importance": "high",
+      "coverageReason": "Ensures inspectors can systematically verify all components of a validation file."
+    }
+  ],
+  "scenarioGroup": "Reinforcement",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

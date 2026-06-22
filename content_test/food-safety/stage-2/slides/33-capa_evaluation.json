@@ -1,0 +1,50 @@
+{
+  "slideId": "capa_evaluation",
+  "moduleId": "topic_risk_based_inspection",
+  "topicId": "topic_risk_based_inspection",
+  "slideSequence": 9,
+  "slideType": "learning",
+  "templateId": "T2",
+  "suggestedTemplateId": "T2",
+  "title": "Evaluating CAPA and Root Cause Analysis",
+  "slideTitle": "Evaluating CAPA and Root Cause Analysis",
+  "learningPoint": "A robust Corrective and Preventive Action (CAPA) plan must address the root cause of a non-conformity, not just the immediate symptom, to prevent recurrence.",
+  "learningImportance": "critical",
+  "contentIntent": "Detail the inspector's role in evaluating the adequacy of an operator's root cause analysis and CAPA plan, focusing on verification of effectiveness.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_capa",
+      "keywords": [
+        "corrective action",
+        "root cause",
+        "compliance"
+      ],
+      "category": "compliance",
+      "style": "filled"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "CAPA Evaluation",
+      "importance": "critical",
+      "coverageReason": "Inspectors must be able to critically assess and sign off on root cause analyses and corrective action plans."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

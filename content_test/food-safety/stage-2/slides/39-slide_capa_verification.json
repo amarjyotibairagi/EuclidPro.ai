@@ -1,0 +1,51 @@
+{
+  "slideId": "slide_capa_verification",
+  "moduleId": "topic_nonconformity_capa",
+  "topicId": "topic_nonconformity_capa",
+  "slideSequence": 6,
+  "slideType": "learning",
+  "templateId": "T6",
+  "suggestedTemplateId": "T6",
+  "title": "Case Study: Verifying CAPA Effectiveness in Hospitality",
+  "slideTitle": "Case Study: Verifying CAPA Effectiveness in Hospitality",
+  "learningPoint": "Verification of effectiveness must be based on objective evidence collected over time, such as subsequent log reviews, calibration records, and unannounced audits.",
+  "learningImportance": "high",
+  "contentIntent": "Analyze a case study of a major hotel in Doha that resolved a recurring cooling deviation, demonstrating how the inspector verified the CAPA's long-term effectiveness.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_iso22000",
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_case_study",
+      "keywords": [
+        "case study",
+        "success",
+        "verification"
+      ],
+      "category": "industry",
+      "style": "filled"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "CAPA Verification",
+      "importance": "high",
+      "coverageReason": "Inspectors must know how to gather objective evidence of long-term CAPA success."
+    }
+  ],
+  "scenarioGroup": "Application",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

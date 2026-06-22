@@ -1,0 +1,64 @@
+{
+  "slideId": "validation_vs_verification",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 3,
+  "slideType": "learning",
+  "templateId": "T3",
+  "suggestedTemplateId": "T3",
+  "title": "Validation vs. Verification",
+  "slideTitle": "Validation vs. Verification",
+  "learningPoint": "Validation proves that a control measure is capable of controlling the hazard (doing the right thing), while verification proves that the control measure is operating as planned (doing it right).",
+  "learningImportance": "critical",
+  "contentIntent": "Provide a clear, side-by-side comparison of validation (pre-operational, scientific proof) and verification (operational, ongoing monitoring/compliance checks) to eliminate common inspector confusion.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_haccp_adv"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_LEFT_MEDIA",
+      "required": false,
+      "keywords": [
+        "scientific research",
+        "laboratory analysis",
+        "data sheet"
+      ],
+      "description": "A scientist or food technologist reviewing microbiological data sheets in a laboratory setting, representing validation.",
+      "style": "professional photography",
+      "orientation": "square"
+    },
+    {
+      "binding": "PH_RIGHT_MEDIA",
+      "required": false,
+      "keywords": [
+        "food inspector",
+        "thermometer calibration",
+        "checking temperature"
+      ],
+      "description": "An inspector checking the temperature of cooked food with a calibrated digital probe, representing verification.",
+      "style": "professional photography",
+      "orientation": "square"
+    }
+  ],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "Validation vs Verification",
+      "importance": "critical",
+      "coverageReason": "Differentiating validation and verification is a core competency for advanced food safety auditors."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

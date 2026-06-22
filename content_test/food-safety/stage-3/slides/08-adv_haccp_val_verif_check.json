@@ -1,0 +1,80 @@
+{
+  "slideId": "adv_haccp_val_verif_check",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 6,
+  "slideType": "interaction",
+  "templateId": "IT1",
+  "suggestedTemplateId": "IT1",
+  "title": "Knowledge Check: Validation or Verification?",
+  "slideTitle": "Knowledge Check: Validation or Verification?",
+  "learningPoint": "Differentiating between validation and verification activities is a core competency for advanced food safety inspectors.",
+  "learningImportance": "high",
+  "contentIntent": "Present a series of operational scenarios (e.g., reviewing scientific papers, checking daily logs) and require the learner to classify them.",
+  "content": {
+    "question": "Which of the following activities is classified as a validation activity rather than a verification activity under ISO 22000?",
+    "selectionMode": "single",
+    "options": [
+      {
+        "optionId": "opt_1",
+        "optionText": "Reviewing scientific literature to prove a 74°C cooking temperature eliminates pathogens.",
+        "isCorrect": true
+      },
+      {
+        "optionId": "opt_2",
+        "optionText": "Reviewing daily temperature logs to confirm staff are cooking food to 74°C.",
+        "isCorrect": false
+      },
+      {
+        "optionId": "opt_3",
+        "optionText": "Calibrating kitchen thermometers against certified reference standards.",
+        "isCorrect": false
+      },
+      {
+        "optionId": "opt_4",
+        "optionText": "Conducting microbial swabs on food contact surfaces to check cleaning effectiveness.",
+        "isCorrect": false
+      }
+    ],
+    "feedback": {
+      "success": "Correct! Reviewing scientific literature to prove a critical limit's effectiveness before implementation is a validation activity (proving it will work). Daily log reviews, calibration, and microbial swabs are verification activities (proving it is working).",
+      "fail": "Incorrect. Remember, validation provides pre-operational scientific proof that hazard controls are capable of achieving safety limits. Reviewing daily logs, calibrating equipment, and taking swabs are verification activities that confirm the plan is being followed."
+    }
+  },
+  "mandatoryCoverage": [
+    "cov_haccp_adv"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_quiz",
+      "keywords": [
+        "question",
+        "quiz",
+        "check"
+      ],
+      "category": "navigation",
+      "style": "outline",
+      "resolvedIconName": "question"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Validation vs Verification",
+      "importance": "high",
+      "coverageReason": "Interactive check of classification skills."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Assess the learner's ability to accurately classify food safety activities as either validation or verification.",
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

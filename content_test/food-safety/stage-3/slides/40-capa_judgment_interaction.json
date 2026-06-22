@@ -1,0 +1,67 @@
+{
+  "slideId": "capa_judgment_interaction",
+  "moduleId": "topic_nonconformity_capa",
+  "topicId": "topic_nonconformity_capa",
+  "slideSequence": 7,
+  "slideType": "interaction",
+  "templateId": "IT4",
+  "suggestedTemplateId": "IT4",
+  "title": "Decision Scenario: Accepting or Rejecting a CAPA",
+  "slideTitle": "Decision Scenario: Accepting or Rejecting a CAPA",
+  "learningPoint": "Inspectors must reject CAPA plans that rely solely on retraining staff when the root cause points to systemic equipment or procedural failures.",
+  "learningImportance": "critical",
+  "contentIntent": "Present a situational judgment scenario where a facility submits a weak CAPA (e.g., 'retrained staff' for a broken chiller), requiring the inspector to reject it with technical justification.",
+  "content": {
+    "context": "During an ISO 22000 audit at a luxury hotel in Doha, you flag a major non-conformity: a walk-in chiller holding high-risk foods was operating at 12°C due to a failing compressor. The hotel's submitted CAPA plan lists the root cause as 'staff negligence in monitoring temperatures' and proposes 'retraining the kitchen staff on HACCP logs' as the sole corrective and preventive action.",
+    "prompt": "As the lead food inspector, how should you evaluate and respond to this submitted CAPA plan?",
+    "choices": [
+      {
+        "choiceId": "reject_capa",
+        "choiceText": "Reject the CAPA plan. Demand a systemic root cause analysis addressing the mechanical compressor failure.",
+        "outcomeText": "Correct. Retraining staff does not fix a broken compressor. The CAPA must address the physical equipment failure and establish preventive maintenance schedules under ISO 22000.",
+        "isOptimal": true
+      },
+      {
+        "choiceId": "accept_capa",
+        "choiceText": "Accept the CAPA plan. Approve the retraining logs as sufficient evidence of immediate corrective action.",
+        "outcomeText": "Incorrect. Accepting this plan leaves the physical hazard unresolved. Staff retraining cannot fix a failing compressor, violating systemic HACCP and ISO 22000 principles.",
+        "isOptimal": false
+      },
+      {
+        "choiceId": "modify_capa",
+        "choiceText": "Conditionally accept the CAPA, allowing staff retraining to proceed while ignoring the compressor status.",
+        "outcomeText": "Incorrect. A compromised chiller poses an active biological hazard. You cannot accept a plan that fails to address the physical root cause of the temperature deviation.",
+        "isOptimal": false
+      }
+    ],
+    "feedback": {
+      "success": "Excellent decision. Under ISO 22000 and HACCP, a robust CAPA must target the true root cause. Since the failure was mechanical (compressor), relying solely on staff retraining is a superficial correction that fails to prevent recurrence of the temperature deviation.",
+      "fail": "Incorrect. A compliant CAPA must bypass superficial human errors when the evidence points to systemic equipment or design failures. Retraining staff does not repair a broken compressor or prevent future mechanical breakdowns."
+    }
+  },
+  "mandatoryCoverage": [
+    "cov_iso22000",
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "CAPA Decision Making",
+      "importance": "critical",
+      "coverageReason": "Ensures inspectors do not accept superficial corrections as permanent preventive actions."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Evaluate the facility's CAPA proposal and select the correct regulatory action (accept, reject, or request modification) with justification.",
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

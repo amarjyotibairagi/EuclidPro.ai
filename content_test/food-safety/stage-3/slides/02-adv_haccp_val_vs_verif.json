@@ -1,0 +1,131 @@
+{
+  "slideId": "adv_haccp_val_vs_verif",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 2,
+  "slideType": "learning",
+  "templateId": "T3",
+  "suggestedTemplateId": "T3",
+  "title": "Validation vs Verification",
+  "slideTitle": "Validation vs Verification",
+  "learningPoint": "Validation proves the system will work; verification proves the system is working as planned.",
+  "learningImportance": "critical",
+  "contentIntent": "Compare and contrast validation and verification using hospitality examples such as validating a cooking temperature versus verifying daily log sheets.",
+  "content": {
+    "left": {
+      "header": "System Validation (Will It Work?)",
+      "body": "Validation gathers scientific evidence that hazard controls can achieve safety limits. For example, a Qatar hotel validates that a 74°C cooking core temperature consistently eliminates pathogens before implementing the HACCP plan."
+    },
+    "right": {
+      "header": "System Verification (Is It Working?)",
+      "body": "Verification uses ongoing auditing and testing to confirm the HACCP plan is followed. For example, an inspector reviews daily temperature logs, calibrates thermometers, and conducts microbial swabs to verify compliance with ISO 22000 standards."
+    }
+  },
+  "mandatoryCoverage": [
+    "cov_haccp_adv"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_LEFT_MEDIA",
+      "required": false,
+      "keywords": [
+        "Validation vs Verification",
+        "Validation proves the system will work",
+        "validation",
+        "verification",
+        "system",
+        "temperature",
+        "cooking",
+        "daily",
+        "example",
+        "haccp",
+        "hospitality",
+        "operational staff"
+      ],
+      "description": "Runtime visual for generated slide content: Validation vs Verification: Validation proves the system will work; verification proves the system is working as planned.: System Validation (Will It Work?)",
+      "style": "diagram",
+      "orientation": "square",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "scientific research",
+          "thermal death time curve"
+        ],
+        "description": "A graph showing thermal death time curves for pathogens.",
+        "style": "diagram",
+        "orientation": "square"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/19420186/pexels-photo-19420186.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "19420186",
+      "photographer": "Vladislav Anchuk",
+      "sourceUrl": "https://www.pexels.com/@anchukk"
+    },
+    {
+      "binding": "PH_RIGHT_MEDIA",
+      "required": false,
+      "keywords": [
+        "Validation vs Verification",
+        "Validation proves the system will work",
+        "validation",
+        "verification",
+        "system",
+        "temperature",
+        "cooking",
+        "daily",
+        "example",
+        "haccp",
+        "hospitality",
+        "operational staff"
+      ],
+      "description": "Runtime visual for generated slide content: Validation vs Verification: Validation proves the system will work; verification proves the system is working as planned.: System Validation (Will It Work?)",
+      "style": "realistic photo",
+      "orientation": "square",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "digital thermometer",
+          "temperature log"
+        ],
+        "description": "An inspector checking a digital temperature log on a tablet.",
+        "style": "realistic photo",
+        "orientation": "square"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/30795870/pexels-photo-30795870.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "30795870",
+      "photographer": "- landsmann -",
+      "sourceUrl": "https://www.pexels.com/@landsmann-803094805"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "icon_compare",
+      "keywords": [
+        "compare",
+        "contrast",
+        "scale"
+      ],
+      "category": "conceptual",
+      "style": "outline",
+      "resolvedIconName": "compare"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Validation vs Verification",
+      "importance": "critical",
+      "coverageReason": "Verify the inspector's ability to classify activities correctly."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

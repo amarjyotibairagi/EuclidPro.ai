@@ -1,0 +1,1750 @@
+{
+  "$schema": "https://euclidpro.dev/schemas/api_catalog.v1.json",
+  "product": "Euclid Pro",
+  "version": "1.0.0",
+  "generated_phase": 8,
+  "namespace": "/api/v1",
+  "transport": "https+json",
+  "auth_schemes": [
+    "session_cookie",
+    "bearer_session_token"
+  ],
+  "tenant_resolution": "from_identity (subdomain or JWT claim) for tenant scope; explicit /platform prefix for cross-tenant operations.",
+  "conventions": {
+    "scope_values": [
+      "platform",
+      "tenant",
+      "self"
+    ],
+    "role_values": [
+      "PLATFORM_ADMIN",
+      "PLATFORM_SUPPORT",
+      "TENANT_ADMIN",
+      "AUTHOR",
+      "ASSESSOR_MANAGER",
+      "LEARNER"
+    ],
+    "idempotency_header": "Idempotency-Key",
+    "pagination": {
+      "style": "cursor",
+      "params": [
+        "cursor",
+        "limit"
+      ],
+      "max_limit": 100
+    },
+    "errors": {
+      "shape": "rfc7807_problem_detail",
+      "fields": [
+        "type",
+        "title",
+        "status",
+        "detail",
+        "instance",
+        "tenant_id?"
+      ]
+    },
+    "audit": "Every non-trivial mutation writes an audit log entry in the same transaction."
+  },
+  "services": [
+    {
+      "name": "TenancyService",
+      "module": "M1",
+      "operations": [
+        {
+          "id": "tenancy.createTenant",
+          "method": "POST",
+          "path": "/platform/tenants",
+          "scope": "platform",
+          "roles": [
+            "PLATFORM_ADMIN"
+          ],
+          "idempotent": true,
+          "request": {
+            "name": "string",
+            "slug": "string",
+            "defaultLocale": "string?",
+            "languagesEnabled": "string[]?",
+            "branding": "object?"
+          },
+          "response": {
+            "id": "cuid",
+            "status": "TenantStatus"
+          }
+        },
+        {
+          "id": "tenancy.listTenants",
+          "method": "GET",
+          "path": "/platform/tenants",
+          "scope": "platform",
+          "roles": [
+            "PLATFORM_ADMIN",
+            "PLATFORM_SUPPORT"
+          ],
+          "query": {
+            "status?": "TenantStatus",
+            "search?": "string",
+            "cursor?": "string",
+            "limit?": "int"
+          },
+          "response": {
+            "items": "Tenant[]",
+            "next_cursor": "string?"
+          }
+        },
+        {
+          "id": "tenancy.getTenant",
+          "method": "GET",
+          "path": "/platform/tenants/:id",
+          "scope": "platform",
+          "roles": [
+            "PLATFORM_ADMIN",
+            "PLATFORM_SUPPORT"
+          ]
+        },
+        {
+          "id": "tenancy.setTenantStatus",
+          "method": "PATCH",
+          "path": "/platform/tenants/:id/status",
+          "scope": "platform",
+          "roles": [
+            "PLATFORM_ADMIN"
+          ],
+          "idempotent": true,
+          "request": {
+            "status": "TenantStatus"
+          }
+        },
+        {
+          "id": "tenancy.updateSetting",
+          "method": "PUT",
+          "path": "/tenant/settings/:key",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ],
+          "idempotent": true,
+          "request": {
+            "value": "any"
+          }
+        },
+        {
+          "id": "tenancy.getSetting",
+          "method": "GET",
+          "path": "/tenant/settings/:key",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR",
+            "ASSESSOR_MANAGER"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CreditService",
+      "module": "M1",
+      "operations": [
+        {
+          "id": "credit.getBalance",
+          "method": "GET",
+          "path": "/credits/balance",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "response": {
+            "balance": "float",
+            "lastToppedUpAt": "timestamptz?"
+          }
+        },
+        {
+          "id": "credit.estimateCost",
+          "method": "POST",
+          "path": "/credits/estimate",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "request": {
+            "operations": [
+              {
+                "operation": "string",
+                "quantity": "int"
+              }
+            ]
+          },
+          "response": {
+            "totalCredits": "float",
+            "breakdown": [
+              {
+                "operation": "string",
+                "quantity": "int",
+                "unitCost": "float",
+                "subtotal": "float"
+              }
+            ],
+            "sufficientBalance": "bool"
+          },
+          "note": "Called before any AI operation to show the trainer estimated cost and whether they have enough credits."
+        },
+        {
+          "id": "credit.getTransactions",
+          "method": "GET",
+          "path": "/credits/transactions",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ],
+          "query": {
+            "type?": "string",
+            "operation?": "string",
+            "from?": "timestamptz",
+            "to?": "timestamptz",
+            "cursor?": "string"
+          }
+        },
+        {
+          "id": "credit.topUp",
+          "method": "POST",
+          "path": "/platform/tenants/:id/credits/top-up",
+          "scope": "platform",
+          "roles": [
+            "PLATFORM_ADMIN"
+          ],
+          "request": {
+            "amount": "float",
+            "description": "string?"
+          },
+          "response": {
+            "newBalance": "float",
+            "transactionId": "cuid"
+          },
+          "note": "Platform Admin adds credits to a tenant."
+        },
+        {
+          "id": "credit.adjust",
+          "method": "POST",
+          "path": "/platform/tenants/:id/credits/adjust",
+          "scope": "platform",
+          "roles": [
+            "PLATFORM_ADMIN"
+          ],
+          "request": {
+            "amount": "float",
+            "type": "'ADJUSTMENT'|'REFUND'",
+            "description": "string"
+          },
+          "note": "Corrections or refunds."
+        },
+        {
+          "id": "credit.getPricing",
+          "method": "GET",
+          "path": "/credits/pricing",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "response": {
+            "operations": [
+              {
+                "operation": "string",
+                "creditsCost": "float",
+                "description": "string"
+              }
+            ]
+          },
+          "note": "Shows the trainer current credit costs per operation."
+        },
+        {
+          "id": "credit.setPricing",
+          "method": "PUT",
+          "path": "/platform/credits/pricing",
+          "scope": "platform",
+          "roles": [
+            "PLATFORM_ADMIN"
+          ],
+          "request": {
+            "operation": "string",
+            "creditsCost": "float",
+            "description": "string?"
+          },
+          "note": "Platform Admin sets/updates credit pricing. Creates a new effective-from row (old row gets effective-until)."
+        }
+      ]
+    },
+    {
+      "name": "IdentityService",
+      "module": "M2",
+      "operations": [
+        {
+          "id": "identity.authenticate",
+          "method": "POST",
+          "path": "/auth/login",
+          "scope": "self",
+          "roles": [
+            "*"
+          ],
+          "request": {
+            "employeeId": "string",
+            "password": "string",
+            "scope": "'tenant'|'platform'"
+          },
+          "response": {
+            "session": "Session"
+          }
+        },
+        {
+          "id": "identity.logout",
+          "method": "POST",
+          "path": "/auth/logout",
+          "scope": "self",
+          "roles": [
+            "*"
+          ]
+        },
+        {
+          "id": "identity.me",
+          "method": "GET",
+          "path": "/auth/me",
+          "scope": "self",
+          "roles": [
+            "*"
+          ]
+        },
+        {
+          "id": "identity.registerLearner",
+          "method": "POST",
+          "path": "/auth/register",
+          "scope": "tenant",
+          "roles": [
+            "*"
+          ],
+          "request": {
+            "tenantSlug": "string",
+            "employeeId": "string",
+            "name": "string",
+            "email": "string?",
+            "mobile": "string?",
+            "qatarId": "string?",
+            "company": "string?",
+            "teamId": "cuid?",
+            "designationId": "cuid?",
+            "homeLocationId": "cuid?",
+            "assignedLocationId": "cuid?",
+            "password": "string"
+          }
+        },
+        {
+          "id": "identity.changePassword",
+          "method": "POST",
+          "path": "/auth/password",
+          "scope": "self",
+          "roles": [
+            "*"
+          ],
+          "request": {
+            "current": "string",
+            "new": "string"
+          }
+        },
+        {
+          "id": "identity.verifyCurrentPassword",
+          "method": "POST",
+          "path": "/auth/verify-current",
+          "scope": "self",
+          "roles": [
+            "*"
+          ],
+          "request": {
+            "password": "string"
+          },
+          "note": "Used by publish flow (BR-MOD-5)"
+        },
+        {
+          "id": "identity.listUsers",
+          "method": "GET",
+          "path": "/users",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER"
+          ],
+          "query": {
+            "status?": "'active'|'pending'",
+            "teamId?": "cuid",
+            "designationId?": "cuid",
+            "depotId?": "cuid",
+            "assignedLocationId?": "cuid",
+            "search?": "string",
+            "cursor?": "string",
+            "limit?": "int"
+          }
+        },
+        {
+          "id": "identity.getUser",
+          "method": "GET",
+          "path": "/users/:id",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER"
+          ]
+        },
+        {
+          "id": "identity.createUser",
+          "method": "POST",
+          "path": "/users",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ],
+          "idempotent": true
+        },
+        {
+          "id": "identity.updateUser",
+          "method": "PATCH",
+          "path": "/users/:id",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ]
+        },
+        {
+          "id": "identity.resetPassword",
+          "method": "POST",
+          "path": "/users/:id/password-reset",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ]
+        },
+        {
+          "id": "identity.deactivateUser",
+          "method": "POST",
+          "path": "/users/:id/deactivate",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ]
+        },
+        {
+          "id": "identity.importUsersStart",
+          "method": "POST",
+          "path": "/users/import",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ],
+          "request": {
+            "storageKey": "string",
+            "mapping": "object"
+          },
+          "response": {
+            "importId": "cuid"
+          }
+        },
+        {
+          "id": "identity.importUsersStatus",
+          "method": "GET",
+          "path": "/users/import/:importId",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ]
+        },
+        {
+          "id": "identity.listRoles",
+          "method": "GET",
+          "path": "/roles",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ]
+        },
+        {
+          "id": "identity.grantRole",
+          "method": "POST",
+          "path": "/users/:id/roles",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ],
+          "idempotent": true,
+          "request": {
+            "roleCode": "RoleCode"
+          }
+        },
+        {
+          "id": "identity.revokeRole",
+          "method": "DELETE",
+          "path": "/users/:id/roles/:roleCode",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ]
+        },
+        {
+          "id": "identity.startImpersonation",
+          "method": "POST",
+          "path": "/impersonation/start",
+          "scope": "tenant|platform",
+          "roles": [
+            "PLATFORM_ADMIN",
+            "PLATFORM_SUPPORT",
+            "TENANT_ADMIN"
+          ],
+          "request": {
+            "targetUserId": "cuid",
+            "reason": "string"
+          }
+        },
+        {
+          "id": "identity.endImpersonation",
+          "method": "POST",
+          "path": "/impersonation/end",
+          "scope": "self",
+          "roles": [
+            "*"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MasterDataService",
+      "module": "M3",
+      "operations": [
+        {
+          "id": "md.listTeams",
+          "method": "GET",
+          "path": "/master-data/teams",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR",
+            "ASSESSOR_MANAGER"
+          ]
+        },
+        {
+          "id": "md.createTeam",
+          "method": "POST",
+          "path": "/master-data/teams",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ],
+          "idempotent": true,
+          "request": {
+            "name": "string",
+            "description": "string?"
+          }
+        },
+        {
+          "id": "md.updateTeam",
+          "method": "PATCH",
+          "path": "/master-data/teams/:id",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ]
+        },
+        {
+          "id": "md.deleteTeam",
+          "method": "DELETE",
+          "path": "/master-data/teams/:id",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ],
+          "note": "Blocked if referenced (BR-MD-2)"
+        },
+        {
+          "id": "md.listDesignations",
+          "method": "GET",
+          "path": "/master-data/designations",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR",
+            "ASSESSOR_MANAGER"
+          ]
+        },
+        {
+          "id": "md.createDesignation",
+          "method": "POST",
+          "path": "/master-data/designations",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ],
+          "idempotent": true
+        },
+        {
+          "id": "md.listLocations",
+          "method": "GET",
+          "path": "/master-data/locations",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR",
+            "ASSESSOR_MANAGER"
+          ],
+          "query": {
+            "type?": "LocationType"
+          }
+        },
+        {
+          "id": "md.createLocation",
+          "method": "POST",
+          "path": "/master-data/locations",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ],
+          "idempotent": true,
+          "request": {
+            "name": "string",
+            "type": "LocationType"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ComplianceEngineService",
+      "module": "M4",
+      "operations": [
+        {
+          "id": "compliance.provisionFramework",
+          "method": "POST",
+          "path": "/platform/tenants/:id/compliance/framework",
+          "scope": "platform",
+          "roles": [
+            "PLATFORM_ADMIN"
+          ],
+          "idempotent": true,
+          "request": {
+            "name": "string",
+            "baseline": {
+              "competencies": "Competency[]",
+              "levels": "CompetencyLevel[]",
+              "rules": "CertificationRule[]",
+              "mappings": "CompetencyMapping[]"
+            },
+            "notes": "string?"
+          },
+          "response": {
+            "frameworkId": "cuid",
+            "versionId": "cuid",
+            "versionNo": 1
+          }
+        },
+        {
+          "id": "compliance.getFramework",
+          "method": "GET",
+          "path": "/compliance/framework",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER"
+          ]
+        },
+        {
+          "id": "compliance.proposeEdit",
+          "method": "POST",
+          "path": "/compliance/framework/edits",
+          "scope": "tenant|platform",
+          "roles": [
+            "TENANT_ADMIN",
+            "PLATFORM_ADMIN"
+          ],
+          "request": {
+            "changes": "FrameworkChangeSet"
+          },
+          "response": {
+            "draftId": "cuid"
+          }
+        },
+        {
+          "id": "compliance.commitFrameworkVersion",
+          "method": "POST",
+          "path": "/compliance/framework/versions",
+          "scope": "tenant|platform",
+          "roles": [
+            "TENANT_ADMIN",
+            "PLATFORM_ADMIN"
+          ],
+          "idempotent": true,
+          "request": {
+            "draftId": "cuid",
+            "notes": "string?"
+          },
+          "response": {
+            "versionId": "cuid",
+            "versionNo": "int"
+          }
+        },
+        {
+          "id": "compliance.listVersions",
+          "method": "GET",
+          "path": "/compliance/framework/versions",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "PLATFORM_ADMIN"
+          ]
+        },
+        {
+          "id": "compliance.listCompetencies",
+          "method": "GET",
+          "path": "/compliance/competencies",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR",
+            "ASSESSOR_MANAGER"
+          ],
+          "query": {
+            "versionId?": "cuid"
+          }
+        },
+        {
+          "id": "compliance.listRules",
+          "method": "GET",
+          "path": "/compliance/rules",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ]
+        },
+        {
+          "id": "compliance.listMappings",
+          "method": "GET",
+          "path": "/compliance/mappings",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ]
+        },
+        {
+          "id": "compliance.evaluateUser",
+          "method": "POST",
+          "path": "/compliance/evaluate/user/:userId",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER"
+          ],
+          "idempotent": true
+        },
+        {
+          "id": "compliance.getMatrix",
+          "method": "GET",
+          "path": "/compliance/matrix",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER"
+          ],
+          "query": {
+            "teamId?": "cuid",
+            "designationId?": "cuid",
+            "locationId?": "cuid",
+            "competencyId?": "cuid"
+          }
+        },
+        {
+          "id": "compliance.userStatus",
+          "method": "GET",
+          "path": "/compliance/users/:userId",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER",
+            "LEARNER"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CertificateService",
+      "module": "M5",
+      "operations": [
+        {
+          "id": "cert.list",
+          "method": "GET",
+          "path": "/certificates",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER"
+          ],
+          "query": {
+            "userId?": "cuid",
+            "status?": "CertificateStatus",
+            "expiringWithinDays?": "int"
+          }
+        },
+        {
+          "id": "cert.listMine",
+          "method": "GET",
+          "path": "/me/certificates",
+          "scope": "self",
+          "roles": [
+            "*"
+          ]
+        },
+        {
+          "id": "cert.get",
+          "method": "GET",
+          "path": "/certificates/:id",
+          "scope": "tenant|self",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER",
+            "LEARNER"
+          ]
+        },
+        {
+          "id": "cert.revoke",
+          "method": "POST",
+          "path": "/certificates/:id/revoke",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ],
+          "request": {
+            "reason": "string"
+          }
+        },
+        {
+          "id": "cert.expirySweep",
+          "method": "POST",
+          "path": "/internal/cert/expiry-sweep",
+          "scope": "platform",
+          "roles": [
+            "PLATFORM_ADMIN"
+          ],
+          "note": "Worker entrypoint; usually scheduler-only"
+        }
+      ]
+    },
+    {
+      "name": "AuthoringService",
+      "module": "M6",
+      "operations": [
+        {
+          "id": "auth.createDraft",
+          "method": "POST",
+          "path": "/modules",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "idempotent": true,
+          "request": {
+            "slug": "string",
+            "title": "string",
+            "description": "string?"
+          }
+        },
+        {
+          "id": "auth.newDraftVersion",
+          "method": "POST",
+          "path": "/modules/:id/versions",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "response": {
+            "moduleVersionId": "cuid",
+            "status": "DRAFT"
+          }
+        },
+        {
+          "id": "auth.updateDraftContent",
+          "method": "PATCH",
+          "path": "/module-versions/:id/content",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "request": {
+            "contentPatch": "JsonPatch"
+          }
+        },
+        {
+          "id": "auth.setMarks",
+          "method": "PATCH",
+          "path": "/module-versions/:id/marks",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "request": {
+            "totalMarks": "int",
+            "passMarks": "int"
+          }
+        },
+        {
+          "id": "auth.addAsset",
+          "method": "POST",
+          "path": "/module-versions/:id/assets",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "request": {
+            "kind": "string",
+            "language?": "string",
+            "slideIndex?": "int",
+            "elementId?": "string",
+            "storageKey": "string"
+          }
+        },
+        {
+          "id": "auth.removeAsset",
+          "method": "DELETE",
+          "path": "/module-versions/:id/assets/:assetId",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ]
+        },
+        {
+          "id": "auth.generateTranslations",
+          "method": "POST",
+          "path": "/module-versions/:id/translations",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "request": {
+            "languages": "string[]"
+          },
+          "response": {
+            "jobIds": "string[]"
+          }
+        },
+        {
+          "id": "auth.generateNarration",
+          "method": "POST",
+          "path": "/module-versions/:id/audio",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "request": {
+            "languages": "string[]"
+          },
+          "response": {
+            "jobIds": "string[]"
+          }
+        },
+        {
+          "id": "auth.readinessCheck",
+          "method": "GET",
+          "path": "/module-versions/:id/readiness",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "response": {
+            "ok": "bool",
+            "warnings": "string[]"
+          }
+        },
+        {
+          "id": "auth.publish",
+          "method": "POST",
+          "path": "/module-versions/:id/publish",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "request": {
+            "currentPassword": "string"
+          },
+          "response": {
+            "publishedAt": "timestamptz",
+            "isCurrentPublished": "bool"
+          }
+        },
+        {
+          "id": "auth.archive",
+          "method": "POST",
+          "path": "/module-versions/:id/archive",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ]
+        },
+        {
+          "id": "auth.exportModule",
+          "method": "GET",
+          "path": "/modules/:id/export",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "response": {
+            "format": "'zip'",
+            "downloadUrl": "string"
+          }
+        },
+        {
+          "id": "auth.importModule",
+          "method": "POST",
+          "path": "/modules/import",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ],
+          "request": {
+            "storageKey": "string"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ContentRepositoryService",
+      "module": "M7",
+      "operations": [
+        {
+          "id": "repo.listModules",
+          "method": "GET",
+          "path": "/modules",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR",
+            "ASSESSOR_MANAGER"
+          ],
+          "query": {
+            "search?": "string",
+            "status?": "ModuleVersionStatus",
+            "cursor?": "string"
+          }
+        },
+        {
+          "id": "repo.getModule",
+          "method": "GET",
+          "path": "/modules/:id",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR",
+            "ASSESSOR_MANAGER"
+          ]
+        },
+        {
+          "id": "repo.getPublishedVersion",
+          "method": "GET",
+          "path": "/modules/:id/published",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR",
+            "ASSESSOR_MANAGER",
+            "LEARNER"
+          ]
+        },
+        {
+          "id": "repo.getRuntimeContent",
+          "method": "GET",
+          "path": "/module-versions/:id/runtime",
+          "scope": "tenant|self",
+          "roles": [
+            "LEARNER",
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "response": {
+            "content": "ModuleContent",
+            "assets": "AssetRef[]"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AssignmentService",
+      "module": "M8",
+      "operations": [
+        {
+          "id": "asg.list",
+          "method": "GET",
+          "path": "/assignments",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER"
+          ],
+          "query": {
+            "userId?": "cuid",
+            "moduleId?": "cuid",
+            "status?": "string",
+            "teamId?": "cuid",
+            "designationId?": "cuid",
+            "cursor?": "string"
+          }
+        },
+        {
+          "id": "asg.get",
+          "method": "GET",
+          "path": "/assignments/:id",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER"
+          ]
+        },
+        {
+          "id": "asg.create",
+          "method": "POST",
+          "path": "/assignments",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER"
+          ],
+          "idempotent": true,
+          "request": {
+            "userIds": "cuid[]",
+            "moduleIds": "cuid[]",
+            "dueDate": "timestamptz?",
+            "source?": "AssignmentSource"
+          },
+          "response": {
+            "created": "int",
+            "skipped_existing_active": "int"
+          }
+        },
+        {
+          "id": "asg.cancel",
+          "method": "POST",
+          "path": "/assignments/:id/cancel",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ]
+        },
+        {
+          "id": "asg.listMine",
+          "method": "GET",
+          "path": "/me/assignments",
+          "scope": "self",
+          "roles": [
+            "*"
+          ],
+          "query": {
+            "status?": "'pending'|'completed'"
+          }
+        }
+      ]
+    },
+    {
+      "name": "DeliveryService",
+      "module": "M9",
+      "operations": [
+        {
+          "id": "del.getPlayerContext",
+          "method": "GET",
+          "path": "/me/assignments/:id/player",
+          "scope": "self",
+          "roles": [
+            "*"
+          ]
+        },
+        {
+          "id": "del.recordEvent",
+          "method": "POST",
+          "path": "/me/assignments/:id/events",
+          "scope": "self",
+          "roles": [
+            "*"
+          ],
+          "request": {
+            "eventType": "PlayerEventType",
+            "slideIndex?": "int",
+            "elementId?": "string",
+            "payload?": "object"
+          }
+        },
+        {
+          "id": "del.completeTraining",
+          "method": "POST",
+          "path": "/me/assignments/:id/training/complete",
+          "scope": "self",
+          "roles": [
+            "*"
+          ],
+          "idempotent": true
+        },
+        {
+          "id": "del.submitAssessment",
+          "method": "POST",
+          "path": "/me/assignments/:id/assessment/submit",
+          "scope": "self",
+          "roles": [
+            "*"
+          ],
+          "idempotent": true,
+          "request": {
+            "answers": "QuizAnswer[]",
+            "sequenceResults": "SequenceResult[]"
+          },
+          "response": {
+            "passed": "bool",
+            "marks": "int",
+            "totalMarks": "int"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ReportingService",
+      "module": "M10",
+      "operations": [
+        {
+          "id": "rep.adminDashboard",
+          "method": "GET",
+          "path": "/reports/admin-dashboard",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER"
+          ],
+          "query": {
+            "companyFilter?": "string"
+          }
+        },
+        {
+          "id": "rep.summary",
+          "method": "GET",
+          "path": "/reports/summary",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER"
+          ],
+          "query": {
+            "from?": "date",
+            "to?": "date",
+            "depotId?": "cuid",
+            "teamId?": "cuid",
+            "designationId?": "cuid"
+          }
+        },
+        {
+          "id": "rep.drillDown",
+          "method": "GET",
+          "path": "/reports/drill-down/:segment",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER"
+          ],
+          "note": "Every chart segment MUST resolve here (BR-RPT-2)"
+        },
+        {
+          "id": "rep.matrix",
+          "method": "GET",
+          "path": "/reports/matrix",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER"
+          ]
+        },
+        {
+          "id": "rep.exportCSV",
+          "method": "POST",
+          "path": "/reports/export/csv",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER"
+          ],
+          "request": {
+            "kind": "string",
+            "filters": "object"
+          },
+          "response": {
+            "jobId": "cuid"
+          }
+        },
+        {
+          "id": "rep.exportPDF",
+          "method": "POST",
+          "path": "/reports/export/pdf",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER"
+          ],
+          "request": {
+            "reportId": "string",
+            "filters": "object"
+          },
+          "response": {
+            "jobId": "cuid"
+          },
+          "note": "Server-side generation (worker)"
+        },
+        {
+          "id": "rep.exportStatus",
+          "method": "GET",
+          "path": "/reports/export/:jobId",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "ASSESSOR_MANAGER"
+          ],
+          "response": {
+            "status": "string",
+            "downloadUrl?": "string"
+          }
+        }
+      ]
+    },
+    {
+      "name": "NotificationService",
+      "module": "M11",
+      "operations": [
+        {
+          "id": "notif.list",
+          "method": "GET",
+          "path": "/me/notifications",
+          "scope": "self",
+          "roles": [
+            "*"
+          ],
+          "query": {
+            "unreadOnly?": "bool",
+            "cursor?": "string"
+          }
+        },
+        {
+          "id": "notif.unreadCount",
+          "method": "GET",
+          "path": "/me/notifications/unread-count",
+          "scope": "self",
+          "roles": [
+            "*"
+          ]
+        },
+        {
+          "id": "notif.markRead",
+          "method": "POST",
+          "path": "/me/notifications/:id/read",
+          "scope": "self",
+          "roles": [
+            "*"
+          ],
+          "idempotent": true
+        },
+        {
+          "id": "notif.markAllRead",
+          "method": "POST",
+          "path": "/me/notifications/read-all",
+          "scope": "self",
+          "roles": [
+            "*"
+          ],
+          "idempotent": true
+        },
+        {
+          "id": "notif.adminList",
+          "method": "GET",
+          "path": "/notifications",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AuditService",
+      "module": "M12",
+      "operations": [
+        {
+          "id": "audit.query",
+          "method": "GET",
+          "path": "/audit",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ],
+          "query": {
+            "actorUserId?": "cuid",
+            "action?": "string",
+            "targetType?": "string",
+            "from?": "timestamptz",
+            "to?": "timestamptz",
+            "cursor?": "string"
+          }
+        },
+        {
+          "id": "audit.queryPlatform",
+          "method": "GET",
+          "path": "/platform/audit",
+          "scope": "platform",
+          "roles": [
+            "PLATFORM_ADMIN",
+            "PLATFORM_SUPPORT"
+          ]
+        },
+        {
+          "id": "audit.export",
+          "method": "POST",
+          "path": "/audit/export",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ],
+          "request": {
+            "filters": "object"
+          },
+          "response": {
+            "jobId": "cuid"
+          }
+        }
+      ]
+    },
+    {
+      "name": "StorageService",
+      "module": "infra",
+      "operations": [
+        {
+          "id": "storage.presignUpload",
+          "method": "POST",
+          "path": "/storage/presign",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "idempotent": true,
+          "request": {
+            "purpose": "'module_asset'|'user_import'|'report_export'",
+            "filename": "string",
+            "contentType": "string",
+            "moduleVersionId?": "cuid"
+          },
+          "response": {
+            "uploadUrl": "string",
+            "publicUrl?": "string",
+            "storageKey": "string",
+            "expiresAt": "timestamptz"
+          }
+        },
+        {
+          "id": "storage.getSignedDownload",
+          "method": "POST",
+          "path": "/storage/signed-download",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR",
+            "ASSESSOR_MANAGER",
+            "LEARNER"
+          ],
+          "request": {
+            "storageKey": "string"
+          },
+          "response": {
+            "url": "string",
+            "expiresAt": "timestamptz"
+          }
+        }
+      ]
+    },
+    {
+      "name": "FabricationService",
+      "module": "M6",
+      "operations": [
+        {
+          "id": "fab.startIntake",
+          "method": "POST",
+          "path": "/fabrication/requests",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "request": {
+            "title": "string",
+            "targetCompetencyIds": "cuid[]?",
+            "jurisdiction": "string?",
+            "industry": "string?",
+            "orgRequirements": "string[]?",
+            "estimatedDuration": "int?",
+            "documentStorageKeys": "string[]?"
+          },
+          "response": {
+            "requestId": "cuid",
+            "status": "INTAKE_COMPLETE"
+          }
+        },
+        {
+          "id": "fab.getRequest",
+          "method": "GET",
+          "path": "/fabrication/requests/:id",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ]
+        },
+        {
+          "id": "fab.listRequests",
+          "method": "GET",
+          "path": "/fabrication/requests",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "query": {
+            "status?": "string",
+            "cursor?": "string"
+          }
+        },
+        {
+          "id": "fab.generateCurriculum",
+          "method": "POST",
+          "path": "/fabrication/requests/:id/curriculum",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "note": "Triggers Stage 2 (AI Call #1). Returns immediately; result arrives via event/poll.",
+          "response": {
+            "stageId": "cuid",
+            "status": "CURRICULUM_GENERATING"
+          }
+        },
+        {
+          "id": "fab.getCurriculumOutline",
+          "method": "GET",
+          "path": "/fabrication/requests/:id/curriculum",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "response": {
+            "outline": "CurriculumOutline",
+            "status": "string"
+          }
+        },
+        {
+          "id": "fab.approveCurriculum",
+          "method": "POST",
+          "path": "/fabrication/requests/:id/curriculum/approve",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "idempotent": true,
+          "request": {
+            "editedOutline": "CurriculumOutline?",
+            "notes": "string?"
+          },
+          "note": "Human Gate G1. Triggers Stage 3 (parallel content generation)."
+        },
+        {
+          "id": "fab.rejectCurriculum",
+          "method": "POST",
+          "path": "/fabrication/requests/:id/curriculum/reject",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "request": {
+            "feedback": "string"
+          },
+          "note": "Re-rolls Stage 2 with feedback appended."
+        },
+        {
+          "id": "fab.getSlideContent",
+          "method": "GET",
+          "path": "/fabrication/requests/:id/slides",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "response": {
+            "subModules": "SlideOutline[]",
+            "status": "string"
+          }
+        },
+        {
+          "id": "fab.approveSlides",
+          "method": "POST",
+          "path": "/fabrication/requests/:id/slides/approve",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "idempotent": true,
+          "request": {
+            "editedSlides": "SlideOutline[]?",
+            "notes": "string?"
+          },
+          "note": "Human Gate G2. Triggers Stage 4 (asset sourcing) + Stage 5 (compile)."
+        },
+        {
+          "id": "fab.rejectSlides",
+          "method": "POST",
+          "path": "/fabrication/requests/:id/slides/reject",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "request": {
+            "rejectedSubModuleIds": "string[]",
+            "feedback": "string"
+          },
+          "note": "Partial reject; re-generates only affected sub-modules."
+        },
+        {
+          "id": "fab.getDraftStatus",
+          "method": "GET",
+          "path": "/fabrication/requests/:id/draft",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "response": {
+            "status": "string",
+            "moduleId": "cuid?",
+            "moduleVersionId": "cuid?"
+          },
+          "note": "Poll until DRAFT_READY, then redirect to the existing module editor."
+        },
+        {
+          "id": "fab.getStageHistory",
+          "method": "GET",
+          "path": "/fabrication/requests/:id/stages",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "note": "Full audit trail of all pipeline stages, versions, and AI token usage."
+        },
+        {
+          "id": "fab.listTemplates",
+          "method": "GET",
+          "path": "/fabrication/templates",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ],
+          "query": {
+            "category?": "'training'|'assessment'"
+          }
+        },
+        {
+          "id": "fab.listAnimations",
+          "method": "GET",
+          "path": "/fabrication/animations",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN",
+            "AUTHOR"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IntegrationService",
+      "module": "M13",
+      "status": "later",
+      "operations": [
+        {
+          "id": "intg.listConfigs",
+          "method": "GET",
+          "path": "/integrations",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ]
+        },
+        {
+          "id": "intg.createConfig",
+          "method": "POST",
+          "path": "/integrations",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ],
+          "request": {
+            "kind": "string",
+            "config": "object"
+          }
+        },
+        {
+          "id": "intg.listApiKeys",
+          "method": "GET",
+          "path": "/api-keys",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ]
+        },
+        {
+          "id": "intg.createApiKey",
+          "method": "POST",
+          "path": "/api-keys",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ],
+          "request": {
+            "name": "string",
+            "scopes": "string[]"
+          },
+          "response": {
+            "id": "cuid",
+            "secret_once": "string"
+          }
+        },
+        {
+          "id": "intg.revokeApiKey",
+          "method": "DELETE",
+          "path": "/api-keys/:id",
+          "scope": "tenant",
+          "roles": [
+            "TENANT_ADMIN"
+          ]
+        }
+      ]
+    }
+  ]
+}

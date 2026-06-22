@@ -1,0 +1,64 @@
+{
+  "slideId": "advanced_sampling_protocols",
+  "moduleId": "topic_risk_based_inspection",
+  "topicId": "topic_risk_based_inspection",
+  "slideSequence": 5,
+  "slideType": "learning",
+  "templateId": "T5",
+  "suggestedTemplateId": "T5",
+  "title": "Advanced Sampling Protocols",
+  "slideTitle": "Advanced Sampling Protocols",
+  "learningPoint": "Statistical and risk-based sampling protocols ensure that physical testing targets high-risk surfaces, raw materials, and ready-to-eat products effectively.",
+  "learningImportance": "high",
+  "contentIntent": "Explain how to design and execute a risk-based sampling plan during an inspection, focusing on environmental monitoring and microbiological verification.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_inspection_audit",
+    "cov_hospitality_hazards"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_MEDIA",
+      "required": true,
+      "keywords": [
+        "swabbing",
+        "microbiological sampling",
+        "food safety lab"
+      ],
+      "description": "An inspector taking an environmental swab sample in a commercial kitchen.",
+      "style": "technical",
+      "orientation": "landscape"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "icon_sampling",
+      "keywords": [
+        "test tube",
+        "sample",
+        "laboratory"
+      ],
+      "category": "object",
+      "style": "duotone"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Sampling Protocols",
+      "importance": "medium",
+      "coverageReason": "Inspectors must know where and when to apply microbiological and environmental sampling."
+    }
+  ],
+  "scenarioGroup": "Visual",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

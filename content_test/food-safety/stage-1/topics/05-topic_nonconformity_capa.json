@@ -1,0 +1,13 @@
+{
+  "topicId": "topic_nonconformity_capa",
+  "title": "Non-Conformity Management and Root Cause Analysis",
+  "purpose": "To train inspectors on evaluating corrective actions and managing food safety incidents.",
+  "learningOutcome": "Learners will be able to write robust non-conformity reports, evaluate the efficacy of a facility's Root Cause Analysis (RCA), and assess Corrective and Preventive Actions (CAPA).",
+  "estimatedMinutes": 15,
+  "priority": "high",
+  "mandatoryCoverageRefs": [
+    "cov_iso22000",
+    "cov_haccp_adv",
+    "cov_inspection_audit"
+  ]
+}

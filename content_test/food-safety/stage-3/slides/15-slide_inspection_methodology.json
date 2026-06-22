@@ -1,0 +1,90 @@
+{
+  "slideId": "slide_inspection_methodology",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 7,
+  "slideType": "learning",
+  "templateId": "T4",
+  "suggestedTemplateId": "T4",
+  "title": "The Risk-Based Audit Process",
+  "slideTitle": "The Risk-Based Audit Process",
+  "learningPoint": "Executing a structured, risk-based audit ensures critical control points and systemic weaknesses are thoroughly evaluated.",
+  "learningImportance": "high",
+  "contentIntent": "Detail the operational steps of conducting a risk-based FSMS audit in a hospitality environment.",
+  "content": {
+    "steps": [
+      {
+        "stepId": "step_01",
+        "stepLabel": "01",
+        "stepTitle": "Pre-Audit Intelligence",
+        "stepBody": "Review the establishment's ISO 22000 documentation, historical HACCP logs, and past municipal inspection reports to identify high-risk operational areas and target specific critical control points."
+      },
+      {
+        "stepId": "step_02",
+        "stepLabel": "02",
+        "stepTitle": "Opening & Scope Alignment",
+        "stepBody": "Conduct the formal opening meeting with hospitality management. Confirm the audit scope, establish the evaluation timeline, and verify that key personnel are available for interviews."
+      },
+      {
+        "stepId": "step_03",
+        "stepLabel": "03",
+        "stepTitle": "Onsite Triangulation",
+        "stepBody": "Execute physical inspections of kitchens and storage. Triangulate findings by cross-referencing direct observations, staff interviews, and real-time monitoring records of critical limits."
+      },
+      {
+        "stepId": "step_04",
+        "stepLabel": "04",
+        "stepTitle": "Evidence Grading",
+        "stepBody": "Document all observed deviations. Grade non-conformities systematically as critical, major, or minor based on their direct risk to food safety and systemic ISO 22000 compliance failures."
+      },
+      {
+        "stepId": "step_05",
+        "stepLabel": "05",
+        "stepTitle": "Closing & CAPA Agreement",
+        "stepBody": "Lead the closing meeting to present findings to stakeholders. Secure formal agreement on corrective and preventive action (CAPA) plans, ownership, and strict resolution timelines."
+      }
+    ]
+  },
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_audit_flow",
+      "keywords": [
+        "audit",
+        "flow"
+      ],
+      "category": "process",
+      "style": "line",
+      "resolvedIconName": "audit"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Risk-Based Audit Execution",
+      "importance": "high",
+      "coverageReason": "Inspectors must follow a standardized, professional audit workflow."
+    }
+  ],
+  "scenarioGroup": "Process",
+  "interactionGoal": null,
+  "processStepHints": [
+    "Review FSMS documentation and past performance data",
+    "Conduct the opening meeting and confirm audit scope",
+    "Execute onsite evaluation using triangulation techniques",
+    "Document findings and grade non-conformities",
+    "Conduct the closing meeting and agree on CAPA timelines"
+  ],
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

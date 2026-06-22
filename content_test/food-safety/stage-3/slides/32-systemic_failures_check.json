@@ -1,0 +1,76 @@
+{
+  "slideId": "systemic_failures_check",
+  "moduleId": "topic_risk_based_inspection",
+  "topicId": "topic_risk_based_inspection",
+  "slideSequence": 5,
+  "slideType": "interaction",
+  "templateId": "IT1",
+  "suggestedTemplateId": "IT1",
+  "title": "Scenario: Spotting Systemic Failures",
+  "slideTitle": "Scenario: Spotting Systemic Failures",
+  "learningPoint": "Distinguishing between isolated human errors and systemic food safety management system failures is critical for effective auditing.",
+  "learningImportance": "high",
+  "contentIntent": "Present a scenario involving a temperature deviation in a hotel banquet kitchen to test if the inspector can identify the root systemic failure rather than just the immediate symptom.",
+  "content": {
+    "question": "During a banquet audit in Doha, you find a buffet hot-holding unit at 52C. Which finding indicates a systemic ISO 22000 failure rather than an isolated slip?",
+    "selectionMode": "single",
+    "options": [
+      {
+        "optionId": "opt_systemic_logs",
+        "optionText": "Pre-completed temperature logs for the entire banquet shift were found signed off in advance.",
+        "isCorrect": true
+      },
+      {
+        "optionId": "opt_isolated_hairnet",
+        "optionText": "A single line cook forgot to wear a hairnet during the rapid plating phase of the banquet.",
+        "isCorrect": false
+      },
+      {
+        "optionId": "opt_isolated_dial",
+        "optionText": "One hot-holding dial was bumped accidentally during a busy service transition.",
+        "isCorrect": false
+      }
+    ],
+    "feedback": {
+      "success": "Correct. Pre-completed logs indicate a systemic failure in the monitoring and verification procedures of the HACCP plan. Under ISO 22000, this points to a breakdown in management oversight and active CCP control rather than an isolated human error.",
+      "fail": "Incorrect. Isolated slips like bumped dials or missing hairnets are minor operational issues. A systemic failure involves a breakdown in the food safety management system, such as falsifying HACCP monitoring logs or failing to execute verification protocols."
+    }
+  },
+  "mandatoryCoverage": [
+    "cov_inspection_audit",
+    "cov_hospitality_hazards"
+  ],
+  "interactionRequired": true,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_question",
+      "keywords": [
+        "question",
+        "quiz",
+        "help"
+      ],
+      "category": "navigation",
+      "style": "duotone",
+      "resolvedIconName": "question"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Systemic Failure Identification",
+      "importance": "high",
+      "coverageReason": "Evaluates the inspector's diagnostic capability in real-world scenarios."
+    }
+  ],
+  "scenarioGroup": "Interaction",
+  "interactionGoal": "Assess the learner's ability to differentiate between an isolated operational slip and a systemic FSMS breakdown.",
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

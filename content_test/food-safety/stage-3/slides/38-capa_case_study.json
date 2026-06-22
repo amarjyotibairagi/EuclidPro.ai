@@ -1,0 +1,57 @@
+{
+  "slideId": "capa_case_study",
+  "moduleId": "topic_nonconformity_capa",
+  "topicId": "topic_nonconformity_capa",
+  "slideSequence": 6,
+  "slideType": "learning",
+  "templateId": "T6",
+  "suggestedTemplateId": "T6",
+  "title": "Evaluating Root Cause and CAPA",
+  "slideTitle": "Evaluating Root Cause and CAPA",
+  "learningPoint": "An effective audit does not just record non-conformities; it evaluates the operator's Root Cause Analysis and Corrective and Preventive Action (CAPA) plan.",
+  "learningImportance": "high",
+  "contentIntent": "Analyze a real-world hospitality case study where a recurring pathogen issue was resolved only after a thorough root cause analysis and systemic CAPA implementation.",
+  "content": {
+    "quote": "We initially treated the Listeria detection as an isolated sanitation failure. Only when we audited the systemic flow did we find the true culprit: a design flaw in the drainage trap.",
+    "citation": "Doha Luxury Resort Audit Case Study, 2023",
+    "context": "During an advanced ISO 22000 audit at a luxury resort in Doha, inspectors flagged recurring pathogen positives. Standard sanitization protocols were failing because the operator's initial corrective actions only addressed surface-level symptoms rather than the underlying systemic engineering issue.",
+    "commentary": "Inspectors must evaluate the operator's CAPA depth. Under HACCP, true preventive action requires formal Root Cause Analysis. Here, modifying the drainage design and updating maintenance schedules permanently resolved the biological hazard."
+  },
+  "mandatoryCoverage": [
+    "cov_haccp_adv",
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "case_study_icon",
+      "keywords": [
+        "case study",
+        "analysis",
+        "learning"
+      ],
+      "category": "conceptual",
+      "style": "duotone",
+      "resolvedIconName": "case study"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "CAPA Case Analysis",
+      "importance": "high",
+      "coverageReason": "Applies theoretical CAPA evaluation to a realistic hospitality scenario."
+    }
+  ],
+  "scenarioGroup": "Application",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

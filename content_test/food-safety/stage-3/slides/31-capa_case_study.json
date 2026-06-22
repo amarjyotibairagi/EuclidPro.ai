@@ -1,0 +1,56 @@
+{
+  "slideId": "capa_case_study",
+  "moduleId": "topic_risk_based_inspection",
+  "topicId": "topic_risk_based_inspection",
+  "slideSequence": 7,
+  "slideType": "learning",
+  "templateId": "T6",
+  "suggestedTemplateId": "T6",
+  "title": "Evaluating Root Cause and CAPA",
+  "slideTitle": "Evaluating Root Cause and CAPA",
+  "learningPoint": "An effective audit does not just record non-conformities; it evaluates the operator's Root Cause Analysis and Corrective and Preventive Action (CAPA) plan.",
+  "learningImportance": "high",
+  "contentIntent": "Analyze a real-world hospitality case study where a recurring pathogen issue was resolved only after a thorough root cause analysis and systemic CAPA implementation.",
+  "content": {
+    "quote": "We initially treated recurring Listeria findings as isolated sanitation failures. Only when we audited the entire HVAC airflow did we find the true systemic vector.",
+    "citation": "Doha Luxury Resort Audit Report, Case Ref: 2023-QA-09",
+    "context": "During an advanced ISO 22000 audit at a luxury resort in Doha, inspectors flagged recurring pathogen positives in the cold-prep kitchen. The operator's initial response was superficial, focusing on surface sanitization rather than investigating the underlying environmental and structural vectors.",
+    "commentary": "An advanced inspector must look beyond immediate corrective actions. By auditing the operator's CAPA process, the team traced the root cause to positive air pressure pushing unfiltered air from the waste handling zone into the food prep area. Systemic resolution required redesigning the HVAC system."
+  },
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_case_study",
+      "keywords": [
+        "book",
+        "study",
+        "case"
+      ],
+      "category": "conceptual",
+      "style": "outline",
+      "resolvedIconName": "book"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "CAPA Evaluation",
+      "importance": "high",
+      "coverageReason": "Inspectors must be able to judge the adequacy of an operator's corrective and preventive actions."
+    }
+  ],
+  "scenarioGroup": "Application",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

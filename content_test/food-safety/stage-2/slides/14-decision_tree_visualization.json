@@ -1,0 +1,53 @@
+{
+  "slideId": "decision_tree_visualization",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 6,
+  "slideType": "learning",
+  "templateId": "T5",
+  "suggestedTemplateId": "T5",
+  "title": "Visualizing the OPRP and CCP Decision Logic",
+  "slideTitle": "Visualizing the OPRP and CCP Decision Logic",
+  "learningPoint": "Utilizing logical decision trees to objectively determine whether a hazard requires an OPRP or a CCP.",
+  "learningImportance": "high",
+  "contentIntent": "Guide inspectors on how to visually trace the ISO 22000 decision-making logic during an audit to challenge or validate an operator's hazard analysis.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_iso22000"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_MEDIA",
+      "required": true,
+      "keywords": [
+        "decision tree",
+        "OPRP",
+        "CCP",
+        "hazard analysis"
+      ],
+      "description": "A clear, logical flowchart of the ISO 22000 hazard assessment decision tree",
+      "style": "flowchart",
+      "orientation": "landscape"
+    }
+  ],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "ISO 22000 FSMS Requirements",
+      "importance": "high",
+      "coverageReason": "Ensures inspectors can audit the logical flow of hazard analysis."
+    }
+  ],
+  "scenarioGroup": "Visual",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

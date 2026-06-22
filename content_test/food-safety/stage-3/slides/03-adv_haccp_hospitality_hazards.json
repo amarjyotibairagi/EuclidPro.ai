@@ -1,0 +1,70 @@
+{
+  "slideId": "adv_haccp_hospitality_hazards",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 3,
+  "slideType": "learning",
+  "templateId": "T2",
+  "suggestedTemplateId": "T2",
+  "title": "Hospitality-Specific Food Hazards",
+  "slideTitle": "Hospitality-Specific Food Hazards",
+  "learningPoint": "High-volume catering, banqueting, and complex multi-kitchen operations introduce unique cross-contamination and temperature abuse vectors.",
+  "learningImportance": "high",
+  "contentIntent": "Deconstruct specific hazards in hospitality, such as buffet holding, sous-vide, cook-chill, and cross-contamination in shared prep areas.",
+  "content": {
+    "intro": "Advanced auditing of high-volume hospitality operations requires evaluating complex systemic hazards. Inspectors must assess critical control points across specialized production workflows.",
+    "items": [
+      {
+        "itemId": "buffet_holding",
+        "itemTitle": "Banqueting & Buffet Thermal Abuse",
+        "itemBody": "Auditors must verify strict time-temperature controls during prolonged display, monitoring the 60°C threshold to prevent spore germination."
+      },
+      {
+        "itemId": "sous_vide_cook_chill",
+        "itemTitle": "Anaerobic Pathogens in Cook-Chill",
+        "itemBody": "Inspectors must validate rapid chilling curves and vacuum-seal integrity to mitigate Clostridium botulinum risks in low-temperature processing."
+      },
+      {
+        "itemId": "cross_contamination",
+        "itemTitle": "Multi-Kitchen Cross-Contamination",
+        "itemBody": "Evaluate physical segregation and dedicated airflow in shared prep zones to prevent allergen and microbial transfer across diverse menus."
+      }
+    ]
+  },
+  "mandatoryCoverage": [
+    "cov_hospitality_hazards"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_hazard",
+      "keywords": [
+        "warning",
+        "hazard",
+        "danger"
+      ],
+      "category": "safety",
+      "style": "filled",
+      "resolvedIconName": "warning"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Hospitality Hazards",
+      "importance": "high",
+      "coverageReason": "Assess knowledge of specific risks in high-volume catering."
+    }
+  ],
+  "scenarioGroup": "Information",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

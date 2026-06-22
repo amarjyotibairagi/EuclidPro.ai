@@ -1,0 +1,12 @@
+{
+  "topicId": "topic_risk_based_inspection",
+  "title": "Risk-Based Inspection and Auditing Techniques",
+  "purpose": "To transition inspectors from checklist-based reviews to comprehensive, risk-based auditing methodologies.",
+  "learningOutcome": "Learners will be able to plan and execute risk-based inspections, utilize advanced sampling protocols, and identify systemic failures in hospitality food operations.",
+  "estimatedMinutes": 20,
+  "priority": "critical",
+  "mandatoryCoverageRefs": [
+    "cov_inspection_audit",
+    "cov_hospitality_hazards"
+  ]
+}

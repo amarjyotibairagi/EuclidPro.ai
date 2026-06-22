@@ -1,0 +1,94 @@
+{
+  "slideId": "nc_definition",
+  "moduleId": "topic_nonconformity_capa",
+  "topicId": "topic_nonconformity_capa",
+  "slideSequence": 1,
+  "slideType": "learning",
+  "templateId": "T1",
+  "suggestedTemplateId": "T1",
+  "title": "Defining Non-Conformity in Advanced FSMS",
+  "slideTitle": "Defining Non-Conformity in Advanced FSMS",
+  "learningPoint": "A non-conformity is a non-fulfillment of a specified requirement, representing a systemic failure in the FSMS rather than an isolated hygiene slip.",
+  "learningImportance": "high",
+  "contentIntent": "Explain the definition of non-conformity under ISO 22000:2018 and HACCP, distinguishing between minor and major systemic failures.",
+  "content": {
+    "body": "Under ISO 22000:2018, a non-conformity is the non-fulfillment of a specified requirement. For inspectors in Qatar's hospitality sector, this represents a systemic breakdown in the FSMS rather than an isolated hygiene slip. Major non-conformities indicate a total loss of process control, while minor ones are localized lapses.",
+    "category": "ISO 22000 & HACCP Systemic Auditing",
+    "caption": "Distinguishing systemic FSMS failures from isolated operational slips."
+  },
+  "mandatoryCoverage": [
+    "cov_iso22000",
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_MEDIA",
+      "required": true,
+      "keywords": [
+        "Defining Non-Conformity in Advanced FSMS",
+        "A non-conformity is a non-fulfillment of a",
+        "systemic",
+        "fsms",
+        "non-conformity",
+        "isolated",
+        "distinguishing",
+        "failures",
+        "haccp",
+        "hygiene",
+        "hospitality",
+        "operational staff"
+      ],
+      "description": "Runtime visual for generated slide content: Defining Non-Conformity in Advanced FSMS: A non-conformity is a non-fulfillment of a specified requirement, representing a systemic failure in the FSMS rather than an isolated hygiene slip.",
+      "style": "professional photography",
+      "orientation": "landscape",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "audit",
+          "inspection",
+          "non-conformity",
+          "compliance"
+        ],
+        "description": "A professional food safety inspector reviewing a digital tablet in a commercial kitchen environment, highlighting a compliance check.",
+        "style": "professional photography",
+        "orientation": "landscape"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/35166626/pexels-photo-35166626.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "35166626",
+      "photographer": "Marek Ruczaj",
+      "sourceUrl": "https://www.pexels.com/@marek-ruczaj-1534625"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "warning_icon",
+      "keywords": [
+        "alert",
+        "warning",
+        "compliance"
+      ],
+      "category": "compliance",
+      "style": "outline",
+      "resolvedIconName": "alert"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Non-Conformity Definition",
+      "importance": "high",
+      "coverageReason": "Inspectors must distinguish between isolated incidents and systemic FSMS non-conformities."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

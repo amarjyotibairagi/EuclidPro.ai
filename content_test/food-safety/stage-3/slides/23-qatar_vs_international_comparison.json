@@ -1,0 +1,119 @@
+{
+  "slideId": "qatar_vs_international_comparison",
+  "moduleId": "topic_qatar_international_regs",
+  "topicId": "topic_qatar_international_regs",
+  "slideSequence": 4,
+  "slideType": "learning",
+  "templateId": "T3",
+  "suggestedTemplateId": "T3",
+  "title": "Comparing Qatar Municipal Rules and International Standards",
+  "slideTitle": "Comparing Qatar Municipal Rules and International Standards",
+  "learningPoint": "Where local Qatar regulations are more prescriptive, they supersede international guidelines.",
+  "learningImportance": "high",
+  "contentIntent": "Compare specific prescriptive local Qatar municipality rules with the hazard-analysis-based flexibility of international standards.",
+  "content": {
+    "left": {
+      "header": "Qatar Municipal Regulations",
+      "body": "Qatar municipal codes enforce prescriptive, non-negotiable parameters. Specific chilled storage temperatures and strict shelf-life limits for fresh meats are legally mandated, superseding any flexible hazard-analysis models."
+    },
+    "right": {
+      "header": "International ISO & HACCP",
+      "body": "ISO 22000 and HACCP frameworks rely on risk-based flexibility. Limits and shelf-lives are established via scientific validation and hazard analysis, allowing operators to justify operational parameters if they consistently prove safety outcomes."
+    }
+  },
+  "mandatoryCoverage": [
+    "cov_qatar_regs"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_LEFT_MEDIA",
+      "required": false,
+      "keywords": [
+        "Comparing Qatar Municipal Rules and International",
+        "Where local Qatar regulations are more",
+        "qatar",
+        "international",
+        "municipal",
+        "prescriptive",
+        "flexibility",
+        "haccp",
+        "limits",
+        "local",
+        "hospitality",
+        "operational staff"
+      ],
+      "description": "Runtime visual for generated slide content: Comparing Qatar Municipal Rules and International Standards: Where local Qatar regulations are more prescriptive, they supersede international guidelines.: Qatar Municipal Regulations",
+      "style": "photorealistic",
+      "orientation": "square",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "local law",
+          "qatar municipality"
+        ],
+        "description": "Visual representing local municipal enforcement.",
+        "style": "photorealistic",
+        "orientation": "square"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/18434069/pexels-photo-18434069.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "18434069",
+      "photographer": "aboodi vesakaran",
+      "sourceUrl": "https://www.pexels.com/@aboodi"
+    },
+    {
+      "binding": "PH_RIGHT_MEDIA",
+      "required": false,
+      "keywords": [
+        "Comparing Qatar Municipal Rules and International",
+        "Where local Qatar regulations are more",
+        "qatar",
+        "international",
+        "municipal",
+        "prescriptive",
+        "flexibility",
+        "haccp",
+        "limits",
+        "local",
+        "hospitality",
+        "operational staff"
+      ],
+      "description": "Runtime visual for generated slide content: Comparing Qatar Municipal Rules and International Standards: Where local Qatar regulations are more prescriptive, they supersede international guidelines.: Qatar Municipal Regulations",
+      "style": "photorealistic",
+      "orientation": "square",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "international standard",
+          "iso 22000"
+        ],
+        "description": "Visual representing global standard certification.",
+        "style": "photorealistic",
+        "orientation": "square"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/4228606/pexels-photo-4228606.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "4228606",
+      "photographer": "Naveed Amjad",
+      "sourceUrl": "https://www.pexels.com/@naveed-amjad-2665372"
+    }
+  ],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "Regulatory Comparison",
+      "importance": "high",
+      "coverageReason": "Inspectors must identify which standard takes precedence during conflicts."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Navigating Qatar and International Regulations",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

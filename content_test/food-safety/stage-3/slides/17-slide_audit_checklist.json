@@ -1,0 +1,85 @@
+{
+  "slideId": "slide_audit_checklist",
+  "moduleId": "topic_iso22000_fsms_integration",
+  "topicId": "topic_iso22000_fsms_integration",
+  "slideSequence": 10,
+  "slideType": "learning",
+  "templateId": "T5",
+  "suggestedTemplateId": "T5",
+  "title": "Visual Guide: FSMS Audit Checklist",
+  "slideTitle": "Visual Guide: FSMS Audit Checklist",
+  "learningPoint": "A comprehensive visual reference of key audit touchpoints across hospitality operations, from receiving to service.",
+  "learningImportance": "medium",
+  "contentIntent": "Provide a visual checklist mapping ISO 22000 audit points to physical locations in a hospitality kitchen.",
+  "content": {
+    "sidebarBody": "Provide a visual checklist mapping ISO 22000 audit points to physical locations in a hospitality kitchen.",
+    "hotspots": []
+  },
+  "mandatoryCoverage": [
+    "cov_inspection_audit",
+    "cov_iso22000"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_MEDIA",
+      "required": true,
+      "keywords": [
+        "Visual Guide FSMS Audit Checklist",
+        "A comprehensive visual reference of key audit",
+        "audit",
+        "visual",
+        "checklist",
+        "hospitality",
+        "kitchen",
+        "locations",
+        "mapping",
+        "physical",
+        "operational staff",
+        "qatar international"
+      ],
+      "description": "Runtime visual for generated slide content: Visual Guide: FSMS Audit Checklist: A comprehensive visual reference of key audit touchpoints across hospitality operations, from receiving to service.",
+      "style": "conceptual",
+      "orientation": "landscape",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "kitchen audit",
+          "checklist",
+          "inspection"
+        ],
+        "description": "An infographic overlaying ISO 22000 audit checkpoints onto a professional hotel kitchen layout.",
+        "style": "conceptual",
+        "orientation": "landscape"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/7018661/pexels-photo-7018661.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "7018661",
+      "photographer": "cottonbro studio",
+      "sourceUrl": "https://www.pexels.com/@cottonbro"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "icon_checklist",
+      "keywords": [
+        "checklist",
+        "verify"
+      ],
+      "category": "compliance",
+      "style": "outline",
+      "resolvedIconName": "checklist"
+    }
+  ],
+  "assessmentCoverage": [],
+  "scenarioGroup": "Visual",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

@@ -1,0 +1,2278 @@
+{
+  "course": {
+    "name": "Food Safety",
+    "generatedModuleName": "Advanced Food Safety Management and Inspection",
+    "moduleBlueprintId": "bp-1781593161673-cn3uh"
+  },
+  "inputPayload": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "moduleSummary": "An advanced-level training module designed for food inspectors and operational staff in the hospitality sector. This course focuses on the integration and auditing of ISO 22000 and HACCP systems, risk-based inspection methodologies, and compliance with both Qatar municipality regulations and international food safety standards.",
+    "topics": [
+      {
+        "topicId": "topic_advanced_haccp_validation",
+        "title": "Advanced Hazard Analysis and HACCP Validation",
+        "purpose": "To equip inspectors with the skills to evaluate complex hazard analyses and validate critical limits within diverse hospitality operations.",
+        "learningOutcome": "Learners will be able to critically assess HACCP plans, differentiate between validation and verification, and evaluate the scientific justification of Critical Control Points (CCPs) in high-volume catering.",
+        "estimatedMinutes": 15,
+        "priority": "critical",
+        "mandatoryCoverageRefs": [
+          "cov_haccp_adv",
+          "cov_hospitality_hazards"
+        ]
+      },
+      {
+        "topicId": "topic_iso22000_fsms_integration",
+        "title": "ISO 22000:2018 FSMS in Hospitality",
+        "purpose": "To provide a deep understanding of ISO 22000 requirements and how they integrate into hospitality food safety management.",
+        "learningOutcome": "Learners will be able to audit an organization's Food Safety Management System (FSMS), distinguishing effectively between PRPs, OPRPs, and CCPs.",
+        "estimatedMinutes": 20,
+        "priority": "critical",
+        "mandatoryCoverageRefs": [
+          "cov_iso22000",
+          "cov_inspection_audit"
+        ]
+      },
+      {
+        "topicId": "topic_qatar_international_regs",
+        "title": "Navigating Qatar and International Regulations",
+        "purpose": "To align inspection practices with specific local jurisdictional requirements and broader international standards.",
+        "learningOutcome": "Learners will be able to enforce Qatar Ministry of Public Health and local municipality food safety regulations while cross-referencing Codex Alimentarius and ISO standards.",
+        "estimatedMinutes": 15,
+        "priority": "high",
+        "mandatoryCoverageRefs": [
+          "cov_qatar_regs"
+        ]
+      },
+      {
+        "topicId": "topic_risk_based_inspection",
+        "title": "Risk-Based Inspection and Auditing Techniques",
+        "purpose": "To transition inspectors from checklist-based reviews to comprehensive, risk-based auditing methodologies.",
+        "learningOutcome": "Learners will be able to plan and execute risk-based inspections, utilize advanced sampling protocols, and identify systemic failures in hospitality food operations.",
+        "estimatedMinutes": 20,
+        "priority": "critical",
+        "mandatoryCoverageRefs": [
+          "cov_inspection_audit",
+          "cov_hospitality_hazards"
+        ]
+      },
+      {
+        "topicId": "topic_nonconformity_capa",
+        "title": "Non-Conformity Management and Root Cause Analysis",
+        "purpose": "To train inspectors on evaluating corrective actions and managing food safety incidents.",
+        "learningOutcome": "Learners will be able to write robust non-conformity reports, evaluate the efficacy of a facility's Root Cause Analysis (RCA), and assess Corrective and Preventive Actions (CAPA).",
+        "estimatedMinutes": 15,
+        "priority": "high",
+        "mandatoryCoverageRefs": [
+          "cov_iso22000",
+          "cov_haccp_adv",
+          "cov_inspection_audit"
+        ]
+      }
+    ],
+    "moduleBoundary": {
+      "inScope": [
+        "Advanced HACCP plan validation and verification",
+        "ISO 22000:2018 auditing and system integration",
+        "Qatar local food safety regulations and international standards",
+        "Risk-based inspection methodologies for hospitality",
+        "Root cause analysis and CAPA evaluation"
+      ],
+      "outOfScope": [
+        "Basic food hygiene and handling practices (e.g., handwashing)",
+        "Primary agricultural production standards",
+        "General occupational health and safety in hospitality",
+        "Introductory HACCP concepts"
+      ],
+      "assumptions": [
+        "Learners are experienced food inspectors or senior operational staff",
+        "Learners already possess foundational knowledge of HACCP and basic food microbiology",
+        "Learners are familiar with general hospitality and catering operational flows"
+      ]
+    },
+    "mandatoryCoverage": [
+      {
+        "coverageId": "cov_haccp_adv",
+        "title": "Advanced HACCP Principles",
+        "coverageType": "regulation",
+        "description": "In-depth application of HACCP principles, focusing on hazard analysis, validation of critical limits, and verification procedures.",
+        "reason": "Explicitly requested in creator instructions and essential for advanced food inspectors.",
+        "sourceReference": "Creator Instructions: HACCP",
+        "priority": "critical"
+      },
+      {
+        "coverageId": "cov_iso22000",
+        "title": "ISO 22000 FSMS Requirements",
+        "coverageType": "regulation",
+        "description": "Core requirements of ISO 22000, including context of the organization, leadership, planning, and operation (PRPs, OPRPs, CCPs).",
+        "reason": "Explicitly requested in creator instructions to frame the management system approach.",
+        "sourceReference": "Creator Instructions: ISO 22000",
+        "priority": "critical"
+      },
+      {
+        "coverageId": "cov_qatar_regs",
+        "title": "Qatar & International Food Safety Regulations",
+        "coverageType": "context",
+        "description": "Specific compliance requirements for Qatar municipalities and alignment with international standards like Codex Alimentarius.",
+        "reason": "Required to contextualize the training for the specified jurisdiction.",
+        "sourceReference": "Jurisdiction: Qatar, international",
+        "priority": "high"
+      },
+      {
+        "coverageId": "cov_inspection_audit",
+        "title": "Advanced Auditing Techniques",
+        "coverageType": "competency",
+        "description": "Methodologies for conducting risk-based inspections, gathering evidence, and reporting non-conformities.",
+        "reason": "Directly addresses the needs of the target audience (food inspectors).",
+        "sourceReference": "Target Audience: food inspectors",
+        "priority": "critical"
+      },
+      {
+        "coverageId": "cov_hospitality_hazards",
+        "title": "Hospitality-Specific Food Hazards",
+        "coverageType": "context",
+        "description": "Identification and management of complex food safety risks unique to high-volume hospitality and catering environments.",
+        "reason": "Ensures the training is highly relevant to the specified industry sector.",
+        "sourceReference": "Industry Sector: hospitality",
+        "priority": "high"
+      }
+    ],
+    "context": {
+      "industry": "hospitality",
+      "jurisdiction": "qatar, international",
+      "targetAudience": "food inspectors",
+      "operationalArea": "operational staff",
+      "complexityLevel": "Advanced",
+      "trainingObjective": "To elevate the auditing and inspection capabilities of food safety professionals in the hospitality sector using ISO 22000 and HACCP frameworks.",
+      "estimatedDurationMinutes": 85,
+      "competencyContext": [],
+      "referenceSummary": "Based on ISO 22000 and HACCP frameworks, adapted for advanced inspection in the hospitality sector within Qatar and international jurisdictions."
+    },
+    "organizationRequirements": {
+      "rawRequirements": "",
+      "appliedRequirements": [
+        "Integrate ISO 22000 and HACCP frameworks as the core foundation of the training.",
+        "Focus content on advanced inspection, auditing, and systemic evaluation rather than basic compliance.",
+        "Contextualize examples and case studies for the hospitality industry operating within Qatar and internationally."
+      ],
+      "constraints": [
+        "Must not spend time on foundational food hygiene concepts.",
+        "Must address the dual requirement of local (Qatar) and international standards."
+      ],
+      "terminologyGuidance": [
+        "Use formal ISO 22000 terminology (e.g., FSMS, PRP, OPRP, CCP).",
+        "Use professional auditing terminology (e.g., Non-conformity, CAPA, Root Cause Analysis, Objective Evidence)."
+      ]
+    }
+  },
+  "outputPayload": {
+    "slideBlueprintId": "sb-1781593189963-qfj7d",
+    "moduleBlueprintId": "bp-1781593161673-cn3uh",
+    "status": "PENDING_REVIEW",
+    "totalSlideCount": 40,
+    "generationCount": 2,
+    "slides": [
+      {
+        "slideId": "adv_haccp_intro",
+        "moduleId": "topic_advanced_haccp_validation",
+        "topicId": "topic_advanced_haccp_validation",
+        "slideSequence": 1,
+        "slideType": "learning",
+        "templateId": "T1",
+        "suggestedTemplateId": "T1",
+        "title": "Advanced Hazard Analysis in Hospitality",
+        "slideTitle": "Advanced Hazard Analysis in Hospitality",
+        "learningPoint": "Advanced hazard analysis requires evaluating complex, multi-step hospitality processes rather than simple linear manufacturing lines.",
+        "learningImportance": "critical",
+        "contentIntent": "Establish the mindset shift from basic HACCP to advanced, system-wide hazard analysis in high-volume hospitality, emphasizing the complexity of diverse menus and rapid operational changes.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_haccp_adv",
+          "cov_hospitality_hazards"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [
+          {
+            "binding": "PH_MEDIA",
+            "required": true,
+            "keywords": [
+              "commercial kitchen",
+              "hotel catering",
+              "food safety inspection"
+            ],
+            "description": "A busy, modern commercial kitchen in a luxury hotel, showing chefs preparing food at multiple stations to represent complex hospitality operations.",
+            "style": "professional photography",
+            "orientation": "landscape"
+          }
+        ],
+        "iconIntent": [],
+        "assessmentCoverage": [
+          {
+            "topic": "Advanced Hazard Analysis",
+            "importance": "critical",
+            "coverageReason": "Inspectors must understand how hospitality complexity affects hazard identification."
+          }
+        ],
+        "scenarioGroup": "Explanation",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "hospitality_hazards_detail",
+        "moduleId": "topic_advanced_haccp_validation",
+        "topicId": "topic_advanced_haccp_validation",
+        "slideSequence": 2,
+        "slideType": "learning",
+        "templateId": "T2",
+        "suggestedTemplateId": "T2",
+        "title": "Complex Hazards in High-Volume Catering",
+        "slideTitle": "Complex Hazards in High-Volume Catering",
+        "learningPoint": "High-volume hospitality operations introduce unique biological, chemical, and physical hazards due to complex preparation methods like sous-vide, cook-chill, and extended buffet holding.",
+        "learningImportance": "high",
+        "contentIntent": "Detail specific hazards associated with advanced culinary techniques (e.g., anaerobic pathogens in sous-vide, spore-formers in cook-chill, cross-contamination in buffet lines) that inspectors must scrutinize.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_hospitality_hazards"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "biological_hazard_icon",
+            "keywords": [
+              "bacteria",
+              "pathogen",
+              "hazard"
+            ],
+            "category": "safety",
+            "style": "outline"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Hospitality Hazards",
+            "importance": "high",
+            "coverageReason": "Inspectors must identify risks unique to advanced culinary techniques."
+          }
+        ],
+        "scenarioGroup": "Information",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "validation_vs_verification",
+        "moduleId": "topic_advanced_haccp_validation",
+        "topicId": "topic_advanced_haccp_validation",
+        "slideSequence": 3,
+        "slideType": "learning",
+        "templateId": "T3",
+        "suggestedTemplateId": "T3",
+        "title": "Validation vs. Verification",
+        "slideTitle": "Validation vs. Verification",
+        "learningPoint": "Validation proves that a control measure is capable of controlling the hazard (doing the right thing), while verification proves that the control measure is operating as planned (doing it right).",
+        "learningImportance": "critical",
+        "contentIntent": "Provide a clear, side-by-side comparison of validation (pre-operational, scientific proof) and verification (operational, ongoing monitoring/compliance checks) to eliminate common inspector confusion.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_haccp_adv"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [
+          {
+            "binding": "PH_LEFT_MEDIA",
+            "required": false,
+            "keywords": [
+              "scientific research",
+              "laboratory analysis",
+              "data sheet"
+            ],
+            "description": "A scientist or food technologist reviewing microbiological data sheets in a laboratory setting, representing validation.",
+            "style": "professional photography",
+            "orientation": "square"
+          },
+          {
+            "binding": "PH_RIGHT_MEDIA",
+            "required": false,
+            "keywords": [
+              "food inspector",
+              "thermometer calibration",
+              "checking temperature"
+            ],
+            "description": "An inspector checking the temperature of cooked food with a calibrated digital probe, representing verification.",
+            "style": "professional photography",
+            "orientation": "square"
+          }
+        ],
+        "iconIntent": [],
+        "assessmentCoverage": [
+          {
+            "topic": "Validation vs Verification",
+            "importance": "critical",
+            "coverageReason": "Differentiating validation and verification is a core competency for advanced food safety auditors."
+          }
+        ],
+        "scenarioGroup": "Explanation",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "ccp_validation_process",
+        "moduleId": "topic_advanced_haccp_validation",
+        "topicId": "topic_advanced_haccp_validation",
+        "slideSequence": 4,
+        "slideType": "learning",
+        "templateId": "T4",
+        "suggestedTemplateId": "T4",
+        "title": "Steps for Validating Critical Limits",
+        "slideTitle": "Steps for Validating Critical Limits",
+        "learningPoint": "Validating critical limits requires a systematic, 5-step process of gathering scientific evidence, conducting trials, and documenting proof before implementation.",
+        "learningImportance": "critical",
+        "contentIntent": "Outline the sequential steps an operator must take (and an inspector must audit) to validate a critical limit, ensuring scientific and regulatory compliance.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_haccp_adv"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [],
+        "assessmentCoverage": [
+          {
+            "topic": "Validation Process",
+            "importance": "high",
+            "coverageReason": "Inspectors must know the correct sequence of validation to assess if an operator's critical limits are scientifically sound."
+          }
+        ],
+        "scenarioGroup": "Process",
+        "interactionGoal": null,
+        "processStepHints": [
+          "Identify the hazard and the proposed control measure",
+          "Gather scientific literature, regulatory guidelines, or validation studies",
+          "Define the mathematical or physical parameters of the critical limit",
+          "Conduct in-facility testing or microbiological challenge tests if needed",
+          "Document the validation evidence and obtain technical sign-off"
+        ],
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "it_val_ver_matching",
+        "moduleId": "topic_advanced_haccp_validation",
+        "topicId": "topic_advanced_haccp_validation",
+        "slideSequence": 5,
+        "slideType": "interaction",
+        "templateId": "IT2",
+        "suggestedTemplateId": "IT2",
+        "title": "Interactive Check: Classifying Activities",
+        "slideTitle": "Interactive Check: Classifying Activities",
+        "learningPoint": "Correctly distinguishing between validation and verification activities is essential for conducting accurate FSMS audits.",
+        "learningImportance": "high",
+        "contentIntent": "Challenge the learner to match various operational activities (e.g., reviewing scientific literature, calibrating thermometers, reviewing temperature logs, microbiological testing of end-product) to either 'Validation' or 'Verification'.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_haccp_adv"
+        ],
+        "interactionRequired": true,
+        "imageIntent": [],
+        "iconIntent": [],
+        "assessmentCoverage": [
+          {
+            "topic": "Advanced Hazard Analysis and HACCP Validation",
+            "importance": "high",
+            "coverageReason": "Later assessment should verify: Correctly distinguishing between validation and verification activities is essential for conducting accurate FSMS audits."
+          }
+        ],
+        "scenarioGroup": "Interaction",
+        "interactionGoal": "Ensure learners can instantly categorize food safety activities into validation or verification during an audit.",
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "case_scientific_justification",
+        "moduleId": "topic_advanced_haccp_validation",
+        "topicId": "topic_advanced_haccp_validation",
+        "slideSequence": 6,
+        "slideType": "learning",
+        "templateId": "T6",
+        "suggestedTemplateId": "T6",
+        "title": "Case Study: Evaluating Sous-Vide Critical Limits",
+        "slideTitle": "Case Study: Evaluating Sous-Vide Critical Limits",
+        "learningPoint": "Inspectors must critically evaluate the scientific justification of non-traditional critical limits, such as low-temperature long-time (LTLT) pasteurization in sous-vide cooking.",
+        "learningImportance": "high",
+        "contentIntent": "Present a realistic scenario of a hotel kitchen using a sous-vide method at 58 degrees Celsius for 2 hours. Explain how an inspector evaluates the scientific validation documents (e.g., pathogen reduction curves) to verify safety.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_haccp_adv",
+          "cov_hospitality_hazards"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [],
+        "assessmentCoverage": [
+          {
+            "topic": "Scientific Justification",
+            "importance": "high",
+            "coverageReason": "Inspectors must be able to evaluate non-standard critical limits using scientific reference data."
+          }
+        ],
+        "scenarioGroup": "Application",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "it_audit_decision_scenario",
+        "moduleId": "topic_advanced_haccp_validation",
+        "topicId": "topic_advanced_haccp_validation",
+        "slideSequence": 7,
+        "slideType": "interaction",
+        "templateId": "IT4",
+        "suggestedTemplateId": "IT4",
+        "title": "Interactive Scenario: The Unvalidated Critical Limit",
+        "slideTitle": "Interactive Scenario: The Unvalidated Critical Limit",
+        "learningPoint": "When encountering an unvalidated critical limit during an audit, the inspector must issue a non-conformity and require a formal validation study.",
+        "learningImportance": "critical",
+        "contentIntent": "Present a situational judgment scenario where a high-volume catering facility has changed its cooking method for a signature dish but has no validation data for the new critical limits. Ask the learner to choose the correct regulatory/auditing action.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_haccp_adv"
+        ],
+        "interactionRequired": true,
+        "imageIntent": [],
+        "iconIntent": [],
+        "assessmentCoverage": [
+          {
+            "topic": "Advanced Hazard Analysis and HACCP Validation",
+            "importance": "critical",
+            "coverageReason": "Later assessment should verify: When encountering an unvalidated critical limit during an audit, the inspector must issue a non-conformity and require a formal validation study."
+          }
+        ],
+        "scenarioGroup": "Interaction",
+        "interactionGoal": "Test the learner's ability to apply auditing principles and regulatory authority when validation evidence is missing.",
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "haccp_validation_checklist",
+        "moduleId": "topic_advanced_haccp_validation",
+        "topicId": "topic_advanced_haccp_validation",
+        "slideSequence": 8,
+        "slideType": "learning",
+        "templateId": "T2",
+        "suggestedTemplateId": "T2",
+        "title": "Inspector Checklist for HACCP Validation",
+        "slideTitle": "Inspector Checklist for HACCP Validation",
+        "learningPoint": "A robust validation audit focuses on checking the scientific source, the alignment with operational reality, and the re-validation triggers.",
+        "learningImportance": "high",
+        "contentIntent": "Provide a structured checklist for inspectors to use when auditing the validation portion of a HACCP plan, covering source credibility, process alignment, and change management.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_haccp_adv"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "checklist_icon",
+            "keywords": [
+              "checklist",
+              "audit",
+              "compliance"
+            ],
+            "category": "compliance",
+            "style": "outline"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Validation Auditing",
+            "importance": "high",
+            "coverageReason": "Ensures inspectors can systematically verify all components of a validation file."
+          }
+        ],
+        "scenarioGroup": "Reinforcement",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "iso22000_intro",
+        "moduleId": "topic_iso22000_fsms_integration",
+        "topicId": "topic_iso22000_fsms_integration",
+        "slideSequence": 1,
+        "slideType": "learning",
+        "templateId": "T1",
+        "suggestedTemplateId": "T1",
+        "title": "ISO 22000 2018 FSMS Framework in Hospitality",
+        "slideTitle": "ISO 22000 2018 FSMS Framework in Hospitality",
+        "learningPoint": "Understanding the high-level structure of ISO 22000:2018 and how it establishes a systemic food safety culture in hospitality operations.",
+        "learningImportance": "high",
+        "contentIntent": "Explain the Annex SL structure, context of the organization, and leadership commitment requirements specific to hospitality groups.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_iso22000"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [
+          {
+            "binding": "PH_MEDIA",
+            "required": true,
+            "keywords": [
+              "ISO 22000",
+              "PDCA cycle",
+              "food safety management"
+            ],
+            "description": "A professional diagram showing the Plan-Do-Check-Act cycle integrated with ISO 22000 clauses",
+            "style": "vector diagram",
+            "orientation": "landscape"
+          }
+        ],
+        "iconIntent": [],
+        "assessmentCoverage": [
+          {
+            "topic": "ISO 22000 FSMS Requirements",
+            "importance": "high",
+            "coverageReason": "Inspectors must understand the structural framework of ISO 22000 to audit organizational context."
+          }
+        ],
+        "scenarioGroup": "Explanation",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "iso_vs_haccp",
+        "moduleId": "topic_iso22000_fsms_integration",
+        "topicId": "topic_iso22000_fsms_integration",
+        "slideSequence": 2,
+        "slideType": "learning",
+        "templateId": "T3",
+        "suggestedTemplateId": "T3",
+        "title": "Comparing ISO 22000 FSMS and Codex HACCP",
+        "slideTitle": "Comparing ISO 22000 FSMS and Codex HACCP",
+        "learningPoint": "Distinguishing between a standalone HACCP plan and a fully integrated ISO 22000 Food Safety Management System.",
+        "learningImportance": "high",
+        "contentIntent": "Compare the scope, management commitment, communication channels, and continuous improvement cycles of ISO 22000 against traditional Codex HACCP.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_iso22000"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [
+          {
+            "binding": "PH_LEFT_MEDIA",
+            "required": false,
+            "keywords": [
+              "ISO 22000",
+              "FSMS",
+              "management system"
+            ],
+            "description": "Visual representation of ISO 22000 management system elements",
+            "style": "diagram",
+            "orientation": "square"
+          },
+          {
+            "binding": "PH_RIGHT_MEDIA",
+            "required": false,
+            "keywords": [
+              "HACCP",
+              "hazard analysis",
+              "critical control point"
+            ],
+            "description": "Visual representation of traditional Codex HACCP steps",
+            "style": "diagram",
+            "orientation": "square"
+          }
+        ],
+        "iconIntent": [],
+        "assessmentCoverage": [
+          {
+            "topic": "ISO 22000 FSMS Requirements",
+            "importance": "high",
+            "coverageReason": "Inspectors must differentiate between basic HACCP and systemic ISO 22000 requirements."
+          }
+        ],
+        "scenarioGroup": "Explanation",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "prp_oprp_ccp_triad",
+        "moduleId": "topic_iso22000_fsms_integration",
+        "topicId": "topic_iso22000_fsms_integration",
+        "slideSequence": 3,
+        "slideType": "learning",
+        "templateId": "T2",
+        "suggestedTemplateId": "T2",
+        "title": "The Triad of Control PRPs OPRPs and CCPs",
+        "slideTitle": "The Triad of Control PRPs OPRPs and CCPs",
+        "learningPoint": "Defining and distinguishing between Prerequisite Programs (PRPs), Operational Prerequisite Programs (OPRPs), and Critical Control Points (CCPs).",
+        "learningImportance": "critical",
+        "contentIntent": "Provide clear, advanced criteria for classifying control measures into PRPs, OPRPs, and CCPs, focusing on hazard assessment and level of control.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_iso22000"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [],
+        "assessmentCoverage": [
+          {
+            "topic": "ISO 22000 FSMS Requirements",
+            "importance": "critical",
+            "coverageReason": "Crucial for inspectors to verify if hospitality operations have correctly classified their control measures."
+          }
+        ],
+        "scenarioGroup": "Information",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "control_measure_classification_quiz",
+        "moduleId": "topic_iso22000_fsms_integration",
+        "topicId": "topic_iso22000_fsms_integration",
+        "slideSequence": 4,
+        "slideType": "interaction",
+        "templateId": "IT2",
+        "suggestedTemplateId": "IT2",
+        "title": "Interactive Challenge Classifying Control Measures",
+        "slideTitle": "Interactive Challenge Classifying Control Measures",
+        "learningPoint": "Applying ISO 22000 classification logic to real-world hospitality scenarios.",
+        "learningImportance": "critical",
+        "contentIntent": "Present a matching exercise where learners must map specific hospitality control measures (e.g., buffet temperature monitoring, guest room sanitization, raw meat segregation) to PRPs, OPRPs, or CCPs.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_iso22000"
+        ],
+        "interactionRequired": true,
+        "imageIntent": [],
+        "iconIntent": [],
+        "assessmentCoverage": [
+          {
+            "topic": "ISO 22000 FSMS Requirements",
+            "importance": "critical",
+            "coverageReason": "Directly tests the core competency of distinguishing PRPs, OPRPs, and CCPs."
+          }
+        ],
+        "scenarioGroup": "Interaction",
+        "interactionGoal": "Verify the learner's ability to accurately classify control measures under ISO 22000:2018 criteria.",
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "iso_audit_process",
+        "moduleId": "topic_iso22000_fsms_integration",
+        "topicId": "topic_iso22000_fsms_integration",
+        "slideSequence": 5,
+        "slideType": "learning",
+        "templateId": "T4",
+        "suggestedTemplateId": "T4",
+        "title": "The ISO 22000 Auditing Process for Inspectors",
+        "slideTitle": "The ISO 22000 Auditing Process for Inspectors",
+        "learningPoint": "Executing a systematic, risk-based FSMS audit from preparation to reporting.",
+        "learningImportance": "critical",
+        "contentIntent": "Outline the 5-step auditing workflow for food safety inspectors evaluating hospitality establishments.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_inspection_audit"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [],
+        "assessmentCoverage": [
+          {
+            "topic": "Advanced Auditing Techniques",
+            "importance": "critical",
+            "coverageReason": "Inspectors must master the sequential steps of conducting a professional FSMS audit."
+          }
+        ],
+        "scenarioGroup": "Process",
+        "interactionGoal": null,
+        "processStepHints": [
+          "Audit preparation and document review",
+          "Opening meeting and scope definition",
+          "On-site evidence gathering and interviews",
+          "Evaluating findings and determining non-conformities",
+          "Closing meeting and audit reporting"
+        ],
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "decision_tree_visualization",
+        "moduleId": "topic_iso22000_fsms_integration",
+        "topicId": "topic_iso22000_fsms_integration",
+        "slideSequence": 6,
+        "slideType": "learning",
+        "templateId": "T5",
+        "suggestedTemplateId": "T5",
+        "title": "Visualizing the OPRP and CCP Decision Logic",
+        "slideTitle": "Visualizing the OPRP and CCP Decision Logic",
+        "learningPoint": "Utilizing logical decision trees to objectively determine whether a hazard requires an OPRP or a CCP.",
+        "learningImportance": "high",
+        "contentIntent": "Guide inspectors on how to visually trace the ISO 22000 decision-making logic during an audit to challenge or validate an operator's hazard analysis.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_iso22000"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [
+          {
+            "binding": "PH_MEDIA",
+            "required": true,
+            "keywords": [
+              "decision tree",
+              "OPRP",
+              "CCP",
+              "hazard analysis"
+            ],
+            "description": "A clear, logical flowchart of the ISO 22000 hazard assessment decision tree",
+            "style": "flowchart",
+            "orientation": "landscape"
+          }
+        ],
+        "iconIntent": [],
+        "assessmentCoverage": [
+          {
+            "topic": "ISO 22000 FSMS Requirements",
+            "importance": "high",
+            "coverageReason": "Ensures inspectors can audit the logical flow of hazard analysis."
+          }
+        ],
+        "scenarioGroup": "Visual",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "luxury_hotel_audit_case",
+        "moduleId": "topic_iso22000_fsms_integration",
+        "topicId": "topic_iso22000_fsms_integration",
+        "slideSequence": 7,
+        "slideType": "learning",
+        "templateId": "T6",
+        "suggestedTemplateId": "T6",
+        "title": "Case Study Auditing a Luxury Hotel Kitchen",
+        "slideTitle": "Case Study Auditing a Luxury Hotel Kitchen",
+        "learningPoint": "Analyzing systemic FSMS failures versus isolated operational non-conformities in a high-volume hospitality environment.",
+        "learningImportance": "high",
+        "contentIntent": "Present a scenario of a luxury hotel in Doha experiencing recurring cold-chain failures, demonstrating how an inspector traces this back to systemic ISO 22000 leadership and resource allocation failures.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_inspection_audit",
+          "cov_iso22000"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [],
+        "assessmentCoverage": [
+          {
+            "topic": "Advanced Auditing Techniques",
+            "importance": "high",
+            "coverageReason": "Evaluates the inspector's ability to link physical evidence to systemic management system failures."
+          }
+        ],
+        "scenarioGroup": "Application",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "audit_evidence_evaluation_quiz",
+        "moduleId": "topic_iso22000_fsms_integration",
+        "topicId": "topic_iso22000_fsms_integration",
+        "slideSequence": 8,
+        "slideType": "interaction",
+        "templateId": "IT1",
+        "suggestedTemplateId": "IT1",
+        "title": "Interactive Challenge Evaluating Audit Evidence",
+        "slideTitle": "Interactive Challenge Evaluating Audit Evidence",
+        "learningPoint": "Classifying audit findings into Major Non-Conformities, Minor Non-Conformities, or Opportunities for Improvement (OFI).",
+        "learningImportance": "critical",
+        "contentIntent": "Present multiple-choice scenarios of audit findings (e.g., missing calibration records for a CCP vs. complete absence of OPRP monitoring) and require the learner to classify the severity.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_inspection_audit"
+        ],
+        "interactionRequired": true,
+        "imageIntent": [],
+        "iconIntent": [],
+        "assessmentCoverage": [
+          {
+            "topic": "Advanced Auditing Techniques",
+            "importance": "critical",
+            "coverageReason": "Critical competency for inspectors to ensure consistent and fair enforcement of standards."
+          }
+        ],
+        "scenarioGroup": "Interaction",
+        "interactionGoal": "Assess the learner's ability to objectively grade non-conformities based on risk and systemic impact.",
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "rca_capa_evaluation",
+        "moduleId": "topic_iso22000_fsms_integration",
+        "topicId": "topic_iso22000_fsms_integration",
+        "slideSequence": 9,
+        "slideType": "learning",
+        "templateId": "T2",
+        "suggestedTemplateId": "T2",
+        "title": "Evaluating Root Cause Analysis and CAPA",
+        "slideTitle": "Evaluating Root Cause Analysis and CAPA",
+        "learningPoint": "Reviewing and validating an operator's Corrective and Preventive Action (CAPA) plan to ensure long-term resolution of non-conformities.",
+        "learningImportance": "high",
+        "contentIntent": "Explain how inspectors evaluate root cause analysis methodologies (like 5 Whys or Fishbone) and verify that proposed CAPAs prevent recurrence rather than just treating symptoms.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_inspection_audit"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [],
+        "assessmentCoverage": [
+          {
+            "topic": "Advanced Auditing Techniques",
+            "importance": "high",
+            "coverageReason": "Inspectors must be able to close out audits by critically reviewing CAPA effectiveness."
+          }
+        ],
+        "scenarioGroup": "Explanation",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "situational_judgment_disputed_finding",
+        "moduleId": "topic_iso22000_fsms_integration",
+        "topicId": "topic_iso22000_fsms_integration",
+        "slideSequence": 10,
+        "slideType": "interaction",
+        "templateId": "IT4",
+        "suggestedTemplateId": "IT4",
+        "title": "Interactive Scenario Handling Disputed Audit Findings",
+        "slideTitle": "Interactive Scenario Handling Disputed Audit Findings",
+        "learningPoint": "Navigating professional conflicts and maintaining auditing integrity when an operator disputes a non-conformity.",
+        "learningImportance": "high",
+        "contentIntent": "Present a branching scenario where a hospitality manager in Qatar disputes an OPRP non-conformity, requiring the inspector to choose the most professional, evidence-based, and regulatory-compliant response.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_inspection_audit"
+        ],
+        "interactionRequired": true,
+        "imageIntent": [],
+        "iconIntent": [],
+        "assessmentCoverage": [
+          {
+            "topic": "Advanced Auditing Techniques",
+            "importance": "high",
+            "coverageReason": "Prepares inspectors for real-world operational challenges and disputes."
+          }
+        ],
+        "scenarioGroup": "Interaction",
+        "interactionGoal": "Develop and test soft skills, professional diplomacy, and adherence to objective evidence during audit disputes.",
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "ISO 22000:2018 FSMS in Hospitality",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "qatar_regs_dual_landscape",
+        "moduleId": "topic_qatar_international_regs",
+        "topicId": "topic_qatar_international_regs",
+        "slideSequence": 1,
+        "slideType": "learning",
+        "templateId": "T1",
+        "suggestedTemplateId": "T1",
+        "title": "The Dual Regulatory Landscape in Qatar Hospitality",
+        "slideTitle": "The Dual Regulatory Landscape in Qatar Hospitality",
+        "learningPoint": "Food safety inspectors must navigate both Qatar local municipality laws and international standards to ensure comprehensive compliance.",
+        "learningImportance": "high",
+        "contentIntent": "Explain the co-existence of local Qatar Ministry of Public Health regulations and international frameworks like ISO 22000, highlighting how inspectors must reconcile differences in operational audits.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_qatar_regs"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [
+          {
+            "binding": "PH_MEDIA",
+            "required": true,
+            "keywords": [
+              "regulatory compliance",
+              "qatar municipality",
+              "iso 22000",
+              "food safety audit"
+            ],
+            "description": "A conceptual graphic showing a balance scale weighing Qatar local municipality regulations against international ISO standards.",
+            "style": "professional infographic",
+            "orientation": "landscape"
+          }
+        ],
+        "iconIntent": [
+          {
+            "binding": "icon_compliance",
+            "keywords": [
+              "scale",
+              "law",
+              "compliance"
+            ],
+            "category": "compliance",
+            "style": "outline"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Dual Regulatory Compliance",
+            "importance": "high",
+            "coverageReason": "Inspectors must understand how to balance local Qatar laws with international standards during audits."
+          }
+        ],
+        "scenarioGroup": "Explanation",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Navigating Qatar and International Regulations",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "qatar_vs_codex_comparison",
+        "moduleId": "topic_qatar_international_regs",
+        "topicId": "topic_qatar_international_regs",
+        "slideSequence": 2,
+        "slideType": "learning",
+        "templateId": "T3",
+        "suggestedTemplateId": "T3",
+        "title": "Comparing Qatar Municipality Rules and Codex Standards",
+        "slideTitle": "Comparing Qatar Municipality Rules and Codex Standards",
+        "learningPoint": "While Codex provides the global scientific baseline, Qatar local municipality regulations often impose stricter prescriptive requirements on temperature control and shelf-life.",
+        "learningImportance": "high",
+        "contentIntent": "Contrast the risk-based, flexible nature of Codex Alimentarius with the specific, prescriptive local mandates of Qatar municipalities regarding hospitality operations.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_qatar_regs"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [
+          {
+            "binding": "PH_LEFT_MEDIA",
+            "required": false,
+            "keywords": [
+              "qatar municipality",
+              "local enforcement"
+            ],
+            "description": "Visual representation of Qatar local municipality inspection focus.",
+            "style": "clean vector",
+            "orientation": "square"
+          },
+          {
+            "binding": "PH_RIGHT_MEDIA",
+            "required": false,
+            "keywords": [
+              "codex alimentarius",
+              "global standards"
+            ],
+            "description": "Visual representation of Codex Alimentarius global standards.",
+            "style": "clean vector",
+            "orientation": "square"
+          }
+        ],
+        "iconIntent": [
+          {
+            "binding": "icon_comparison",
+            "keywords": [
+              "compare",
+              "contrast",
+              "difference"
+            ],
+            "category": "conceptual",
+            "style": "line"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Qatar vs Codex Standards",
+            "importance": "high",
+            "coverageReason": "Inspectors must identify where local Qatar regulations supersede international guidelines."
+          }
+        ],
+        "scenarioGroup": "Information",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Navigating Qatar and International Regulations",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "dual_compliance_audit_process",
+        "moduleId": "topic_qatar_international_regs",
+        "topicId": "topic_qatar_international_regs",
+        "slideSequence": 3,
+        "slideType": "learning",
+        "templateId": "T4",
+        "suggestedTemplateId": "T4",
+        "title": "Executing a Dual-Compliance Audit Workflow",
+        "slideTitle": "Executing a Dual-Compliance Audit Workflow",
+        "learningPoint": "A systematic 5-step audit workflow ensures both local Qatar legal mandates and ISO 22000 system requirements are verified concurrently.",
+        "learningImportance": "high",
+        "contentIntent": "Outline the step-by-step process for an inspector to plan, execute, and document an audit that satisfies both local Baladiya and international ISO 22000 standards.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_qatar_regs"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "icon_process",
+            "keywords": [
+              "workflow",
+              "steps",
+              "audit"
+            ],
+            "category": "process",
+            "style": "outline"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Dual-Compliance Audit Workflow",
+            "importance": "high",
+            "coverageReason": "Ensures inspectors can systematically execute audits covering both regulatory layers."
+          }
+        ],
+        "scenarioGroup": "Process",
+        "interactionGoal": null,
+        "processStepHints": [
+          "Pre-audit scope definition aligning local laws and ISO clauses",
+          "On-site physical inspection against Qatar municipality codes",
+          "Systemic verification of ISO 22000 FSMS documentation",
+          "Triangulating objective evidence to identify compliance gaps",
+          "Reporting non-conformities categorized by local and international severity"
+        ],
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Navigating Qatar and International Regulations",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "qatar_moph_compliance_pillars",
+        "moduleId": "topic_qatar_international_regs",
+        "topicId": "topic_qatar_international_regs",
+        "slideSequence": 4,
+        "slideType": "learning",
+        "templateId": "T2",
+        "suggestedTemplateId": "T2",
+        "title": "Key Compliance Pillars of Qatar MoPH Regulations",
+        "slideTitle": "Key Compliance Pillars of Qatar MoPH Regulations",
+        "learningPoint": "Qatar Ministry of Public Health enforces strict controls on imported foods, traceability, and rapid alert notifications that inspectors must verify.",
+        "learningImportance": "high",
+        "contentIntent": "Detail the core regulatory pillars of the Qatar MoPH, focusing on import clearance, local traceability requirements, and mandatory reporting of foodborne incidents in hospitality.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_qatar_regs"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "icon_pillars",
+            "keywords": [
+              "pillars",
+              "structure",
+              "regulations"
+            ],
+            "category": "compliance",
+            "style": "filled"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Qatar MoPH Compliance Pillars",
+            "importance": "high",
+            "coverageReason": "Inspectors must know the specific legal pillars enforced by the Qatar Ministry of Public Health."
+          }
+        ],
+        "scenarioGroup": "Information",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Navigating Qatar and International Regulations",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "interaction_regulatory_conflict",
+        "moduleId": "topic_qatar_international_regs",
+        "topicId": "topic_qatar_international_regs",
+        "slideSequence": 5,
+        "slideType": "interaction",
+        "templateId": "IT1",
+        "suggestedTemplateId": "IT1",
+        "title": "Interactive Challenge: Resolving Regulatory Conflicts",
+        "slideTitle": "Interactive Challenge: Resolving Regulatory Conflicts",
+        "learningPoint": "When local Qatar regulations and international standards differ, local law always takes precedence for legal compliance, while ISO standards maintain system integrity.",
+        "learningImportance": "critical",
+        "contentIntent": "Present a scenario where a luxury hotel's ISO 22000 validated hazard control limits conflict with a strict, prescriptive Qatar municipality temperature limit, requiring the inspector to choose the correct enforcement action.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_qatar_regs"
+        ],
+        "interactionRequired": true,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "icon_decision",
+            "keywords": [
+              "decision",
+              "conflict",
+              "choice"
+            ],
+            "category": "action",
+            "style": "duotone"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Regulatory Conflict Resolution",
+            "importance": "critical",
+            "coverageReason": "Critical decision-making capability for inspectors operating in Qatar."
+          }
+        ],
+        "scenarioGroup": "Interaction",
+        "interactionGoal": "Assess the inspector's ability to prioritize local legal mandates over international guidelines when a conflict arises.",
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Navigating Qatar and International Regulations",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "case_study_doha_hotel_audit",
+        "moduleId": "topic_qatar_international_regs",
+        "topicId": "topic_qatar_international_regs",
+        "slideSequence": 6,
+        "slideType": "learning",
+        "templateId": "T6",
+        "suggestedTemplateId": "T6",
+        "title": "Case Study: Auditing a Doha Luxury Hotel Kitchen",
+        "slideTitle": "Case Study: Auditing a Doha Luxury Hotel Kitchen",
+        "learningPoint": "Successful dual-compliance auditing requires analyzing actual operational evidence to bridge the gap between local municipality rules and corporate ISO 22000 systems.",
+        "learningImportance": "high",
+        "contentIntent": "Analyze a real-world scenario of a high-end hotel kitchen in Doha facing a dual audit, highlighting how the inspector identified a critical non-conformity in cold-chain storage and resolved it using CAPA.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_qatar_regs"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "icon_case_study",
+            "keywords": [
+              "case study",
+              "hotel",
+              "kitchen"
+            ],
+            "category": "industry",
+            "style": "solid"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Dual-Compliance Case Analysis",
+            "importance": "high",
+            "coverageReason": "Evaluates practical application of auditing skills in a realistic Qatar hospitality setting."
+          }
+        ],
+        "scenarioGroup": "Application",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Navigating Qatar and International Regulations",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "risk_based_vs_checklist",
+        "moduleId": "topic_risk_based_inspection",
+        "topicId": "topic_risk_based_inspection",
+        "slideSequence": 1,
+        "slideType": "learning",
+        "templateId": "T3",
+        "suggestedTemplateId": "T3",
+        "title": "Transitioning to Risk-Based Auditing",
+        "slideTitle": "Transitioning to Risk-Based Auditing",
+        "learningPoint": "Risk-based auditing focuses on systemic control effectiveness and high-risk processes rather than static compliance checklists.",
+        "learningImportance": "critical",
+        "contentIntent": "Compare traditional checklist-based inspections with advanced risk-based auditing methodologies, highlighting the shift from compliance tracking to system resilience evaluation.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_inspection_audit"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [
+          {
+            "binding": "PH_LEFT_MEDIA",
+            "required": false,
+            "keywords": [
+              "checklist",
+              "compliance",
+              "clipboard"
+            ],
+            "description": "A traditional compliance checklist with simple pass/fail tick boxes.",
+            "style": "graphic",
+            "orientation": "portrait"
+          },
+          {
+            "binding": "PH_RIGHT_MEDIA",
+            "required": false,
+            "keywords": [
+              "risk matrix",
+              "systemic audit",
+              "flowchart"
+            ],
+            "description": "A dynamic risk assessment matrix showing severity and likelihood of food safety hazards.",
+            "style": "graphic",
+            "orientation": "portrait"
+          }
+        ],
+        "iconIntent": [
+          {
+            "binding": "icon_comparison",
+            "keywords": [
+              "compare",
+              "balance",
+              "scale"
+            ],
+            "category": "conceptual",
+            "style": "outline"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Risk-Based Auditing Principles",
+            "importance": "critical",
+            "coverageReason": "Inspectors must distinguish between compliance checklists and systemic risk-based audits."
+          }
+        ],
+        "scenarioGroup": "Explanation",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "hospitality_specific_hazards",
+        "moduleId": "topic_risk_based_inspection",
+        "topicId": "topic_risk_based_inspection",
+        "slideSequence": 2,
+        "slideType": "learning",
+        "templateId": "T2",
+        "suggestedTemplateId": "T2",
+        "title": "Hospitality-Specific Food Safety Hazards",
+        "slideTitle": "Hospitality-Specific Food Safety Hazards",
+        "learningPoint": "High-volume hospitality environments present unique hazards, including complex supply chains, cross-contamination in multi-use kitchens, and rapid temperature fluctuations during banquet service.",
+        "learningImportance": "high",
+        "contentIntent": "Detail the specific biological, chemical, and physical hazards inherent to large-scale catering and hospitality operations, emphasizing systemic vulnerabilities.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_hospitality_hazards"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "icon_hazard",
+            "keywords": [
+              "danger",
+              "warning",
+              "hazard"
+            ],
+            "category": "safety",
+            "style": "filled"
+          },
+          {
+            "binding": "icon_kitchen",
+            "keywords": [
+              "kitchen",
+              "catering",
+              "chef"
+            ],
+            "category": "industry",
+            "style": "outline"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Hospitality Hazards",
+            "importance": "high",
+            "coverageReason": "Inspectors must identify high-risk operational areas unique to hospitality and banqueting."
+          }
+        ],
+        "scenarioGroup": "Information",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "risk_based_planning",
+        "moduleId": "topic_risk_based_inspection",
+        "topicId": "topic_risk_based_inspection",
+        "slideSequence": 3,
+        "slideType": "learning",
+        "templateId": "T1",
+        "suggestedTemplateId": "T1",
+        "title": "Planning the Risk-Based Audit",
+        "slideTitle": "Planning the Risk-Based Audit",
+        "learningPoint": "Effective audit planning requires analyzing historical performance data, regulatory compliance history, and the complexity of the specific hospitality operation.",
+        "learningImportance": "high",
+        "contentIntent": "Explain how to prepare for a risk-based audit by establishing the audit scope, identifying high-risk focus areas, and reviewing past non-conformities.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_inspection_audit"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [
+          {
+            "binding": "PH_MEDIA",
+            "required": true,
+            "keywords": [
+              "audit plan",
+              "risk assessment",
+              "document review"
+            ],
+            "description": "An inspector reviewing operational flowcharts and risk data on a tablet.",
+            "style": "professional",
+            "orientation": "landscape"
+          }
+        ],
+        "iconIntent": [
+          {
+            "binding": "icon_plan",
+            "keywords": [
+              "plan",
+              "calendar",
+              "strategy"
+            ],
+            "category": "process",
+            "style": "line"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Audit Planning",
+            "importance": "high",
+            "coverageReason": "Ensures inspectors can systematically prepare for audits based on facility risk profiles."
+          }
+        ],
+        "scenarioGroup": "Process",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "onsite_auditing_process",
+        "moduleId": "topic_risk_based_inspection",
+        "topicId": "topic_risk_based_inspection",
+        "slideSequence": 4,
+        "slideType": "learning",
+        "templateId": "T4",
+        "suggestedTemplateId": "T4",
+        "title": "On-Site Auditing and Evidence Gathering",
+        "slideTitle": "On-Site Auditing and Evidence Gathering",
+        "learningPoint": "On-site auditing relies on gathering objective evidence through direct observation, staff interviews, and record verification to validate system implementation.",
+        "learningImportance": "critical",
+        "contentIntent": "Outline the sequential steps for conducting on-site audits, focusing on triangulation of evidence (observation, interview, records).",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_inspection_audit"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "icon_audit_steps",
+            "keywords": [
+              "steps",
+              "process",
+              "sequence"
+            ],
+            "category": "process",
+            "style": "outline"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Evidence Gathering",
+            "importance": "critical",
+            "coverageReason": "Inspectors must master the triangulation of evidence to support audit findings."
+          }
+        ],
+        "scenarioGroup": "Process",
+        "interactionGoal": null,
+        "processStepHints": [
+          "Opening meeting and scope confirmation",
+          "Physical walkthrough and direct observation of high-risk steps",
+          "Staff interviews to verify food safety culture and knowledge",
+          "Record review and verification of monitoring logs",
+          "Triangulation of findings to identify systemic gaps"
+        ],
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "advanced_sampling_protocols",
+        "moduleId": "topic_risk_based_inspection",
+        "topicId": "topic_risk_based_inspection",
+        "slideSequence": 5,
+        "slideType": "learning",
+        "templateId": "T5",
+        "suggestedTemplateId": "T5",
+        "title": "Advanced Sampling Protocols",
+        "slideTitle": "Advanced Sampling Protocols",
+        "learningPoint": "Statistical and risk-based sampling protocols ensure that physical testing targets high-risk surfaces, raw materials, and ready-to-eat products effectively.",
+        "learningImportance": "high",
+        "contentIntent": "Explain how to design and execute a risk-based sampling plan during an inspection, focusing on environmental monitoring and microbiological verification.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_inspection_audit",
+          "cov_hospitality_hazards"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [
+          {
+            "binding": "PH_MEDIA",
+            "required": true,
+            "keywords": [
+              "swabbing",
+              "microbiological sampling",
+              "food safety lab"
+            ],
+            "description": "An inspector taking an environmental swab sample in a commercial kitchen.",
+            "style": "technical",
+            "orientation": "landscape"
+          }
+        ],
+        "iconIntent": [
+          {
+            "binding": "icon_sampling",
+            "keywords": [
+              "test tube",
+              "sample",
+              "laboratory"
+            ],
+            "category": "object",
+            "style": "duotone"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Sampling Protocols",
+            "importance": "medium",
+            "coverageReason": "Inspectors must know where and when to apply microbiological and environmental sampling."
+          }
+        ],
+        "scenarioGroup": "Visual",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "systemic_vs_isolated_failures",
+        "moduleId": "topic_risk_based_inspection",
+        "topicId": "topic_risk_based_inspection",
+        "slideSequence": 6,
+        "slideType": "learning",
+        "templateId": "T6",
+        "suggestedTemplateId": "T6",
+        "title": "Case Study: Systemic vs. Isolated Failures",
+        "slideTitle": "Case Study: Systemic vs. Isolated Failures",
+        "learningPoint": "Distinguishing between an isolated human error and a systemic failure of the FSMS is critical for issuing accurate non-conformities and driving corrective action.",
+        "learningImportance": "critical",
+        "contentIntent": "Analyze a real-world hospitality scenario where multiple minor temperature deviations point to a systemic failure in the cooling process rather than isolated staff negligence.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_inspection_audit",
+          "cov_hospitality_hazards"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "icon_case_study",
+            "keywords": [
+              "case study",
+              "analysis",
+              "research"
+            ],
+            "category": "conceptual",
+            "style": "solid"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Systemic Failure Identification",
+            "importance": "critical",
+            "coverageReason": "Inspectors must differentiate between isolated incidents and systemic FSMS breakdowns."
+          }
+        ],
+        "scenarioGroup": "Application",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "it_classify_findings",
+        "moduleId": "topic_risk_based_inspection",
+        "topicId": "topic_risk_based_inspection",
+        "slideSequence": 7,
+        "slideType": "interaction",
+        "templateId": "IT1",
+        "suggestedTemplateId": "IT1",
+        "title": "Interactive Check: Classifying Audit Findings",
+        "slideTitle": "Interactive Check: Classifying Audit Findings",
+        "learningPoint": "Accurate classification of audit findings into critical, major, or minor non-conformities ensures appropriate regulatory escalation.",
+        "learningImportance": "high",
+        "contentIntent": "Present a scenario involving a cross-contamination risk in a banquet kitchen and require the learner to classify the finding correctly.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_inspection_audit",
+          "cov_hospitality_hazards"
+        ],
+        "interactionRequired": true,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "icon_quiz",
+            "keywords": [
+              "question",
+              "quiz",
+              "check"
+            ],
+            "category": "action",
+            "style": "outline"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Non-Conformity Classification",
+            "importance": "high",
+            "coverageReason": "Validates the inspector's ability to categorize findings based on risk severity."
+          }
+        ],
+        "scenarioGroup": "Interaction",
+        "interactionGoal": "Test the learner's ability to classify a complex hospitality food safety finding into the correct non-conformity category.",
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "it_prioritize_risks",
+        "moduleId": "topic_risk_based_inspection",
+        "topicId": "topic_risk_based_inspection",
+        "slideSequence": 8,
+        "slideType": "interaction",
+        "templateId": "IT3",
+        "suggestedTemplateId": "IT3",
+        "title": "Interactive Check: Prioritizing Inspection Focus",
+        "slideTitle": "Interactive Check: Prioritizing Inspection Focus",
+        "learningPoint": "Inspectors must prioritize their limited on-site time by targeting the highest-risk operational steps first.",
+        "learningImportance": "high",
+        "contentIntent": "Challenge the learner to sequence a list of hospitality kitchen operations (e.g., sous-vide prep, dry storage, buffet holding) from highest to lowest food safety risk.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_inspection_audit",
+          "cov_hospitality_hazards"
+        ],
+        "interactionRequired": true,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "icon_sort",
+            "keywords": [
+              "sort",
+              "order",
+              "priority"
+            ],
+            "category": "action",
+            "style": "outline"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Risk Prioritization",
+            "importance": "high",
+            "coverageReason": "Validates the inspector's ability to prioritize high-risk processes during an on-site audit."
+          }
+        ],
+        "scenarioGroup": "Interaction",
+        "interactionGoal": "Evaluate the learner's risk prioritization logic when auditing a multi-functional hospitality kitchen.",
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "capa_evaluation",
+        "moduleId": "topic_risk_based_inspection",
+        "topicId": "topic_risk_based_inspection",
+        "slideSequence": 9,
+        "slideType": "learning",
+        "templateId": "T2",
+        "suggestedTemplateId": "T2",
+        "title": "Evaluating CAPA and Root Cause Analysis",
+        "slideTitle": "Evaluating CAPA and Root Cause Analysis",
+        "learningPoint": "A robust Corrective and Preventive Action (CAPA) plan must address the root cause of a non-conformity, not just the immediate symptom, to prevent recurrence.",
+        "learningImportance": "critical",
+        "contentIntent": "Detail the inspector's role in evaluating the adequacy of an operator's root cause analysis and CAPA plan, focusing on verification of effectiveness.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_inspection_audit"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "icon_capa",
+            "keywords": [
+              "corrective action",
+              "root cause",
+              "compliance"
+            ],
+            "category": "compliance",
+            "style": "filled"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "CAPA Evaluation",
+            "importance": "critical",
+            "coverageReason": "Inspectors must be able to critically assess and sign off on root cause analyses and corrective action plans."
+          }
+        ],
+        "scenarioGroup": "Explanation",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "slide_nc_definition",
+        "moduleId": "topic_nonconformity_capa",
+        "topicId": "topic_nonconformity_capa",
+        "slideSequence": 1,
+        "slideType": "learning",
+        "templateId": "T1",
+        "suggestedTemplateId": "T1",
+        "title": "Defining Non-Conformity in Advanced FSMS Audits",
+        "slideTitle": "Defining Non-Conformity in Advanced FSMS Audits",
+        "learningPoint": "A non-conformity is a non-fulfillment of a specified requirement, representing a systemic failure in the FSMS rather than an isolated operational mistake.",
+        "learningImportance": "high",
+        "contentIntent": "Explain the definition of non-conformity under ISO 22000 and advanced HACCP, emphasizing that inspectors must look for systemic breakdowns rather than simple hygiene slips.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_iso22000",
+          "cov_inspection_audit"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [
+          {
+            "binding": "PH_MEDIA",
+            "required": true,
+            "keywords": [
+              "audit",
+              "non-conformity",
+              "food safety inspector",
+              "document review"
+            ],
+            "description": "An inspector reviewing a digital tablet in a professional kitchen environment, highlighting a compliance checklist.",
+            "style": "professional photography",
+            "orientation": "landscape"
+          }
+        ],
+        "iconIntent": [
+          {
+            "binding": "icon_nc",
+            "keywords": [
+              "warning",
+              "compliance",
+              "alert"
+            ],
+            "category": "compliance",
+            "style": "outline"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Non-Conformity Definition",
+            "importance": "high",
+            "coverageReason": "Inspectors must distinguish between isolated incidents and systemic non-conformities."
+          }
+        ],
+        "scenarioGroup": "Explanation",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "slide_nc_reporting",
+        "moduleId": "topic_nonconformity_capa",
+        "topicId": "topic_nonconformity_capa",
+        "slideSequence": 2,
+        "slideType": "learning",
+        "templateId": "T2",
+        "suggestedTemplateId": "T2",
+        "title": "Anatomy of a Professional Non-Conformity Report",
+        "slideTitle": "Anatomy of a Professional Non-Conformity Report",
+        "learningPoint": "A legally and technically defensible NC report must clearly state the requirement violated, the objective evidence observed, and the specific location or process involved.",
+        "learningImportance": "high",
+        "contentIntent": "Detail the three core components of a robust NC report: the requirement (ISO 22000/Qatar regulation), the objective evidence, and the statement of non-conformity.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_inspection_audit"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "icon_report",
+            "keywords": [
+              "document",
+              "report",
+              "write"
+            ],
+            "category": "conceptual",
+            "style": "line"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "NC Report Writing",
+            "importance": "high",
+            "coverageReason": "Inspectors must write legally defensible and clear NC reports."
+          }
+        ],
+        "scenarioGroup": "Information",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "slide_rca_evaluation",
+        "moduleId": "topic_nonconformity_capa",
+        "topicId": "topic_nonconformity_capa",
+        "slideSequence": 3,
+        "slideType": "learning",
+        "templateId": "T3",
+        "suggestedTemplateId": "T3",
+        "title": "Superficial versus Systemic Root Cause Analysis",
+        "slideTitle": "Superficial versus Systemic Root Cause Analysis",
+        "learningPoint": "Inspectors must reject superficial root causes like human error and demand systemic analyses that address training, equipment, or management system failures.",
+        "learningImportance": "critical",
+        "contentIntent": "Compare superficial root causes (e.g., operator forgot) with systemic root causes (e.g., lack of automated alerts or inadequate training program) to guide inspectors in auditing RCA.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_haccp_adv",
+          "cov_iso22000"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [
+          {
+            "binding": "PH_LEFT_MEDIA",
+            "required": false,
+            "keywords": [
+              "human error",
+              "mistake",
+              "blame"
+            ],
+            "description": "A stressed kitchen worker pointing at a broken thermometer, representing a superficial blame-based approach.",
+            "style": "professional photography",
+            "orientation": "square"
+          },
+          {
+            "binding": "PH_RIGHT_MEDIA",
+            "required": false,
+            "keywords": [
+              "systemic",
+              "process flow",
+              "calibration"
+            ],
+            "description": "A structured flowchart showing automated calibration schedules and preventive maintenance logs, representing a systemic approach.",
+            "style": "professional photography",
+            "orientation": "square"
+          }
+        ],
+        "iconIntent": [
+          {
+            "binding": "icon_compare",
+            "keywords": [
+              "compare",
+              "versus",
+              "analysis"
+            ],
+            "category": "conceptual",
+            "style": "duotone"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "Root Cause Analysis Evaluation",
+            "importance": "critical",
+            "coverageReason": "Crucial for ensuring facilities do not just apply band-aid fixes to critical food safety failures."
+          }
+        ],
+        "scenarioGroup": "Explanation",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "slide_capa_process",
+        "moduleId": "topic_nonconformity_capa",
+        "topicId": "topic_nonconformity_capa",
+        "slideSequence": 4,
+        "slideType": "learning",
+        "templateId": "T4",
+        "suggestedTemplateId": "T4",
+        "title": "The Four-Step CAPA Evaluation Workflow",
+        "slideTitle": "The Four-Step CAPA Evaluation Workflow",
+        "learningPoint": "Evaluating a CAPA plan requires a structured approach: verify immediate correction, analyze the root cause, review the corrective action plan, and establish verification of effectiveness.",
+        "learningImportance": "high",
+        "contentIntent": "Outline the step-by-step process an inspector follows to evaluate a facility's CAPA submission.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_inspection_audit",
+          "cov_iso22000"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "icon_workflow",
+            "keywords": [
+              "process",
+              "steps",
+              "workflow"
+            ],
+            "category": "process",
+            "style": "solid"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "CAPA Evaluation Workflow",
+            "importance": "high",
+            "coverageReason": "Inspectors must systematically review CAPA plans to ensure long-term compliance."
+          }
+        ],
+        "scenarioGroup": "Process",
+        "interactionGoal": null,
+        "processStepHints": [
+          "Verify immediate correction",
+          "Evaluate root cause analysis validity",
+          "Assess proposed corrective and preventive actions",
+          "Review verification of effectiveness plan"
+        ],
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "slide_rca_scenario_it",
+        "moduleId": "topic_nonconformity_capa",
+        "topicId": "topic_nonconformity_capa",
+        "slideSequence": 5,
+        "slideType": "interaction",
+        "templateId": "IT4",
+        "suggestedTemplateId": "IT4",
+        "title": "Scenario: Evaluating a CCP Deviation Root Cause",
+        "slideTitle": "Scenario: Evaluating a CCP Deviation Root Cause",
+        "learningPoint": "Identify the true systemic root cause of a critical limit deviation rather than accepting a superficial explanation.",
+        "learningImportance": "critical",
+        "contentIntent": "Present a scenario where a cold storage unit at a Qatar hotel exceeded its critical limit. The facility blames 'staff negligence.' The inspector must select the correct systemic audit query to uncover the real root cause.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_haccp_adv",
+          "cov_inspection_audit"
+        ],
+        "interactionRequired": true,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "icon_scenario",
+            "keywords": [
+              "question",
+              "decision",
+              "scenario"
+            ],
+            "category": "action",
+            "style": "outline"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "RCA Scenario Evaluation",
+            "importance": "critical",
+            "coverageReason": "Ensures practical application of auditing skills in a simulated hospitality environment."
+          }
+        ],
+        "scenarioGroup": "Interaction",
+        "interactionGoal": "Test the inspector's ability to challenge superficial root causes and identify systemic FSMS failures.",
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "slide_capa_verification",
+        "moduleId": "topic_nonconformity_capa",
+        "topicId": "topic_nonconformity_capa",
+        "slideSequence": 6,
+        "slideType": "learning",
+        "templateId": "T6",
+        "suggestedTemplateId": "T6",
+        "title": "Case Study: Verifying CAPA Effectiveness in Hospitality",
+        "slideTitle": "Case Study: Verifying CAPA Effectiveness in Hospitality",
+        "learningPoint": "Verification of effectiveness must be based on objective evidence collected over time, such as subsequent log reviews, calibration records, and unannounced audits.",
+        "learningImportance": "high",
+        "contentIntent": "Analyze a case study of a major hotel in Doha that resolved a recurring cooling deviation, demonstrating how the inspector verified the CAPA's long-term effectiveness.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_iso22000",
+          "cov_inspection_audit"
+        ],
+        "interactionRequired": false,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "icon_case_study",
+            "keywords": [
+              "case study",
+              "success",
+              "verification"
+            ],
+            "category": "industry",
+            "style": "filled"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "CAPA Verification",
+            "importance": "high",
+            "coverageReason": "Inspectors must know how to gather objective evidence of long-term CAPA success."
+          }
+        ],
+        "scenarioGroup": "Application",
+        "interactionGoal": null,
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      },
+      {
+        "slideId": "slide_nc_classification_it",
+        "moduleId": "topic_nonconformity_capa",
+        "topicId": "topic_nonconformity_capa",
+        "slideSequence": 7,
+        "slideType": "interaction",
+        "templateId": "IT1",
+        "suggestedTemplateId": "IT1",
+        "title": "Interactive Check: Classifying Non-Conformities",
+        "slideTitle": "Interactive Check: Classifying Non-Conformities",
+        "learningPoint": "Accurately classify audit findings into minor, major, or critical categories based on risk to public health and FSMS integrity.",
+        "learningImportance": "high",
+        "contentIntent": "Present a series of audit findings (e.g., missing calibration records vs. bypassed CCP) and require the learner to classify them correctly.",
+        "content": {},
+        "mandatoryCoverage": [
+          "cov_inspection_audit",
+          "cov_iso22000"
+        ],
+        "interactionRequired": true,
+        "imageIntent": [],
+        "iconIntent": [
+          {
+            "binding": "icon_quiz",
+            "keywords": [
+              "quiz",
+              "check",
+              "classify"
+            ],
+            "category": "action",
+            "style": "outline"
+          }
+        ],
+        "assessmentCoverage": [
+          {
+            "topic": "NC Classification",
+            "importance": "high",
+            "coverageReason": "Ensures consistent and accurate risk-based reporting during inspections."
+          }
+        ],
+        "scenarioGroup": "Interaction",
+        "interactionGoal": "Assess the learner's ability to apply risk-based classification to real-world hospitality audit findings.",
+        "context": {
+          "moduleName": "Advanced Food Safety Management and Inspection",
+          "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+          "industry": "hospitality",
+          "jurisdiction": "qatar, international",
+          "targetAudience": "food inspectors",
+          "operationalArea": "operational staff",
+          "complexityLevel": "Advanced"
+        }
+      }
+    ],
+    "createdAt": "2026-06-16T06:59:49.960Z",
+    "updatedAt": "2026-06-16T11:07:35.268Z",
+    "aiProvider": "vertex-ai",
+    "aiModel": "gemini-3.5-flash"
+  }
+}

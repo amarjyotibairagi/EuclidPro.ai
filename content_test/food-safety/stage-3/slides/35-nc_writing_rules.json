@@ -1,0 +1,70 @@
+{
+  "slideId": "nc_writing_rules",
+  "moduleId": "topic_nonconformity_capa",
+  "topicId": "topic_nonconformity_capa",
+  "slideSequence": 2,
+  "slideType": "learning",
+  "templateId": "T2",
+  "suggestedTemplateId": "T2",
+  "title": "Anatomy of a Robust Non-Conformity Report",
+  "slideTitle": "Anatomy of a Robust Non-Conformity Report",
+  "learningPoint": "A legally and technically defensible non-conformity report must clearly state the requirement violated, the objective evidence observed, and the specific location or context.",
+  "learningImportance": "critical",
+  "contentIntent": "Outline the three critical components of an NC report: the standard/requirement reference, the objective evidence, and the statement of non-conformity.",
+  "content": {
+    "intro": "A legally and technically defensible non-conformity report under ISO 22000 and HACCP must clearly articulate three core elements to withstand international and Qatari regulatory scrutiny.",
+    "items": [
+      {
+        "itemId": "requirement_reference",
+        "itemTitle": "1. The Specific Requirement Reference",
+        "itemBody": "Cite the exact clause of ISO 22000, HACCP codex, or Qatar Municipality regulation violated, establishing the legal or systemic benchmark."
+      },
+      {
+        "itemId": "objective_evidence",
+        "itemTitle": "2. The Objective Evidence Observed",
+        "itemBody": "Document verifiable facts, measurements, batch numbers, or sensory data observed during the hospitality audit, avoiding subjective opinions."
+      },
+      {
+        "itemId": "nc_statement",
+        "itemTitle": "3. The Statement of Non-Conformity",
+        "itemBody": "Write a precise declaration explaining the exact gap between the observed evidence and the established food safety management requirement."
+      }
+    ]
+  },
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "document_icon",
+      "keywords": [
+        "report",
+        "document",
+        "audit"
+      ],
+      "category": "process",
+      "style": "line",
+      "resolvedIconName": "report"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "NC Report Writing",
+      "importance": "critical",
+      "coverageReason": "Writing defensible NC reports is a core competency for food safety inspectors."
+    }
+  ],
+  "scenarioGroup": "Information",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Non-Conformity Management and Root Cause Analysis",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

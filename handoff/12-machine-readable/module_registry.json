@@ -1,0 +1,20 @@
+{
+  "$schema": "https://euclidpro.dev/schemas/module_registry.v1.json",
+  "product": "Euclid Pro",
+  "version": "1.0.0",
+  "modules": [
+    {"id": "M1", "name": "Tenancy & Onboarding", "services": ["TenancyService", "CreditService"], "tables": ["tenants", "tenant_settings", "credit_pricing", "credit_balances", "credit_transactions"], "workspaces": ["platform_console", "admin_workspace"], "wave": 0},
+    {"id": "M2", "name": "Identity & Access", "services": ["IdentityService"], "tables": ["users", "platform_users", "roles", "user_roles", "impersonation_sessions"], "workspaces": ["all"], "wave": 0},
+    {"id": "M3", "name": "Master Data", "services": ["MasterDataService"], "tables": ["teams", "designations", "locations"], "workspaces": ["admin_workspace"], "wave": 1},
+    {"id": "M4", "name": "Competency & Compliance Engine", "services": ["ComplianceEngineService"], "tables": ["competency_frameworks", "competency_framework_versions", "competencies", "competency_levels", "certification_rules", "competency_mappings", "compliance_states"], "workspaces": ["admin_workspace", "platform_console", "manager_view"], "wave": 2, "differentiator": true},
+    {"id": "M5", "name": "Certificate Lifecycle", "services": ["CertificateService"], "tables": ["certificates", "certificate_reminders"], "workspaces": ["admin_workspace", "learner_app"], "wave": 2},
+    {"id": "M6", "name": "Content Authoring", "services": ["AuthoringService", "FabricationService"], "tables": ["module_versions", "translations", "module_assets", "template_catalog", "animation_library", "fabrication_requests", "fabrication_stages"], "workspaces": ["authoring_studio"], "wave": 1},
+    {"id": "M7", "name": "Content Repository & Storage", "services": ["ContentRepositoryService", "StorageService"], "tables": ["modules", "module_assets"], "workspaces": ["admin_workspace", "authoring_studio"], "wave": 1},
+    {"id": "M8", "name": "Assignment", "services": ["AssignmentService"], "tables": ["assignments"], "workspaces": ["admin_workspace", "manager_view"], "wave": 1},
+    {"id": "M9", "name": "Learning Delivery", "services": ["DeliveryService"], "tables": ["assignment_progress", "player_events"], "workspaces": ["learner_app"], "wave": 1},
+    {"id": "M10", "name": "Reporting & Analytics", "services": ["ReportingService"], "tables": [], "workspaces": ["admin_workspace", "manager_view"], "wave": 1, "note": "Read-only aggregations over other modules' tables"},
+    {"id": "M11", "name": "Notifications", "services": ["NotificationService"], "tables": ["notifications", "notification_deliveries"], "workspaces": ["all"], "wave": 1},
+    {"id": "M12", "name": "Audit & Governance", "services": ["AuditService"], "tables": ["audit_logs"], "workspaces": ["admin_workspace", "platform_console"], "wave": 1},
+    {"id": "M13", "name": "Integration & API", "services": ["IntegrationService"], "tables": ["integration_configs", "api_keys"], "workspaces": ["admin_workspace"], "wave": 4, "status": "later"}
+  ]
+}

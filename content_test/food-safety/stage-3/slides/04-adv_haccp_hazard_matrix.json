@@ -1,0 +1,111 @@
+{
+  "slideId": "adv_haccp_hazard_matrix",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 4,
+  "slideType": "learning",
+  "templateId": "T5",
+  "suggestedTemplateId": "T5",
+  "title": "Evaluating the Hazard Analysis Matrix",
+  "slideTitle": "Evaluating the Hazard Analysis Matrix",
+  "learningPoint": "Inspectors must critically evaluate how hospitality operators determine hazard significance using severity and likelihood.",
+  "learningImportance": "high",
+  "contentIntent": "Provide a visual guide on how to audit a 5x5 risk matrix used during hazard analysis to ensure high-risk hospitality processes are not under-classified.",
+  "content": {
+    "sidebarTitle": "Auditing the 5x5 Hazard Matrix",
+    "sidebarBody": "Inspectors must critically evaluate how operators determine hazard significance. During ISO 22000 and HACCP audits, operators may under-classify risks to avoid establishing OPRPs or CCPs. Use this matrix to verify that high-risk processes, like sous-vide or buffet holding, receive realistic severity and likelihood ratings.",
+    "hotspots": [
+      {
+        "hotspotId": "hs_severity",
+        "coordsX": 25,
+        "coordsY": 30,
+        "hotspotText": "Severity Axis: Evaluate if chronic hazards like allergen cross-contact are rated realistically."
+      },
+      {
+        "hotspotId": "hs_likelihood",
+        "coordsX": 75,
+        "coordsY": 30,
+        "hotspotText": "Likelihood Axis: Verify historical deviation data and Qatar municipality inspection records."
+      },
+      {
+        "hotspotId": "hs_ccp_zone",
+        "coordsX": 80,
+        "coordsY": 80,
+        "hotspotText": "Critical Zone: High severity and likelihood must trigger a formal CCP or robust OPRP."
+      }
+    ]
+  },
+  "mandatoryCoverage": [
+    "cov_haccp_adv",
+    "cov_hospitality_hazards"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_MEDIA",
+      "required": true,
+      "keywords": [
+        "Evaluating the Hazard Analysis Matrix",
+        "Inspectors must critically evaluate how",
+        "hazard",
+        "likelihood",
+        "severity",
+        "matrix",
+        "evaluate",
+        "operators",
+        "analysis",
+        "axis",
+        "hospitality",
+        "operational staff"
+      ],
+      "description": "Runtime visual for generated slide content: Evaluating the Hazard Analysis Matrix: Inspectors must critically evaluate how hospitality operators determine hazard significance using severity and likelihood.: Auditing the 5x5 Hazard Matrix",
+      "style": "diagram",
+      "orientation": "landscape",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "risk assessment matrix",
+          "hazard analysis chart"
+        ],
+        "description": "A professional 5x5 risk assessment matrix highlighting critical, high, medium, and low risk zones.",
+        "style": "diagram",
+        "orientation": "landscape"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/19856611/pexels-photo-19856611.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "19856611",
+      "photographer": "Markus Winkler",
+      "sourceUrl": "https://www.pexels.com/@markus-winkler-1430818"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "icon_matrix",
+      "keywords": [
+        "grid",
+        "matrix",
+        "table"
+      ],
+      "category": "conceptual",
+      "style": "outline",
+      "resolvedIconName": "grid"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Hazard Analysis Matrix",
+      "importance": "high",
+      "coverageReason": "Evaluate ability to audit risk matrices."
+    }
+  ],
+  "scenarioGroup": "Visual",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

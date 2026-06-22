@@ -1,0 +1,53 @@
+{
+  "slideId": "adv_haccp_intro",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 1,
+  "slideType": "learning",
+  "templateId": "T1",
+  "suggestedTemplateId": "T1",
+  "title": "Advanced Hazard Analysis in Hospitality",
+  "slideTitle": "Advanced Hazard Analysis in Hospitality",
+  "learningPoint": "Advanced hazard analysis requires evaluating complex, multi-step hospitality processes rather than simple linear manufacturing lines.",
+  "learningImportance": "critical",
+  "contentIntent": "Establish the mindset shift from basic HACCP to advanced, system-wide hazard analysis in high-volume hospitality, emphasizing the complexity of diverse menus and rapid operational changes.",
+  "content": {},
+  "mandatoryCoverage": [
+    "cov_haccp_adv",
+    "cov_hospitality_hazards"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_MEDIA",
+      "required": true,
+      "keywords": [
+        "commercial kitchen",
+        "hotel catering",
+        "food safety inspection"
+      ],
+      "description": "A busy, modern commercial kitchen in a luxury hotel, showing chefs preparing food at multiple stations to represent complex hospitality operations.",
+      "style": "professional photography",
+      "orientation": "landscape"
+    }
+  ],
+  "iconIntent": [],
+  "assessmentCoverage": [
+    {
+      "topic": "Advanced Hazard Analysis",
+      "importance": "critical",
+      "coverageReason": "Inspectors must understand how hospitality complexity affects hazard identification."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

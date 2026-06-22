@@ -1,0 +1,75 @@
+{
+  "slideId": "adv_haccp_audit_checklist",
+  "moduleId": "topic_advanced_haccp_validation",
+  "topicId": "topic_advanced_haccp_validation",
+  "slideSequence": 9,
+  "slideType": "learning",
+  "templateId": "T2",
+  "suggestedTemplateId": "T2",
+  "title": "Inspector Checklist for Validation Audits",
+  "slideTitle": "Inspector Checklist for Validation Audits",
+  "learningPoint": "A structured approach to auditing validation documentation ensures all regulatory and scientific requirements are met.",
+  "learningImportance": "high",
+  "contentIntent": "Provide a comprehensive checklist of items an inspector must review when auditing a hospitality operator's HACCP validation records.",
+  "content": {
+    "intro": "When auditing luxury hospitality operations in Qatar, inspectors must systematically evaluate the scientific and regulatory integrity of the HACCP and ISO 22000 systems.",
+    "items": [
+      {
+        "itemId": "scientific_justification",
+        "itemTitle": "Scientific Evidence & Hazard Analysis",
+        "itemBody": "Verify that all identified hazards are backed by peer-reviewed research, international codes, or local Qatar municipality guidelines."
+      },
+      {
+        "itemId": "ccp_validation",
+        "itemTitle": "Validation of Critical Limits",
+        "itemBody": "Confirm that critical limits (e.g., thermal processing times) are proven effective under peak operational stress before implementation."
+      },
+      {
+        "itemId": "calibration_monitoring",
+        "itemTitle": "Monitoring & Calibration Records",
+        "itemBody": "Audit the calibration certificates of monitoring equipment to ensure data integrity matches ISO 22000 precision standards."
+      },
+      {
+        "itemId": "corrective_actions",
+        "itemTitle": "Systemic Corrective Action Plans",
+        "itemBody": "Evaluate if deviation protocols address root-cause analysis and prevent recurrence, rather than just correcting the immediate batch."
+      }
+    ]
+  },
+  "mandatoryCoverage": [
+    "cov_haccp_adv"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [],
+  "iconIntent": [
+    {
+      "binding": "icon_checklist",
+      "keywords": [
+        "checklist",
+        "audit",
+        "list"
+      ],
+      "category": "compliance",
+      "style": "outline",
+      "resolvedIconName": "checklist"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Validation Audit Checklist",
+      "importance": "high",
+      "coverageReason": "Ensure systematic verification of validation records."
+    }
+  ],
+  "scenarioGroup": "Reinforcement",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Advanced Hazard Analysis and HACCP Validation",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "slideId": "risk_based_vs_checklist",
+  "moduleId": "topic_risk_based_inspection",
+  "topicId": "topic_risk_based_inspection",
+  "slideSequence": 1,
+  "slideType": "learning",
+  "templateId": "T3",
+  "suggestedTemplateId": "T3",
+  "title": "Checklist-Based vs. Risk-Based Auditing",
+  "slideTitle": "Checklist-Based vs. Risk-Based Auditing",
+  "learningPoint": "Transitioning from rigid compliance checklists to dynamic, risk-prioritized auditing focuses inspector resources on systemic vulnerabilities.",
+  "learningImportance": "high",
+  "contentIntent": "Compare the traditional checklist approach (compliance-focused, reactive, superficial) with risk-based auditing (systemic, proactive, hazard-focused) specifically for hospitality environments.",
+  "content": {
+    "left": {
+      "header": "Checklist-Based Auditing",
+      "body": "Focuses on rigid compliance with static requirements like facility cleanliness. This reactive approach treats all violations equally, often missing systemic HACCP failures and critical process deviations in high-volume kitchens."
+    },
+    "right": {
+      "header": "Risk-Based Auditing",
+      "body": "Prioritizes systemic evaluation of active food safety hazards and ISO 22000 compliance. This proactive methodology targets high-risk processes and corrective actions, focusing inspector resources on critical control points."
+    }
+  },
+  "mandatoryCoverage": [
+    "cov_inspection_audit"
+  ],
+  "interactionRequired": false,
+  "imageIntent": [
+    {
+      "binding": "PH_LEFT_MEDIA",
+      "required": false,
+      "keywords": [
+        "Checklist-Based vs Risk-Based Auditing",
+        "Transitioning from rigid compliance checklists to",
+        "auditing",
+        "systemic",
+        "compliance",
+        "risk-based",
+        "approach",
+        "checklist-based",
+        "critical",
+        "focuses",
+        "hospitality",
+        "operational staff"
+      ],
+      "description": "Runtime visual for generated slide content: Checklist-Based vs. Risk-Based Auditing: Transitioning from rigid compliance checklists to dynamic, risk-prioritized auditing focuses inspector resources on systemic vulnerabilities.: Checklist-Based Auditing",
+      "style": "conceptual",
+      "orientation": "portrait",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "checklist",
+          "clipboard",
+          "compliance"
+        ],
+        "description": "A traditional paper checklist with simple pass/fail checkmarks.",
+        "style": "conceptual",
+        "orientation": "portrait"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/8470801/pexels-photo-8470801.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "8470801",
+      "photographer": "Thirdman",
+      "sourceUrl": "https://www.pexels.com/@thirdman"
+    },
+    {
+      "binding": "PH_RIGHT_MEDIA",
+      "required": false,
+      "keywords": [
+        "Checklist-Based vs Risk-Based Auditing",
+        "Transitioning from rigid compliance checklists to",
+        "auditing",
+        "systemic",
+        "compliance",
+        "risk-based",
+        "approach",
+        "checklist-based",
+        "critical",
+        "focuses",
+        "hospitality",
+        "operational staff"
+      ],
+      "description": "Runtime visual for generated slide content: Checklist-Based vs. Risk-Based Auditing: Transitioning from rigid compliance checklists to dynamic, risk-prioritized auditing focuses inspector resources on systemic vulnerabilities.: Checklist-Based Auditing",
+      "style": "conceptual",
+      "orientation": "portrait",
+      "sourceStage": "stage03_runtime",
+      "referenceImageIntent": {
+        "keywords": [
+          "risk matrix",
+          "flowchart",
+          "systemic audit"
+        ],
+        "description": "A modern risk matrix showing hazard severity and likelihood mapping.",
+        "style": "conceptual",
+        "orientation": "portrait"
+      },
+      "resolvedUrl": "https://images.pexels.com/photos/7731326/pexels-photo-7731326.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pexelsPhotoId": "7731326",
+      "photographer": "Mikhail Nilov",
+      "sourceUrl": "https://www.pexels.com/@mikhail-nilov"
+    }
+  ],
+  "iconIntent": [
+    {
+      "binding": "icon_comparison",
+      "keywords": [
+        "compare",
+        "balance",
+        "versus"
+      ],
+      "category": "conceptual",
+      "style": "outline",
+      "resolvedIconName": "compare"
+    }
+  ],
+  "assessmentCoverage": [
+    {
+      "topic": "Risk-Based Auditing Principles",
+      "importance": "high",
+      "coverageReason": "Inspectors must distinguish between compliance checklists and risk-based system evaluations."
+    }
+  ],
+  "scenarioGroup": "Explanation",
+  "interactionGoal": null,
+  "context": {
+    "moduleName": "Advanced Food Safety Management and Inspection",
+    "topicTitle": "Risk-Based Inspection and Auditing Techniques",
+    "industry": "hospitality",
+    "jurisdiction": "qatar, international",
+    "targetAudience": "food inspectors",
+    "operationalArea": "operational staff",
+    "complexityLevel": "Advanced"
+  }
+}
