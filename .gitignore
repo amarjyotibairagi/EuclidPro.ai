@@ -14,4 +14,4 @@ backup/
 results/
 coverage/
 *.log
-api_details/*.json
+api_details/
